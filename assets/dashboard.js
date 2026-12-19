@@ -1,0 +1,33 @@
+"use strict";
+const $=id=>document.getElementById(id);let data,mode="momentum",sortKey="rs",ascending=false,displayed=[];
+const fmt=(v,d=1)=>v==null?"—":Number(v).toLocaleString("en-IN",{maximumFractionDigits:d,minimumFractionDigits:d});
+const columns={momentum:[["rs","RS",1],["rsChange","RS Δ 1M",1],["ret1","1M %",1],["ret3","3M %",1],["gap","52W gap %",1],["price","Price ₹",2],["turnover","Avg 10D ₹Cr",1]],fundamentals:[["sales","Sales YoY %",1],["pat","PAT YoY %",1],["opm","OPM %",1],["roce","ROCE %",1],["de","Debt/equity",2],["cap","MCap ₹Cr",0]],valuation:[["pe","P/E",1],["cap","MCap ₹Cr",0],["price","Price ₹",2],["sales","Sales YoY %",1],["roce","ROCE %",1],["pat","PAT YoY %",1]]};
+const pass=s=>s.exchange==="NSE"&&s.price>30&&s.cap>1000&&s.turnover>10;
+const strong=s=>s.rs>=80&&s.gap<=10;
+const text=(el,str)=>{el.textContent=str;return el};
+function node(tag,str,cls){const el=document.createElement(tag);if(str!=null)el.textContent=str;if(cls)el.className=cls;return el}
+function link(s){const a=node("a",s.ticker);a.href=s.url;a.title=s.name+" — StockScans";a.target="_blank";a.rel="noopener";return a}
+function changeSort(key){ascending=sortKey===key?!ascending:["gap","pe"].includes(key);sortKey=key;$("sort").value=key;render()}
+function render(){const q=$("query").value.trim().toLowerCase(),cat=$("category").value;displayed=data.stocks.filter(s=>(cat==="All"||s.category===cat)&&(!$("liquid").checked||pass(s))&&(!$("strong").checked||strong(s))&&(!q||(s.name+" "+s.ticker).toLowerCase().includes(q))).sort((a,b)=>{let x=a[sortKey],y=b[sortKey];if(x==null)return y==null?0:1;if(y==null)return -1;if(typeof x==="string")return ascending?x.localeCompare(y):y.localeCompare(x);return ascending?x-y:y-x});
+$("match").textContent=displayed.length+" of "+data.stocks.length+" companies";const head=$("head"),body=$("body");head.replaceChildren();body.replaceChildren();const hr=node("tr");for(const [key,name] of [["ticker","Stock"],...columns[mode]]){const th=node("th",name+(sortKey===key?(ascending?" ↑":" ↓"):""));th.tabIndex=0;th.setAttribute("scope","col");if(sortKey===key)th.setAttribute("aria-sort",ascending?"ascending":"descending");th.onclick=()=>changeSort(key);th.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();changeSort(key)}};hr.append(th)}head.append(hr);
+for(const s of displayed){const tr=node("tr"),td=node("td");td.append(link(s));tr.append(td);for(const [key,,d] of columns[mode]){const v=s[key];let cls="";if(["ret1","ret3","rsChange","sales","pat"].includes(key)&&v!=null)cls=v>=0?"pos":"neg";if(key==="rs"&&v>=80||key==="gap"&&v<=5)cls="pos";tr.append(node("td",fmt(v,d),cls))}body.append(tr)}
+if(!displayed.length){const tr=node("tr"),td=node("td","No companies match these filters.");td.colSpan=1+columns[mode].length;tr.append(td);body.append(tr)}
+}
+function chart(el,stocks,key,max,color,suffix){el.replaceChildren();if(!stocks.length){el.append(node("p","No matching companies.","subtle"));return}for(const s of stocks){const row=node("div",null,"chart-row"),label=link(s),track=node("div",null,"track"),bar=node("div",null,"bar "+color);bar.style.width=Math.max(0,Math.min(100,s[key]/max*100))+"%";track.append(bar);row.append(label,track,node("span",fmt(s[key])+suffix,"chart-number"));el.append(row)}}
+async function copy(stocks){const val=stocks.map(s=>s.exchange+":"+s.ticker).join(",");try{await navigator.clipboard.writeText(val);$("copyStatus").textContent=stocks.length+" tickers copied."}catch{const area=node("textarea");area.value=val;document.body.append(area);area.select();const ok=document.execCommand("copy");area.remove();$("copyStatus").textContent=ok?"Watchlist copied.":"Clipboard unavailable; select and copy the displayed watchlist.";if(!ok){$("copyStatus").textContent=val}}}
+async function init(){try{const resp=await fetch("../../data/"+document.body.dataset.theme+".json");if(!resp.ok)throw Error("Data unavailable");data=await resp.json();$("loading").hidden=true;$("dashboard").hidden=false;
+$("total").textContent=data.stocks.length;$("liquidCount").textContent=data.stocks.filter(pass).length;$("strongCount").textContent=data.stocks.filter(s=>pass(s)&&strong(s)).length;$("driverCount").textContent=data.drivers.length;$("drivers").textContent=data.drivers.join(" · ");$("date").textContent="Snapshot retrieved "+new Date(data.asOf+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})+" · StockScans";
+for(const cat of [...new Set(data.stocks.map(s=>s.category))]){const o=node("option",cat);o.value=cat;$("category").append(o)}
+for(const el of ["query","category","liquid","strong"])$(el).addEventListener(el==="query"?"input":"change",render);
+$("sort").addEventListener("change",()=>{sortKey=$("sort").value;ascending=["gap","pe","ticker"].includes(sortKey);render()});
+document.querySelectorAll("[data-view]").forEach(b=>b.addEventListener("click",()=>{mode=b.dataset.view;document.querySelectorAll("[data-view]").forEach(x=>x.setAttribute("aria-selected",x===b));render()}));
+$("copyFiltered").onclick=()=>copy(displayed);
+const leaders=data.stocks.filter(s=>pass(s)&&strong(s)).sort((a,b)=>b.rs-a.rs);chart($("rsChart"),leaders,"rs",100,"","");
+const growth=[...data.stocks].filter(s=>s.sales>0).sort((a,b)=>b.sales-a.sales).slice(0,12);chart($("growthChart"),growth,"sales",Math.max(...growth.map(s=>s.sales)), "blue","%");
+const change=[...data.stocks].filter(pass).sort((a,b)=>b.rsChange-a.rsChange).slice(0,6);chart($("changeChart"),change,"rsChange",Math.max(...change.map(s=>s.rsChange)), ""," pts");
+for(const [heading,items] of data.chain){const el=node("div",null,"chain-item");el.append(node("h3",heading),node("p",items));$("chain").append(el)}
+for(const [ticker,desc] of data.catalysts){const s=data.stocks.find(s=>s.ticker===ticker),el=node("div",null,"catalyst");el.append(link(s),node("div",desc));$("catalysts").append(el)}
+const pri=data.priority.map(t=>data.stocks.find(s=>s.ticker===t));for(const s of pri)$("priority").append(link(s));$("copyPriority").onclick=()=>copy(pri);$("copyAll").onclick=()=>copy(data.stocks);
+for(const risk of data.risks)$("risks").append(node("li",risk));$("notes").textContent=data.note+" RS is StockScans' RS score, not a custom benchmark RS line. Financial and market snapshots may change. Figures are rounded. Forward catalysts are management expectations, not guaranteed outcomes.";
+render()}catch(e){$("loading").textContent="Unable to load dashboard data. Check your connection and reload.";console.error(e)}}
+init();
