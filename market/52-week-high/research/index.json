@@ -1,0 +1,1143 @@
+{
+  "schema": 1,
+  "updatedAsOf": "2026-12-18",
+  "batches": [
+    "2026-12-18"
+  ],
+  "companies": {
+    "SUNPHARMA": {
+      "name": "Sun Pharmaceutical Industries Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "TORNTPHARM": {
+      "name": "Torrent Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "BOSCHLTD": {
+      "name": "Bosch Ltd",
+      "industry": "Diversified Auto Components",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "GROWW": {
+      "name": "Billionbrains Garage Ventures Ltd",
+      "industry": "Finance Capital Markets Brokers",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "APOLLOHOSP": {
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "industry": "Hospitals",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "CIPLA": {
+      "name": "Cipla Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "MARICO": {
+      "name": "Marico Ltd",
+      "industry": "FMCG Personal Care",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "MANKIND": {
+      "name": "Mankind Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "NYKAA": {
+      "name": "FSN E-Commerce Ventures Ltd",
+      "industry": "New age Platform E Retail",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "COFORGE": {
+      "name": "Coforge Ltd",
+      "industry": "IT Services",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "ATHERENERG": {
+      "name": "Ather Energy Ltd",
+      "industry": "Auto Two and Three Wheelers",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "INDOMIM": {
+      "name": "Indo-MIM Ltd",
+      "industry": "Engineering Light General",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "ASTERDM": {
+      "name": "Aster DM Quality Care Ltd",
+      "industry": "Hospitals",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "KALYANKJIL": {
+      "name": "Kalyan Jewellers India Ltd",
+      "industry": "Diamond Gems and Jewellery",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "NAVINFLUOR": {
+      "name": "Navin Fluorine International Ltd",
+      "industry": "Chemicals Fluorine",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "providerCheckedThrough": "2026-12-18"
+      }
+    },
+    "POONAWALLA": {
+      "name": "Poonawalla Fincorp Ltd",
+      "industry": "Conglomerate Backed NBFC",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "MEDANTA": {
+      "name": "Global Health Ltd",
+      "industry": "Hospitals",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "ANANDRATHI": {
+      "name": "Anand Rathi Wealth Ltd",
+      "industry": "Finance Capital Markets Wealth Management",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "ZETWERK": {
+      "name": "Zetwerk Manufacturing Businesses Ltd",
+      "industry": "Engineering - Light - General - Medium / Small",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "DHOOTTRANS": {
+      "name": "Dhoot Transmission Ltd",
+      "industry": "Electric Equipment General",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "RUBICON": {
+      "name": "Rubicon Research Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "URBANCO": {
+      "name": "Urban Company Ltd",
+      "industry": "E Commerce Platform Utility",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "AETHER": {
+      "name": "Aether Industries Ltd",
+      "industry": "Specialty Chemicals",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "providerCheckedThrough": "2026-12-18"
+      }
+    },
+    "THELEELA": {
+      "name": "Leela Palaces Hotels & Resorts Ltd",
+      "industry": "Hotels",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "MINDACORP": {
+      "name": "Minda Corporation Ltd",
+      "industry": "Diversified Auto Components",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SHADOWFAX": {
+      "name": "Shadowfax Technologies Ltd",
+      "industry": "Logistics",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "JUBLPHARMA": {
+      "name": "Jubilant Pharmova Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "HONASA": {
+      "name": "Honasa Consumer Ltd",
+      "industry": "New age Platform E Retail",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SHAILY": {
+      "name": "Shaily Engineering Plastics Ltd",
+      "industry": "Plastics Plastic and Plastic Products",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "providerCheckedThrough": "2026-12-18"
+      }
+    },
+    "ACE": {
+      "name": "Action Construction Equipment Ltd",
+      "industry": "Capital Goods EPC and Cranes",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "ANURAS": {
+      "name": "Anupam Rasayan India Ltd",
+      "industry": "Specialty Chemicals",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SEDEMAC": {
+      "name": "Sedemac Mechatronics Ltd",
+      "industry": "Electronics Power Devices and Equipment",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "PGIL": {
+      "name": "Pearl Global Industries Ltd",
+      "industry": "Textiles Readymade Apparel",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SHREEJISPG": {
+      "name": "Shreeji Shipping Global Ltd",
+      "industry": "Shipping and Dredging",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "AKUMS": {
+      "name": "Akums Drugs & Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SYMBIOTEC": {
+      "name": "Symbiotec Pharmalab Ltd",
+      "industry": "Pharma API",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "AARTIPHARM": {
+      "name": "Aarti Pharmalabs Ltd",
+      "industry": "Pharma API",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SETL": {
+      "name": "Standard Engineering Technology Ltd",
+      "industry": "Glass lining Equipment",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "UNIMECH": {
+      "name": "Unimech Aerospace and Manufacturing Ltd",
+      "industry": "Engineering Heavy General",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "BLISSGVS": {
+      "name": "Bliss GVS Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "CENTUM": {
+      "name": "Centum Electronics Ltd",
+      "industry": "EMS",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "PARAGMILK": {
+      "name": "Parag Milk Foods Ltd",
+      "industry": "FMCG Dairy Products",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SHUKRAMED": {
+      "name": "Shukra Medtech Ltd",
+      "industry": "Pharma Others",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "HUBTOWN": {
+      "name": "Hubtown Ltd",
+      "industry": "Realty Construction and Contracting",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "AONESTEELS": {
+      "name": "A-One Steels India Ltd",
+      "industry": "Steel - Medium / Small",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SOLARA": {
+      "name": "Solara Active Pharma Sciences Ltd",
+      "industry": "Pharma API",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "BLSE": {
+      "name": "BLS E-Services Ltd",
+      "industry": "IT Services",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "AEROPLANE": {
+      "name": "Amir Chand Jagdish Kumar (Exports) Ltd",
+      "industry": "Food Processing Rice",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "MANAKCOAT": {
+      "name": "Manaksia Coated Metals & Industries Ltd",
+      "industry": "Steel Products",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "TECHNOCRAF": {
+      "name": "Technocraft Ventures Ltd",
+      "industry": "Construction Civil and Turnkey",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SHALPAINTS": {
+      "name": "Shalimar Paints Ltd",
+      "industry": "Building Materials Paints",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "BAJAJHCARE": {
+      "name": "Bajaj Healthcare Ltd",
+      "industry": "Pharma Formulations",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "ETERNAL": {
+      "name": "ETERNAL",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "GREAVESCOT": {
+      "name": "GREAVESCOT",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SAILIFE": {
+      "name": "SAILIFE",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "PVRINOX": {
+      "name": "PVRINOX",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "SYNCOMF": {
+      "name": "SYNCOMF",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "APLLTD": {
+      "name": "APLLTD",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "GMMPFAUDLR": {
+      "name": "GMMPFAUDLR",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "HLEGLAS": {
+      "name": "HLEGLAS",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "INDGN": {
+      "name": "INDGN",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "MENONBE": {
+      "name": "MENONBE",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    },
+    "QUICKHEAL": {
+      "name": "QUICKHEAL",
+      "industry": "Unclassified",
+      "batches": [
+        "2026-12-18"
+      ],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      }
+    }
+  }
+}
