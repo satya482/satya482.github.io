@@ -1,0 +1,742 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "taxonomy": {
+    "SUNPHARMA": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "TORNTPHARM": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "BOSCHLTD": {
+      "sector": "Auto Ancillaries",
+      "industry": "Diversified Auto Components",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "GROWW": {
+      "sector": "Stock and Commodity Brokers",
+      "industry": "Finance Capital Markets Brokers",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "APOLLOHOSP": {
+      "sector": "Healthcare",
+      "industry": "Hospitals",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "CIPLA": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MARICO": {
+      "sector": "FMCG",
+      "industry": "FMCG Personal Care",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MANKIND": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "NYKAA": {
+      "sector": "E Commerce and App based Aggregator",
+      "industry": "New age Platform E Retail",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "COFORGE": {
+      "sector": "IT Software",
+      "industry": "IT Services",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ATHERENERG": {
+      "sector": "Automobile",
+      "industry": "Auto Two and Three Wheelers",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "INDOMIM": {
+      "sector": "Capital Goods Non Electrical Equipment",
+      "industry": "Engineering Light General",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ASTERDM": {
+      "sector": "Healthcare",
+      "industry": "Hospitals",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "KALYANKJIL": {
+      "sector": "Diamond Gems and Jewellery",
+      "industry": "Diamond Gems and Jewellery",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "NAVINFLUOR": {
+      "sector": "Chemicals",
+      "industry": "Chemicals Fluorine",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "POONAWALLA": {
+      "sector": "Finance",
+      "industry": "Conglomerate Backed NBFC",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MEDANTA": {
+      "sector": "Healthcare",
+      "industry": "Hospitals",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ANANDRATHI": {
+      "sector": "Finance",
+      "industry": "Finance Capital Markets Wealth Management",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ZETWERK": {
+      "sector": "Capital Goods-Non Electrical Equipment",
+      "industry": "Engineering - Light - General - Medium / Small",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "DHOOTTRANS": {
+      "sector": "Capital Goods Electrical Equipment",
+      "industry": "Electric Equipment General",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "RUBICON": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "URBANCO": {
+      "sector": "E Commerce and App based Aggregator",
+      "industry": "E Commerce Platform Utility",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "AETHER": {
+      "sector": "Chemicals",
+      "industry": "Specialty Chemicals",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "THELEELA": {
+      "sector": "Hotels and Restaurants",
+      "industry": "Hotels",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MINDACORP": {
+      "sector": "Auto Ancillaries",
+      "industry": "Diversified Auto Components",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SHADOWFAX": {
+      "sector": "Logistics",
+      "industry": "Logistics",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "JUBLPHARMA": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "HONASA": {
+      "sector": "Trading",
+      "industry": "New age Platform E Retail",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SHAILY": {
+      "sector": "Plastic Products",
+      "industry": "Plastics Plastic and Plastic Products",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ACE": {
+      "sector": "Capital Goods Non Electrical Equipment",
+      "industry": "Capital Goods EPC and Cranes",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ANURAS": {
+      "sector": "Chemicals",
+      "industry": "Specialty Chemicals",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SEDEMAC": {
+      "sector": "Electronics",
+      "industry": "Electronics Power Devices and Equipment",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "PGIL": {
+      "sector": "Readymade Garments and Apparel",
+      "industry": "Textiles Readymade Apparel",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SHREEJISPG": {
+      "sector": "Shipping",
+      "industry": "Shipping and Dredging",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "AKUMS": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SYMBIOTEC": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma API",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "AARTIPHARM": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma API",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SETL": {
+      "sector": "Glass and Glass Products",
+      "industry": "Glass lining Equipment",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "UNIMECH": {
+      "sector": "Aerospace and Defence",
+      "industry": "Engineering Heavy General",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "BLISSGVS": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "CENTUM": {
+      "sector": "Aerospace and Defence",
+      "industry": "EMS",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "PARAGMILK": {
+      "sector": "FMCG",
+      "industry": "FMCG Dairy Products",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SHUKRAMED": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Others",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "HUBTOWN": {
+      "sector": "Realty",
+      "industry": "Realty Construction and Contracting",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "AONESTEELS": {
+      "sector": "Steel",
+      "industry": "Steel - Medium / Small",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SOLARA": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma API",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "BLSE": {
+      "sector": "IT Software",
+      "industry": "IT Services",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "AEROPLANE": {
+      "sector": "FMCG",
+      "industry": "Food Processing Rice",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MANAKCOAT": {
+      "sector": "Steel",
+      "industry": "Steel Products",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "TECHNOCRAF": {
+      "sector": "Infrastructure Developers and Operators",
+      "industry": "Construction Civil and Turnkey",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SHALPAINTS": {
+      "sector": "Paints and Varnish",
+      "industry": "Building Materials Paints",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "BAJAJHCARE": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ETERNAL": {
+      "sector": "E Commerce and App based Aggregator",
+      "industry": "E Commerce Platform Food",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "GREAVESCOT": {
+      "sector": "Capital Goods Non Electrical Equipment",
+      "industry": "Engines",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SAILIFE": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma CRAMS",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "PVRINOX": {
+      "sector": "Entertainment",
+      "industry": "Entertainment and Media",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SYNCOMF": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Others",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "APLLTD": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "GMMPFAUDLR": {
+      "sector": "Glass and Glass Products",
+      "industry": "Glass lining Equipment",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "HLEGLAS": {
+      "sector": "Glass and Glass Products",
+      "industry": "Glass lining Equipment",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "INDGN": {
+      "sector": "Healthcare",
+      "industry": "Services Others",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MENONBE": {
+      "sector": "Bearings",
+      "industry": "Bearings",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "QUICKHEAL": {
+      "sector": "IT Software",
+      "industry": "IT Services",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    }
+  },
+  "industryContext": {
+    "Pharma Formulations": {
+      "score": 72.4,
+      "status": "Outperforming",
+      "members": 47,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Diversified Auto Components": {
+      "score": 70.7,
+      "status": "Outperforming",
+      "members": 20,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Finance Capital Markets Brokers": {
+      "score": 56.9,
+      "status": "Accumulating",
+      "members": 12,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Hospitals": {
+      "score": 73.1,
+      "status": "Outperforming",
+      "members": 19,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "FMCG Personal Care": {
+      "score": 25.4,
+      "status": "Underperforming",
+      "members": 11,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "New age Platform E Retail": {
+      "score": 63.1,
+      "status": "Consolidating",
+      "members": 7,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "IT Services": {
+      "score": 60,
+      "status": "Accumulating",
+      "members": 54,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Auto Two and Three Wheelers": {
+      "score": 52,
+      "status": "Accumulating",
+      "members": 7,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Engineering Light General": {
+      "score": 59.5,
+      "status": "Accumulating",
+      "members": 5,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Diamond Gems and Jewellery": {
+      "score": 17.2,
+      "status": "Underperforming",
+      "members": 26,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Chemicals Fluorine": {
+      "score": 87,
+      "status": "Outperforming",
+      "members": 3,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Conglomerate Backed NBFC": {
+      "score": 22.4,
+      "status": "Underperforming",
+      "members": 9,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Finance Capital Markets Wealth Management": {
+      "score": 80.5,
+      "status": "Outperforming",
+      "members": 4,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Electric Equipment General": {
+      "score": 57.7,
+      "status": "Accumulating",
+      "members": 11,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "E Commerce Platform Utility": {
+      "score": 57.6,
+      "status": "Consolidating",
+      "members": 10,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Specialty Chemicals": {
+      "score": 19.7,
+      "status": "Underperforming",
+      "members": 34,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Hotels": {
+      "score": 63.1,
+      "status": "Accumulating",
+      "members": 19,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Logistics": {
+      "score": 14.5,
+      "status": "Underperforming",
+      "members": 17,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Plastics Plastic and Plastic Products": {
+      "score": 23.8,
+      "status": "Underperforming",
+      "members": 7,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Capital Goods EPC and Cranes": {
+      "score": 58.9,
+      "status": "Consolidating",
+      "members": 4,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Electronics Power Devices and Equipment": {
+      "score": 30.2,
+      "status": "Accumulating",
+      "members": 2,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Textiles Readymade Apparel": {
+      "score": 64.9,
+      "status": "Accumulating",
+      "members": 23,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Pharma API": {
+      "score": 65.1,
+      "status": "Consolidating",
+      "members": 18,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Glass lining Equipment": {
+      "score": 98.3,
+      "status": "Outperforming",
+      "members": 3,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Engineering Heavy General": {
+      "score": 33.2,
+      "status": "Accumulating",
+      "members": 2,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "EMS": {
+      "score": 55.5,
+      "status": "Accumulating",
+      "members": 12,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "FMCG Dairy Products": {
+      "score": 55.2,
+      "status": "Consolidating",
+      "members": 8,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Pharma Others": {
+      "score": 64.7,
+      "status": "Consolidating",
+      "members": 7,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Realty Construction and Contracting": {
+      "score": 52.7,
+      "status": "Accumulating",
+      "members": 22,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Food Processing Rice": {
+      "score": 63.4,
+      "status": "Consolidating",
+      "members": 5,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Steel Products": {
+      "score": 16.4,
+      "status": "Underperforming",
+      "members": 15,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Construction Civil and Turnkey": {
+      "score": 15.7,
+      "status": "Underperforming",
+      "members": 15,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Building Materials Paints": {
+      "score": 49.9,
+      "status": "Accumulating",
+      "members": 7,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "E Commerce Platform Food": {
+      "score": 67.8,
+      "status": "Consolidating",
+      "members": 2,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Engines": {
+      "score": 65.2,
+      "status": "Consolidating",
+      "members": 3,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Pharma CRAMS": {
+      "score": 68.6,
+      "status": "Consolidating",
+      "members": 14,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Entertainment and Media": {
+      "score": 13,
+      "status": "Underperforming",
+      "members": 13,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Services Others": {
+      "score": 63.8,
+      "status": "Accumulating",
+      "members": 7,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    },
+    "Bearings": {
+      "score": 73.2,
+      "status": "Outperforming",
+      "members": 8,
+      "source": "StockScans",
+      "date": "2026-12-18"
+    }
+  },
+  "themes": {
+    "Pharma CDMO": {
+      "tickerList": [
+        "DIVISLAB",
+        "LAURUSLABS",
+        "ANTHEM",
+        "SAILIFE",
+        "PPLPHARMA",
+        "NEULANDLAB",
+        "SYNGENE",
+        "COHANCE",
+        "ONESOURCE",
+        "DCAL",
+        "ACUTAAS",
+        "BLUEJET",
+        "HIKAL",
+        "AARTIPHARM",
+        "SOLARA",
+        "JUBLPHARMA",
+        "GLAND",
+        "SHILPAMED",
+        "CONCORDBIO",
+        "SAKAR",
+        "AKUMS",
+        "INNOVACAP",
+        "WINDLAS",
+        "SENORES",
+        "BAJAJHCARE",
+        "JUBLINGREA",
+        "VIMTALABS"
+      ],
+      "membershipSource": "Existing Satya curated research page",
+      "membershipDate": "2026-12-19",
+      "page": "../../theme/pharma-cdmo/",
+      "providerContext": {
+        "source": "TheWrap",
+        "score": 96.3,
+        "status": "Leading",
+        "members": 23,
+        "date": "2026-12-20",
+        "note": "Provider industry, separate membership; retrieved date (weekly score)."
+      }
+    },
+    "Precision Engineering": {
+      "tickerList": [
+        "AZAD",
+        "MTARTECH",
+        "DYNAMATECH",
+        "UNIMECH",
+        "INDOMIM",
+        "PTCIL",
+        "AEQUS",
+        "BALUFORGE",
+        "SANSERA",
+        "CRAFTSMAN",
+        "RKFORGE",
+        "BHARATFORG",
+        "HAPPYFORGE",
+        "SHANTIGEAR",
+        "MENONBE",
+        "PRECAM",
+        "SUNDRMFAST",
+        "GNA",
+        "RACLGEAR",
+        "JYOTICNC",
+        "TEMPSENS",
+        "SEDEMAC"
+      ],
+      "membershipSource": "Existing Satya curated research page",
+      "membershipDate": "2026-12-19",
+      "page": "../../theme/precision-engineering/",
+      "providerContext": {
+        "source": "TheWrap",
+        "score": 97.3,
+        "status": "Leading",
+        "members": 24,
+        "date": "2026-12-20",
+        "note": "Provider industry, separate membership; retrieved date (weekly score)."
+      }
+    }
+  },
+  "notes": "Classifications from exact StockScans ticker matches, separate from industry strength group taxonomy. Industry strength is provider universe, not liquidity-filtered. Theme membership is from existing curated pages; overlapping themes are non-additive. No independent subindustry field supplied. Initial mapping and theme membership observed 20 December, applied to 18 December high snapshot.",
+  "classifiedOn": "2026-12-20"
+}
