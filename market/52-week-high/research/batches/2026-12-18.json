@@ -1,0 +1,3036 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-18",
+  "publishedOn": "2026-12-20",
+  "records": [
+    {
+      "ticker": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Organon assigned Baa2 rating; prior ratings withdrawn",
+          "detail": "Moody’s assigned Organon a Baa2 long-term issuer rating with a stable outlook and withdrew its previous ratings following its acquisition by Sun Pharma.",
+          "source": "https://thewrap.in/india-data/company/SUNPHARMA",
+          "id": "SUNPHARMA|2026-12-18|Organon assigned Baa2 rating; prior ratings withdrawn",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "S&P assigns BBB+ ratings",
+          "detail": "S&P Global Ratings assigned BBB+ long-term issuer credit ratings with stable outlook to Sun Pharmaceutical Industries Limited and its wholly owned subsidiary, Sun Pharma Global Treasury Centre IFSC Limited.",
+          "source": "https://thewrap.in/india-data/company/SUNPHARMA",
+          "id": "SUNPHARMA|2026-12-15|S&P assigns BBB+ ratings",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "Business",
+          "category": "Mergers",
+          "summary": "Subsidiary merged into Organon & Co.",
+          "detail": "Sun Pharma America, Inc., a wholly owned subsidiary formed to facilitate the acquisition of Organon & Co., merged into Organon & Co. effective 11 December 2026 and ceased to exist as a separate entity.",
+          "source": "https://thewrap.in/india-data/company/SUNPHARMA",
+          "id": "SUNPHARMA|2026-12-11|Subsidiary merged into Organon & Co.",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-23",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Preliminary rating assigned to Sun Pharma GTC",
+          "detail": "S&P Global assigned a preliminary BBB+ long-term issuer credit rating with a stable outlook to Sun Pharma Global Treasury Centre IFSC Limited, an indirect wholly owned subsidiary of Sun Pharmaceutical Industries.",
+          "source": "https://thewrap.in/india-data/company/SUNPHARMA",
+          "id": "SUNPHARMA|2026-11-23|Preliminary rating assigned to Sun Pharma GTC",
+          "availableOn": "2026-11-23",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "TORNTPHARM",
+      "name": "Torrent Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "BOSCHLTD",
+      "name": "Bosch Ltd",
+      "industry": "Diversified Auto Components",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-27",
+          "type": "Capital",
+          "category": "Stock Split, Bonus Issue",
+          "summary": "1. Share subdivision record date fixed 2. Bonus issue record date fixed",
+          "detail": "1. Bosch Limited fixed December 23, 2026 as the record date for subdividing each ₹10 share into five ₹2 shares, subject to shareholder approval. 2. Bosch Limited fixed December 23, 2026 as the record date for a 3:1 bonus issue, subject to shareholder approval.",
+          "source": "https://thewrap.in/india-data/company/BOSCHLTD",
+          "id": "BOSCHLTD|2026-11-27|1. Share subdivision record date fixed 2. Bonus issue record date fixed",
+          "availableOn": "2026-11-27",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Capital",
+          "category": "Bonus Issue, Stock Split",
+          "summary": "1. Bonus issue approved 2. Share subdivision approved",
+          "detail": "1. The board approved a bonus issue of three fully paid-up shares for every one share held, subject to shareholder approval. 2. The board approved subdividing each Rs. 10 equity share, including the proposed bonus shares, into shares with a face value of Rs. 2, subject to shareholder approval.",
+          "source": "https://thewrap.in/india-data/company/BOSCHLTD",
+          "id": "BOSCHLTD|2026-11-20|1. Bonus issue approved 2. Share subdivision approved",
+          "availableOn": "2026-11-20",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "GROWW",
+      "name": "Billionbrains Garage Ventures Ltd",
+      "industry": "Finance Capital Markets Brokers",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Funding for subsidiary growth",
+          "detail": "Groww Invest Tech will acquire further shares in Groww IFSC for working capital and growth opportunities, with completion expected on or before June 2027.",
+          "source": "https://thewrap.in/india-data/company/GROWW",
+          "id": "GROWW|2026-12-15|Funding for subsidiary growth",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "APOLLOHOSP",
+      "name": "Apollo Hospitals Enterprise Ltd",
+      "industry": "Hospitals",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-14",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Coimbatore hospital project",
+          "detail": "Apollo Hospitals acquired approximately 3.25 acres of freehold land in Coimbatore for a proposed 500-bed hospital to support future expansion.",
+          "source": "https://thewrap.in/india-data/company/APOLLOHOSP",
+          "id": "APOLLOHOSP|2026-12-14|Coimbatore hospital project",
+          "availableOn": "2026-12-14",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "CIPLA",
+      "name": "Cipla Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-25",
+          "type": "Business",
+          "category": "USFDA or Pharma Regulators, Product Launches, Joint Ventures or Collaborations",
+          "summary": "1. US FDA approves generic Flovent HFA 2. Fluticasone HFA launched in the US 3. Cipla and Teva jointly developed Fluticasone HFA",
+          "detail": "1. The US FDA approved Cipla and Teva’s generic Fluticasone HFA inhaler in 110 mcg and 220 mcg strengths under an ANDA. 2. Cipla announced the launch of Fluticasone HFA MDI in the United States; Cipla will manufacture and supply it, while Teva will commercialize it. 3. Cipla and Teva jointly developed the product, with Cipla responsible for manufacturing and supply and Teva holding the ANDA and commercializing it.",
+          "source": "https://thewrap.in/india-data/company/CIPLA",
+          "id": "CIPLA|2026-11-25|1. US FDA approves generic Flovent HFA 2. Fluticasone HFA launched in the US 3. Cipla and Teva jointly developed Fluticasone HFA",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MARICO",
+      "name": "Marico Ltd",
+      "industry": "FMCG Personal Care",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Bonorizon stake acquisition completed",
+          "detail": "Marico Limited completed its acquisition of 51% of Bonorizon Consumer Ventures Private Limited on December 18, 2026.",
+          "source": "https://thewrap.in/india-data/company/MARICO",
+          "id": "MARICO|2026-12-18|Bonorizon stake acquisition completed",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-14",
+          "type": "Business update",
+          "category": "Business Updates",
+          "summary": "Renewable energy and emissions progress",
+          "detail": "Marico reported a 77.3% renewable energy share in FY2025-26 and carbon-neutral status for its Jalgaon and Perundurai facilities.",
+          "source": "https://thewrap.in/india-data/company/MARICO",
+          "id": "MARICO|2026-12-14|Renewable energy and emissions progress",
+          "availableOn": "2026-12-14",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MANKIND",
+      "name": "Mankind Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "NYKAA",
+      "name": "FSN E-Commerce Ventures Ltd",
+      "industry": "New age Platform E Retail",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Majority stake in 82°E",
+          "detail": "Nykaa announced the acquisition of a majority stake in Deepika Padukone’s skincare brand 82°E, to be rebranded as 82 East.",
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "id": "NYKAA|2026-12-15|Majority stake in 82°E",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Acquisition of 55% stake in 82 East",
+          "detail": "FSN E-Commerce Ventures approved the cash acquisition of a 55% stake in DPKA Universal Consumer Ventures Private Limited (82 East) for up to Rs. 40.4 Crores, with completion expected by January 31, 2027.",
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "id": "NYKAA|2026-12-15|Acquisition of 55% stake in 82 East",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-02",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Acquisition of Simply Nam completed",
+          "detail": "FSN E-Commerce Ventures completed the acquisition of 82% shareholding on a fully diluted basis in Simply Nam Beauty Private Limited, making it a subsidiary.",
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "id": "NYKAA|2026-12-02|Acquisition of Simply Nam completed",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Credit rating upgraded",
+          "detail": "CRISIL upgraded the rating on the Company’s long-term bank facilities to Crisil A+/Stable from Crisil A/Stable.",
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "id": "NYKAA|2026-12-01|Credit rating upgraded",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "COFORGE",
+      "name": "Coforge Ltd",
+      "industry": "IT Services",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-07",
+          "type": "Business",
+          "category": "Product Launches, Capacity Expansion or New Ventures",
+          "summary": "1. Coforge launches Cereleon 2. Plans to scale Cereleon’s AI engineering team",
+          "detail": "1. Coforge launched Cereleon, an AI-native engineering organization designed to scale enterprise AI transformation, with a founding cohort of more than 1,600 engineers and architects. 2. Coforge plans to add world-class AI engineering talent to Cereleon over the next four quarters.",
+          "source": "https://thewrap.in/india-data/company/COFORGE",
+          "id": "COFORGE|2026-12-07|1. Coforge launches Cereleon 2. Plans to scale Cereleon’s AI engineering team",
+          "availableOn": "2026-12-07",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-02",
+          "type": "Business",
+          "category": "Product Launches",
+          "summary": "AI agent development platform launched",
+          "detail": "Coforge launched its Nuuron-powered Agent Development Lifecycle platform, available immediately to help enterprises take AI agents from pilot to production.",
+          "source": "https://thewrap.in/india-data/company/COFORGE",
+          "id": "COFORGE|2026-12-02|AI agent development platform launched",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "Business",
+          "category": "Patents and Licences",
+          "summary": "AWS Forward Deployed Engineering competency",
+          "detail": "Coforge achieved Amazon Web Services’ Forward Deployed Engineering Competency, recognizing its validated expertise and customer success in deploying agentic AI systems.",
+          "source": "https://thewrap.in/india-data/company/COFORGE",
+          "id": "COFORGE|2026-11-30|AWS Forward Deployed Engineering competency",
+          "availableOn": "2026-11-30",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "Business",
+          "category": "Product Launches",
+          "summary": "Coforge Nuuron vulnerability remediation capabilities",
+          "detail": "Coforge announced expanded Nuuron capabilities combining AI agents, forward deployed engineers and human oversight to accelerate enterprise vulnerability remediation.",
+          "source": "https://thewrap.in/india-data/company/COFORGE",
+          "id": "COFORGE|2026-11-25|Coforge Nuuron vulnerability remediation capabilities",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ATHERENERG",
+      "name": "Ather Energy Ltd",
+      "industry": "Auto Two and Three Wheelers",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-01",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Nomura group meeting",
+          "detail": "Ather Energy will participate in a physical group meeting organized by Nomura in Bengaluru on December 9, 2026.",
+          "source": "https://thewrap.in/india-data/company/ATHERENERG",
+          "id": "ATHERENERG|2026-12-01|Nomura group meeting",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "INDOMIM",
+      "name": "Indo-MIM Ltd",
+      "industry": "Engineering Light General",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-30",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Institutional investor meet",
+          "detail": "Company officials are scheduled to meet analysts and institutional investors at the Doddaballapur plant on December 10, 2026, in physical one-on-one and/or group meetings.",
+          "source": "https://thewrap.in/india-data/company/INDOMIM",
+          "id": "INDOMIM|2026-11-30|Institutional investor meet",
+          "availableOn": "2026-11-30",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ASTERDM",
+      "name": "Aster DM Quality Care Ltd",
+      "industry": "Hospitals",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-08",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Aster Hospital, Trivandrum opening planned",
+          "detail": "Aster DM Quality Care plans to open a 454-bed hospital in Thiruvananthapuram in February 2027, with an investment of ₹555 crore.",
+          "source": "https://thewrap.in/india-data/company/ASTERDM",
+          "id": "ASTERDM|2026-12-08|Aster Hospital, Trivandrum opening planned",
+          "availableOn": "2026-12-08",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "KALYANKJIL",
+      "name": "Kalyan Jewellers India Ltd",
+      "industry": "Diamond Gems and Jewellery",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-20",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "UBS Asian Consumer Corporate Day and NDR group meeting",
+          "detail": "Kalyan Jewellers scheduled a physical group meeting for investors and analysts on November 25 and 26, 2026, at the UBS Asian Consumer Corporate Day 2026 and NDR.",
+          "source": "https://thewrap.in/india-data/company/KALYANKJIL",
+          "id": "KALYANKJIL|2026-11-20|UBS Asian Consumer Corporate Day and NDR group meeting",
+          "availableOn": "2026-11-20",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "name": "Navin Fluorine International Ltd",
+      "industry": "Chemicals Fluorine",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "providerCheckedThrough": "2026-12-18"
+      },
+      "events": [
+        {
+          "date": "2026-12-11",
+          "type": "Capital",
+          "category": "Stock Split",
+          "summary": "Board approves 1:2 share split",
+          "detail": "The Board approved a split of each ₹2 equity share into two ₹1 shares, subject to member and other required approvals; the record date will be announced later.",
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR",
+          "id": "NAVINFLUOR|2026-12-11|Board approves 1:2 share split",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "id": "NAVINFLUOR|2026-11-12|Additional HFC capacity commenced commercial operations",
+          "date": "2026-11-12",
+          "availableOn": "2026-11-12",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "HFC capacity",
+          "summary": "Additional HFC capacity commenced commercial operations",
+          "detail": "At Surat, additional capacity of up to 15,000 MTPA R32-equivalent entered commercial operation; ramp-up is expected to be progressive.",
+          "stage": "commercialized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR"
+        },
+        {
+          "id": "NAVINFLUOR|2026-10-29|HFO supply contract extended",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "HFO supply",
+          "summary": "HFO supply contract extended",
+          "detail": "NFASL extended its contract with Solstice through December 2032; provider reported approximately $590 million total contract value, not annual revenue.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR"
+        },
+        {
+          "id": "NAVINFLUOR|2026-09-29|Dahej MPP debottlenecking commissioned",
+          "date": "2026-09-29",
+          "availableOn": "2026-09-29",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Dahej capacity",
+          "summary": "Dahej MPP debottlenecking commissioned",
+          "detail": "Commercial production and dispatch commenced at the subsidiary's Dahej facility.",
+          "stage": "commercialized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR"
+        },
+        {
+          "id": "NAVINFLUOR|2026-02-08|Hydrofluoric acid capacity production headline",
+          "date": "2026-02-08",
+          "availableOn": "2026-02-08",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "HF capacity",
+          "summary": "Hydrofluoric acid capacity production headline",
+          "detail": "Older provider headline reports commercial production from a new 40,000 TPA capacity; detailed source was not returned.",
+          "stage": "commercialized",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR"
+        },
+        {
+          "id": "NAVINFLUOR|2026-01-04|cGMP-4 production headline",
+          "date": "2026-01-04",
+          "availableOn": "2026-01-04",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "CDMO capacity",
+          "summary": "cGMP-4 production headline",
+          "detail": "Older headline reports commencement of production at new cGMP-4 plant; detailed filing unavailable in retrieved feed.",
+          "stage": "commercialized",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 892.4,
+          "revenueYoY": 47.2,
+          "ebitda": 307.6,
+          "opm": 34.5,
+          "pat": 185.4,
+          "patYoY": 121.8,
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 937.7,
+          "revenueYoY": 33.8,
+          "ebitda": 321.2,
+          "opm": 34.2,
+          "pat": 212.6,
+          "patYoY": 123.9,
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 1045.1,
+          "revenueYoY": 44.1,
+          "ebitda": 357.1,
+          "opm": 34.2,
+          "pat": 243.3,
+          "patYoY": 107.7,
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 1190.7,
+          "revenueYoY": 57,
+          "ebitda": 407.5,
+          "opm": 34.2,
+          "pat": 269.2,
+          "patYoY": 81.5,
+          "source": "https://thewrap.in/india-data/company/NAVINFLUOR",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-18",
+        "observedOn": "2026-12-20",
+        "driver": "Fluorochemical volume, HFC capacity and long-term HFO supply contract",
+        "thesis": "Revenue has risen over the last four reported quarters, while the company reports incremental capacity entering commercial operation and a longer-term HFO supply arrangement.",
+        "risk": "Contract total value is spread across years, not current revenue. Ramp-up, demand, project execution and margin sustainability require follow-up.",
+        "milestone": "Track HFC ramp-up, Dahej utilization and execution of the extended HFO supply contract.",
+        "grade": "B",
+        "gradeReason": "Documented operating developments and financial trends; direct linkage and original filings not fully verified.",
+        "source": "https://thewrap.in/india-data/company/NAVINFLUOR"
+      }
+    },
+    {
+      "ticker": "POONAWALLA",
+      "name": "Poonawalla Fincorp Ltd",
+      "industry": "Conglomerate Backed NBFC",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "QIP allotment",
+          "detail": "Poonawalla Fincorp allotted 62,499,998 equity shares to qualified institutional buyers at ₹480 per share, raising ₹30,000 million.",
+          "source": "https://thewrap.in/india-data/company/POONAWALLA",
+          "id": "POONAWALLA|2026-12-04|QIP allotment",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-01",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "Preferential issue of equity shares",
+          "detail": "The board approved a preferential issue of 98,77,909 equity shares to promoter Rising Sun Holdings Private Limited for an aggregate consideration of up to Rs. 4,999,999,977.62, subject to shareholder approval.",
+          "source": "https://thewrap.in/india-data/company/POONAWALLA",
+          "id": "POONAWALLA|2026-12-01|Preferential issue of equity shares",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "Allotment of non-convertible debentures",
+          "detail": "Poonawalla Fincorp allotted ₹500 crore of secured, redeemable non-convertible debentures under PFL NCD Series H1 FY 2026-27 Re-Issuance I.",
+          "source": "https://thewrap.in/india-data/company/POONAWALLA",
+          "id": "POONAWALLA|2026-11-25|Allotment of non-convertible debentures",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "₹500 crore NCD issue approved",
+          "detail": "Poonawalla Fincorp approved a private placement of secured, rated, listed non-convertible debentures for up to ₹500 crore.",
+          "source": "https://thewrap.in/india-data/company/POONAWALLA",
+          "id": "POONAWALLA|2026-11-19|₹500 crore NCD issue approved",
+          "availableOn": "2026-11-19",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MEDANTA",
+      "name": "Global Health Ltd",
+      "industry": "Hospitals",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-17",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Investor meeting scheduled",
+          "detail": "Global Health Limited’s management is scheduled to hold a virtual one-to-one meeting with IIFL Capital on December 22, 2026.",
+          "source": "https://thewrap.in/india-data/company/MEDANTA",
+          "id": "MEDANTA|2026-12-17|Investor meeting scheduled",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Investor meeting scheduled",
+          "detail": "Global Health Limited’s management is scheduled to meet investors and analysts in Lucknow on December 17, 2026, in person.",
+          "source": "https://thewrap.in/india-data/company/MEDANTA",
+          "id": "MEDANTA|2026-12-11|Investor meeting scheduled",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Institutional investor meetings",
+          "detail": "Global Health Limited’s management is scheduled to meet investors and analysts in Mumbai in person on December 8 and 9, 2026, for one-to-one and group meetings.",
+          "source": "https://thewrap.in/india-data/company/MEDANTA",
+          "id": "MEDANTA|2026-12-03|Institutional investor meetings",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Institutional investor meetings scheduled",
+          "detail": "Global Health Limited’s management is scheduled to meet Wellington Management Group and HDFC Mutual Fund in person in Noida on November 30, 2026.",
+          "source": "https://thewrap.in/india-data/company/MEDANTA",
+          "id": "MEDANTA|2026-11-24|Institutional investor meetings scheduled",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ANANDRATHI",
+      "name": "Anand Rathi Wealth Ltd",
+      "industry": "Finance Capital Markets Wealth Management",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ZETWERK",
+      "name": "Zetwerk Manufacturing Businesses Ltd",
+      "industry": "Engineering - Light - General - Medium / Small",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Acquisition of OGO Energy India",
+          "detail": "Zetwerk will acquire 100% of OGO Energy India Pvt. Ltd. from Ogo Energy Holdings Pte. Ltd. for ₹8 crore to strengthen its battery and power electronics capabilities.",
+          "source": "https://thewrap.in/india-data/company/ZETWERK",
+          "id": "ZETWERK|2026-12-04|Acquisition of OGO Energy India",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "DHOOTTRANS",
+      "name": "Dhoot Transmission Ltd",
+      "industry": "Electric Equipment General",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Non-deal roadshow in Singapore",
+          "detail": "Dhoot Transmission will hold in-person one-on-one and group meetings with institutional investors in Singapore on December 16 and 17, 2026.",
+          "source": "https://thewrap.in/india-data/company/DHOOTTRANS",
+          "id": "DHOOTTRANS|2026-12-15|Non-deal roadshow in Singapore",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "RUBICON",
+      "name": "Rubicon Research Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-12",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "USFDA inspection closure",
+          "detail": "Rubicon Research received the USFDA Establishment Inspection Report on December 11, 2026, formally closing the pre-approval inspection of its Pithampur manufacturing facility.",
+          "source": "https://thewrap.in/india-data/company/RUBICON",
+          "id": "RUBICON|2026-12-12|USFDA inspection closure",
+          "availableOn": "2026-12-12",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "USFDA inspection concluded with VAI status",
+          "detail": "The USFDA issued an EIR for Rubicon Research’s Satara manufacturing facility following its October 2026 inspection, with a VAI classification and one procedural Form 483 observation.",
+          "source": "https://thewrap.in/india-data/company/RUBICON",
+          "id": "RUBICON|2026-12-11|USFDA inspection concluded with VAI status",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "URBANCO",
+      "name": "Urban Company Ltd",
+      "industry": "E Commerce Platform Utility",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-26",
+          "type": "Business",
+          "category": "Product Launches, Capacity Expansion or New Ventures",
+          "summary": "1. Native air conditioners launched 2. Entry into air conditioner category",
+          "detail": "1. Urban Company announced Native Ultra and Native Ultra Air residential air conditioners for the Indian market, with pre-bookings opening November 26, 2026, on its app from ₹55,499 onwards. 2. Urban Company added residential air conditioners to its Native product portfolio, with pre-bookings starting November 26, 2026.",
+          "source": "https://thewrap.in/india-data/company/URBANCO",
+          "id": "URBANCO|2026-11-26|1. Native air conditioners launched 2. Entry into air conditioner category",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "QIP allotment of ₹2,500 crore",
+          "detail": "Urban Company completed its QIP, allotting 16,02,56,410 equity shares at ₹156 per share and raising ₹2,500 crore.",
+          "source": "https://thewrap.in/india-data/company/URBANCO",
+          "id": "URBANCO|2026-11-20|QIP allotment of ₹2,500 crore",
+          "availableOn": "2026-11-20",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "QIP allotment",
+          "detail": "Urban Company allotted 16,02,56,410 equity shares to qualified institutional buyers at ₹156 per share, raising approximately ₹2,500 crore through a QIP.",
+          "source": "https://thewrap.in/india-data/company/URBANCO",
+          "id": "URBANCO|2026-11-19|QIP allotment",
+          "availableOn": "2026-11-19",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Residential air conditioners added to Native segment",
+          "detail": "The Board approved adding residential air conditioners to the Company’s Native segment product portfolio as a new line of business.",
+          "source": "https://thewrap.in/india-data/company/URBANCO",
+          "id": "URBANCO|2026-11-19|Residential air conditioners added to Native segment",
+          "availableOn": "2026-11-19",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AETHER",
+      "name": "Aether Industries Ltd",
+      "industry": "Specialty Chemicals",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "providerCheckedThrough": "2026-12-18"
+      },
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations, Capacity Expansion or New Ventures",
+          "summary": "1. Joint venture with BASF for light stabilizers 2. Planned HALS manufacturing plant at Panoli",
+          "detail": "1. Aether signed a joint venture agreement with BASF Nederland B.V. to form an India-based company manufacturing light stabilizers, initially focused on HALS. 2. The proposed joint venture plans a new plant at Aether’s Magnum Site in Panoli, with construction planned to begin in 2027 and operations expected in 2028.",
+          "source": "https://thewrap.in/india-data/company/AETHER",
+          "id": "AETHER|2026-12-04|1. Joint venture with BASF for light stabilizers 2. Planned HALS manufacturing plant at Panoli",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "id": "AETHER|2026-10-30|Site 3 and Site 5 production ramp-up",
+          "date": "2026-10-30",
+          "availableOn": "2026-10-30",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Magnum capacity",
+          "summary": "Site 3 and Site 5 production ramp-up",
+          "detail": "Commercial production started at Site 3; two Site 5 blocks began operation in Q1 FY27. Semiconductor sales began in October; further blocks targeted for Q3 FY27.",
+          "stage": "commercialized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/AETHER"
+        },
+        {
+          "id": "AETHER|2026-11-17|Dedicated DRA facility for Baker Petrolite",
+          "date": "2026-11-17",
+          "availableOn": "2026-11-17",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Contract manufacturing",
+          "summary": "Dedicated DRA facility for Baker Petrolite",
+          "detail": "Long-term agreement for a dedicated Panoli manufacturing facility; the value and ramp schedule are not stated in the retrieved summary.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/AETHER"
+        },
+        {
+          "id": "AETHER|2026-06-28|New manufacturing site production began",
+          "date": "2026-06-28",
+          "availableOn": "2026-06-28",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Manufacturing capacity",
+          "summary": "New manufacturing site production began",
+          "detail": "Older filing headline indicates commercial production commenced; detailed capacity and revenue evidence not available in retrieved feed.",
+          "stage": "commercialized",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/AETHER"
+        },
+        {
+          "id": "AETHER|2026-08-02|Dow India collaboration",
+          "date": "2026-08-02",
+          "availableOn": "2026-08-02",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Collaboration",
+          "summary": "Dow India collaboration",
+          "detail": "Older headline reports a collaboration agreement; scope and commercial value not verified.",
+          "stage": "announced",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/AETHER"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 317.1,
+          "revenueYoY": 44.4,
+          "ebitda": 110.6,
+          "opm": 34.9,
+          "pat": 64.5,
+          "patYoY": 48.6,
+          "source": "https://thewrap.in/india-data/company/AETHER",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 305.1,
+          "revenueYoY": 27,
+          "ebitda": 82.7,
+          "opm": 27.1,
+          "pat": 54,
+          "patYoY": 7.4,
+          "source": "https://thewrap.in/india-data/company/AETHER",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 326.6,
+          "revenueYoY": 27.5,
+          "ebitda": 102.8,
+          "opm": 31.5,
+          "pat": 62.7,
+          "patYoY": 33.4,
+          "source": "https://thewrap.in/india-data/company/AETHER",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 347.2,
+          "revenueYoY": null,
+          "ebitda": 110.4,
+          "opm": 31.8,
+          "pat": 68,
+          "patYoY": 26,
+          "source": "https://thewrap.in/india-data/company/AETHER",
+          "notes": "Revenue growth discrepancy: TheWrap financial series 26.2%; StockScans 24.0%; company presentation summary 23.96%. YoY omitted pending reconciliation."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-18",
+        "observedOn": "2026-12-20",
+        "driver": "Specialty chemicals, contracted manufacturing and new production capacity",
+        "thesis": "Commercial production and contracted projects are progressing, with further capacity planned. Revenue increased year over year in each reported quarter; margin varies by quarter.",
+        "risk": "Planned ventures and commissioning targets are not realized revenue. Reported Q2 sales growth differs between providers and the company presentation.",
+        "milestone": "Magnum production block commercialization and dedicated DRA/HALS project milestones.",
+        "grade": "B",
+        "gradeReason": "Documented operating developments and financial trends; direct linkage and original filings not fully verified.",
+        "source": "https://thewrap.in/india-data/company/AETHER"
+      }
+    },
+    {
+      "ticker": "THELEELA",
+      "name": "Leela Palaces Hotels & Resorts Ltd",
+      "industry": "Hotels",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-26",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Hotel management agreements for two resorts",
+          "detail": "The Leela signed hotel management agreements with the Sheeraj Group to manage two new luxury resorts in the Andaman and Nicobar Islands.",
+          "source": "https://thewrap.in/india-data/company/THELEELA",
+          "id": "THELEELA|2026-11-26|Hotel management agreements for two resorts",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MINDACORP",
+      "name": "Minda Corporation Ltd",
+      "industry": "Diversified Auto Components",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-10",
+          "type": "Business",
+          "category": "Acquisitions, Capacity Expansion or New Ventures",
+          "summary": "1. Additional investment in Spark Minda Toyodenso India 2. New wiring harness facility at Pithampur 3. New connecting systems facility at Greater Noida",
+          "detail": "1. Minda Corporation approved an additional cash investment of up to Rs. 30 Crores in its existing joint venture, Spark Minda Toyodenso India, through a subscription to new equity shares, with its ownership percentage unchanged. 2. The board approved a new wiring harness manufacturing facility at Pithampur, Madhya Pradesh, with approximately Rs. 60 Crore in project expenditure and planned capacity addition of 4 lines (3150 nos. / day) in the second quarter of FY 2027-28. 3. The board approved a new Connecting Systems & Technology manufacturing facility at Greater Noida, Uttar Pradesh, with approximately Rs. 37 Crore in project expenditure and planned capacity addition of 230 cr. units during the first quarter of FY 2027-28.",
+          "source": "https://thewrap.in/india-data/company/MINDACORP",
+          "id": "MINDACORP|2026-12-10|1. Additional investment in Spark Minda Toyodenso India 2. New wiring harness facility at Pithampur 3. New connecting systems facility at Greater Noida",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-10",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "1. New Wiring Harness manufacturing facility at Pithampur 2. New Connecting Systems & Technology facility at Greater Noida",
+          "detail": "1. The board approved a new Wiring Harness facility at Pithampur, Madhya Pradesh, with approximately Rs. 60 Crore expenditure and capacity addition of 4 lines (3150 nos. / day), expected in the second quarter of FY 2027-28. 2. The board approved a new Connecting Systems & Technology manufacturing facility at Greater Noida, Uttar Pradesh, with approximately Rs. 37 Crore expenditure and capacity addition of 230 cr. units, expected during the first quarter of FY 2027-28.",
+          "source": "https://thewrap.in/india-data/company/MINDACORP",
+          "id": "MINDACORP|2026-12-10|1. New Wiring Harness manufacturing facility at Pithampur 2. New Connecting Systems & Technology facility at Greater Noida",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "Warrant conversion and equity allotment",
+          "detail": "Minda Corporation allotted 76,50,000 equity shares to promoter Minda Capital Private Limited upon conversion of warrants, after receiving the balance subscription amount of Rs. 315,56,25,000/-; the original issue price was Rs. 550.00/- per warrant.",
+          "source": "https://thewrap.in/india-data/company/MINDACORP",
+          "id": "MINDACORP|2026-11-26|Warrant conversion and equity allotment",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SHADOWFAX",
+      "name": "Shadowfax Technologies Ltd",
+      "industry": "Logistics",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Risk / regulatory",
+          "category": "Regulator Actions and Insolvency",
+          "summary": "Insolvency application proposed against the company",
+          "detail": "Vivriti Capital served Shadowfax an advance copy of a proposed Section 9 IBC application before the NCLT, alleging a default of Rs. 5,90,70,313; the company disputes the claim, and the application is subject to NCLT scrutiny.",
+          "source": "https://thewrap.in/india-data/company/SHADOWFAX",
+          "id": "SHADOWFAX|2026-12-16|Insolvency application proposed against the company",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Acquisition of Wefast (Borzo India) business assets",
+          "detail": "Shadowfax has signed definitive agreements to acquire Wefast’s India business assets and intellectual property from Wefast India and Incrin for USD 2.5 million in cash; closing is pending agreed conditions.",
+          "source": "https://thewrap.in/india-data/company/SHADOWFAX",
+          "id": "SHADOWFAX|2026-11-25|Acquisition of Wefast (Borzo India) business assets",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Acquisition of WeFast",
+          "detail": "Shadowfax announced the acquisition of WeFast (Borzo India) for ₹23.3 crore, marking its entry into on-demand intra-city logistics.",
+          "source": "https://thewrap.in/india-data/company/SHADOWFAX",
+          "id": "SHADOWFAX|2026-11-24|Acquisition of WeFast",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Purchase of technology, intellectual property and business assets",
+          "detail": "—",
+          "source": "https://thewrap.in/india-data/company/SHADOWFAX",
+          "id": "SHADOWFAX|2026-11-24|Purchase of technology, intellectual property and business assets",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "JUBLPHARMA",
+      "name": "Jubilant Pharmova Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators, Earnings Call or Presentation, Investor Meetings, Business Updates",
+          "summary": "1. FDA Fast Track designation for JBI-802 2. INDs cleared for JBI-802 in ET and PV 3. ASH 2026 oral presentation 4. KOL event in New Orleans 5. JBI-802 clinical-trial progress",
+          "detail": "1. The FDA granted Fast Track designation to Jubilant Therapeutics’ JBI-802 for adults with essential thrombocythemia on December 11, 2026. 2. The FDA cleared Jubilant Therapeutics’ IND applications for JBI-802 for the treatment of essential thrombocythemia and polycythemia vera. 3. Jubilant Therapeutics reported that JBI-802 Phase 1/2 study data were presented in an oral session at the ASH 2026 Annual Meeting on December 14, 2026. 4. Jubilant Therapeutics hosted an in-person and webcast event in New Orleans on December 14, 2026, for clinicians, investors, research analysts and industry partners. 5. Jubilant Therapeutics reported that JBI-802 dose escalation is complete, with backfill enrollment in ET and PV ongoing, and highlighted preliminary Phase 1/2 results.",
+          "source": "https://thewrap.in/india-data/company/JUBLPHARMA",
+          "id": "JUBLPHARMA|2026-12-16|1. FDA Fast Track designation for JBI-802 2. INDs cleared for JBI-802 in ET and PV 3. ASH 2026 oral presentation 4. KOL event in New Orleans 5. JBI-802 clinical-trial progress",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Risk / regulatory",
+          "category": "Earnings Call or Presentation, USFDA or Pharma Regulators",
+          "summary": "1. Q2 and H1 FY2027 earnings webinar transcript 2. Spokane facility inspection outcome",
+          "detail": "1. Jubilant Pharmova filed the transcript of its Q2 and H1 FY2027 earnings webinar held on November 16, 2026. 2. The company said its Spokane sterile injectables facility received a VAI inspection status.",
+          "source": "https://thewrap.in/india-data/company/JUBLPHARMA",
+          "id": "JUBLPHARMA|2026-11-20|1. Q2 and H1 FY2027 earnings webinar transcript 2. Spokane facility inspection outcome",
+          "availableOn": "2026-11-20",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "HONASA",
+      "name": "Honasa Consumer Ltd",
+      "industry": "New age Platform E Retail",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Incorporation of nutraceutical subsidiary",
+          "detail": "Honasa Health incorporated Her Biology Health Private Limited as a wholly-owned subsidiary to undertake nutraceutical business, making it a step-down wholly-owned subsidiary of Honasa Consumer.",
+          "source": "https://thewrap.in/india-data/company/HONASA",
+          "id": "HONASA|2026-12-16|Incorporation of nutraceutical subsidiary",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "industry": "Plastics Plastic and Plastic Products",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "providerCheckedThrough": "2026-12-18"
+      },
+      "events": [
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "1. Abu Dhabi medical-device manufacturing facility planned 2. Partnership with Abu Dhabi Investment Office",
+          "detail": "1. Shaily plans to establish an advanced medical-device manufacturing facility in Abu Dhabi with capacity for 150 million injection devices annually, serving as its first healthcare manufacturing operation outside India and its regional headquarters. 2. Shaily announced the planned facility in partnership with the Abu Dhabi Investment Office; the release does not state an investment amount or ownership split.",
+          "source": "https://thewrap.in/india-data/company/SHAILY",
+          "id": "SHAILY|2026-12-17|1. Abu Dhabi medical-device manufacturing facility planned 2. Partnership with Abu Dhabi Investment Office",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "1. Medical-device plant in Abu Dhabi 2. Agreement with Abu Dhabi Investment Office",
+          "detail": "1. Shaily Engineering Plastics entered into an agreement with the Abu Dhabi Investment Office in connection with establishing a medical-device manufacturing plant in Abu Dhabi, with ADIO support subject to project milestones and KPIs. 2. Shaily Engineering Plastics entered into an agreement with ADIO for support connected with the planned medical-device plant, subject to project milestones and KPIs.",
+          "source": "https://thewrap.in/india-data/company/SHAILY",
+          "id": "SHAILY|2026-12-17|1. Medical-device plant in Abu Dhabi 2. Agreement with Abu Dhabi Investment Office",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "id": "SHAILY|2026-10-30|Pen manufacturing expansion and UAE project",
+          "date": "2026-10-30",
+          "availableOn": "2026-10-30",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Medical devices",
+          "summary": "Pen manufacturing expansion and UAE project",
+          "detail": "The presentation reported 25 million pens of additional capacity under commissioning/validation and a planned UAE facility at AED 130–150 million investment and 75 million pens annual capacity.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SHAILY"
+        },
+        {
+          "id": "SHAILY|2026-11-06|UAE medical-device subsidiary formed",
+          "date": "2026-11-06",
+          "availableOn": "2026-11-06",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Medical devices",
+          "summary": "UAE medical-device subsidiary formed",
+          "detail": "Wholly owned subsidiary incorporated in Abu Dhabi for pen-injector manufacturing.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SHAILY"
+        },
+        {
+          "id": "SHAILY|2026-05-24|New device technology regulatory approval headline",
+          "date": "2026-05-24",
+          "availableOn": "2026-05-24",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Medical devices",
+          "summary": "New device technology regulatory approval headline",
+          "detail": "Older provider headline reports approval; regulator, product and commercial scope not verified in retrieved details.",
+          "stage": "announced",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/SHAILY"
+        },
+        {
+          "id": "SHAILY|2026-03-01|New order headline",
+          "date": "2026-03-01",
+          "availableOn": "2026-03-01",
+          "observedOn": "2026-12-20",
+          "type": "Business",
+          "category": "Orders",
+          "summary": "New order headline",
+          "detail": "Older headline mentions an order valued at ₹423 crore; contract terms and confirmation are not available in the retrieved feed.",
+          "stage": "unclassified",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/SHAILY"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 250.5,
+          "revenueYoY": 26.8,
+          "ebitda": 66.3,
+          "opm": 26.5,
+          "pat": 37.4,
+          "patYoY": 48.4,
+          "source": "https://thewrap.in/india-data/company/SHAILY",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 236.8,
+          "revenueYoY": 8.7,
+          "ebitda": 65.6,
+          "opm": 27.7,
+          "pat": 40.2,
+          "patYoY": 40.5,
+          "source": "https://thewrap.in/india-data/company/SHAILY",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 280.7,
+          "revenueYoY": 13.8,
+          "ebitda": 83.1,
+          "opm": 29.6,
+          "pat": 48,
+          "patYoY": 16.7,
+          "source": "https://thewrap.in/india-data/company/SHAILY",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        },
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "basis": "consolidated",
+          "revenue": 319.5,
+          "revenueYoY": 24.5,
+          "ebitda": 97.1,
+          "opm": 30.4,
+          "pat": 61.3,
+          "patYoY": 19.5,
+          "source": "https://thewrap.in/india-data/company/SHAILY",
+          "notes": "Provider consolidated financials; individual release date not captured; availableOn conservatively assigned to snapshot as-of date."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-18",
+        "observedOn": "2026-12-20",
+        "driver": "Medical-device and injection-device capacity expansion",
+        "thesis": "Quarterly revenue and operating margin improved from FY26 Q4 to FY27 Q2. UAE facility and pen-capacity expansion may add future manufacturing capacity, but announcements are not realized sales.",
+        "risk": "The Abu Dhabi plan shows 75 million pens in the October presentation and 150 million injection devices in December; scope/units may differ. Confirm comparable capacity before treating this as an increase.",
+        "milestone": "Commission and validate pen-capacity addition; track UAE project milestones.",
+        "grade": "B",
+        "gradeReason": "Documented operating developments and financial trends; direct linkage and original filings not fully verified.",
+        "source": "https://thewrap.in/india-data/company/SHAILY"
+      }
+    },
+    {
+      "ticker": "ACE",
+      "name": "Action Construction Equipment Ltd",
+      "industry": "Capital Goods EPC and Cranes",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-10",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Analyst/investor meeting scheduled",
+          "detail": "Action Construction Equipment Limited scheduled a one-on-one meeting with Lunate Capital in Faridabad on December 15, 2026.",
+          "source": "https://thewrap.in/india-data/company/ACE",
+          "id": "ACE|2026-12-10|Analyst/investor meeting scheduled",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ANURAS",
+      "name": "Anupam Rasayan India Ltd",
+      "industry": "Specialty Chemicals",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-19",
+          "type": "Routine",
+          "category": "Investor Meetings, Earnings Call or Presentation",
+          "summary": "1. Non-deal roadshow 2. Q2 and half-year FY 2026–27 investor presentation",
+          "detail": "1. Company officials are scheduled to meet investors in a Non-Deal Roadshow organised by Investec in Mumbai from November 25 to 27, 2026. 2. The company says its Q2 and half-year FY 2026–27 investor presentation will be used during the scheduled investor event and is available on its website.",
+          "source": "https://thewrap.in/india-data/company/ANURAS",
+          "id": "ANURAS|2026-11-19|1. Non-deal roadshow 2. Q2 and half-year FY 2026–27 investor presentation",
+          "availableOn": "2026-11-19",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SEDEMAC",
+      "name": "Sedemac Mechatronics Ltd",
+      "industry": "Electronics Power Devices and Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "PGIL",
+      "name": "Pearl Global Industries Ltd",
+      "industry": "Textiles Readymade Apparel",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "type": "Business",
+          "category": "Fund Raising, Joint Ventures or Collaborations",
+          "summary": "1. STYLEM to acquire 49% stake in Singapore subsidiary 2. STYLEM joins Singapore subsidiary as JV partner",
+          "detail": "1. STYLEM Singapore will subscribe for 49,000 new shares in Pearl Global Fashion Singapore, giving it a 49% stake and diluting Pearl Global’s effective holding to 51%. 2. Pearl Global’s subsidiary and STYLEM agreed to make Pearl Global Fashion Singapore a 51:49 joint venture to support business growth and expand its reach in Japan.",
+          "source": "https://thewrap.in/india-data/company/PGIL",
+          "id": "PGIL|2026-12-15|1. STYLEM to acquire 49% stake in Singapore subsidiary 2. STYLEM joins Singapore subsidiary as JV partner",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "Business",
+          "category": "Fund Raising, Joint Ventures or Collaborations",
+          "summary": "1. Fresh equity subscription in Singapore subsidiary 2. Joint venture with STYLEM in Singapore",
+          "detail": "1. Pearl Global (HK) Limited approved subscribing to 50,999 new shares in Pearl Global Fashion Singapore Pte. Limited for USD 50,999. 2. Pearl Global and STYLEM will operate Pearl Global Fashion Singapore Pte. Limited as a joint venture trading company, with shareholding of 51% and 49%, respectively.",
+          "source": "https://thewrap.in/india-data/company/PGIL",
+          "id": "PGIL|2026-12-15|1. Fresh equity subscription in Singapore subsidiary 2. Joint venture with STYLEM in Singapore",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SHREEJISPG",
+      "name": "Shreeji Shipping Global Ltd",
+      "industry": "Shipping and Dredging",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-17",
+          "type": "Capital",
+          "category": "Stock Split",
+          "summary": "Share subdivision approved",
+          "detail": "Shareholders approved subdividing the company’s equity shares from a face value of Rs. 10 to Rs. 2 per share.",
+          "source": "https://thewrap.in/india-data/company/SHREEJISPG",
+          "id": "SHREEJISPG|2026-12-17|Share subdivision approved",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AKUMS",
+      "name": "Akums Drugs & Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-26",
+          "type": "Routine",
+          "category": "Earnings Call or Presentation, Investor Meetings",
+          "summary": "1. Investor presentation 2. Investor and analyst meetings",
+          "detail": "1. Akums Drugs and Pharmaceuticals filed its November 2026 investor presentation for investor and analyst meetings scheduled for November 26 and 27, 2026. 2. Investor and analyst meetings were scheduled for November 26 and 27, 2026.",
+          "source": "https://thewrap.in/india-data/company/AKUMS",
+          "id": "AKUMS|2026-11-26|1. Investor presentation 2. Investor and analyst meetings",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Non-deal roadshow",
+          "detail": "Akums Drugs and Pharmaceuticals will participate in a physical non-deal roadshow in Mumbai on November 26, 2026.",
+          "source": "https://thewrap.in/india-data/company/AKUMS",
+          "id": "AKUMS|2026-11-24|Non-deal roadshow",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-23",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Non-deal roadshow",
+          "detail": "Akums Drugs and Pharmaceuticals will participate in a physical non-deal roadshow in Mumbai on November 27, 2026.",
+          "source": "https://thewrap.in/india-data/company/AKUMS",
+          "id": "AKUMS|2026-11-23|Non-deal roadshow",
+          "availableOn": "2026-11-23",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SYMBIOTEC",
+      "name": "Symbiotec Pharmalab Ltd",
+      "industry": "Pharma API",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-05",
+          "type": "Risk / regulatory",
+          "category": "Regulator Actions and Insolvency",
+          "summary": "NCLT compounding order",
+          "detail": "NCLT directed Symbiotec Pharmalab to pay a ₹2,67,500 compounding fee for its historical failure to appoint a whole-time Company Secretary; the Managing Director was separately directed to pay the same amount.",
+          "source": "https://thewrap.in/india-data/company/SYMBIOTEC",
+          "id": "SYMBIOTEC|2026-12-05|NCLT compounding order",
+          "availableOn": "2026-12-05",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AARTIPHARM",
+      "name": "Aarti Pharmalabs Ltd",
+      "industry": "Pharma API",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Analyst/investor meeting scheduled",
+          "detail": "Aarti Pharmalabs scheduled a group and/or one-on-one analyst and institutional investor meeting in Mumbai on December 23, 2026, in physical and/or virtual mode.",
+          "source": "https://thewrap.in/india-data/company/AARTIPHARM",
+          "id": "AARTIPHARM|2026-12-18|Analyst/investor meeting scheduled",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SETL",
+      "name": "Standard Engineering Technology Ltd",
+      "industry": "Glass lining Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-09",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "1. Telangana AI datacenter manufacturing capacity 2. MoU with Government of Telangana",
+          "detail": "1. Subsidiary GScale Energy signed an MoU with the Government of Telangana to invest approximately ₹1,000 crore to establish and expand manufacturing capacity for AI datacenter infrastructure in the state. 2. GScale Energy signed an MoU with the Government of Telangana for investment in AI datacenter infrastructure manufacturing in the state.",
+          "source": "https://thewrap.in/india-data/company/SETL",
+          "id": "SETL|2026-12-09|1. Telangana AI datacenter manufacturing capacity 2. MoU with Government of Telangana",
+          "availableOn": "2026-12-09",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations, Capacity Expansion or New Ventures",
+          "summary": "1. Strategic partnership MoU 2. Hyderabad factory nearing operations",
+          "detail": "1. Subsidiary GScale Energy signed an MoU with Schneider Electric India to use Schneider Electric technology and products in manufacturing power systems and modular solutions for Indian AI datacenters. 2. GScale Energy’s new Hyderabad factory is being built for manufacturing datacenter power, cooling and modular systems and is expected to commence operations in January 2027.",
+          "source": "https://thewrap.in/india-data/company/SETL",
+          "id": "SETL|2026-12-03|1. Strategic partnership MoU 2. Hyderabad factory nearing operations",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Strategic manufacturing partnership MoU",
+          "detail": "Subsidiary GScale Energy entered into an MoU with Schneider Electric India to partner on manufacturing power systems and modular solutions for India’s AI datacenters.",
+          "source": "https://thewrap.in/india-data/company/SETL",
+          "id": "SETL|2026-12-03|Strategic manufacturing partnership MoU",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "UNIMECH",
+      "name": "Unimech Aerospace and Manufacturing Ltd",
+      "industry": "Engineering Heavy General",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Groundbreaking of semiconductor manufacturing centre",
+          "detail": "Unimech broke ground on a ₹320 crore, 250,000 sq. ft. semiconductor manufacturing centre in Bengaluru to expand precision manufacturing capacity.",
+          "source": "https://thewrap.in/india-data/company/UNIMECH",
+          "id": "UNIMECH|2026-12-17|Groundbreaking of semiconductor manufacturing centre",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Business",
+          "category": "Acquisitions, Capacity Expansion or New Ventures",
+          "summary": "1. Acquisition of Aurai Technologies stake 2. Entry into surface engineering",
+          "detail": "1. Unimech subsidiaries Hobel Bellows and Innomech Aerospace Toolings entered into definitive agreements to acquire a 76% stake in Aurai Technologies, subject to conditions. 2. Unimech plans to enter advanced surface engineering through a Visakhapatnam facility and an approximately ₹45.0 crore investment, including approximately ₹16.2 crore of equity contribution by its wholly owned subsidiary Hobel Bellows, with the balance expected to be funded through debt.",
+          "source": "https://thewrap.in/india-data/company/UNIMECH",
+          "id": "UNIMECH|2026-11-26|1. Acquisition of Aurai Technologies stake 2. Entry into surface engineering",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "1. Acquisition of Aurai Technologies 2. Entry into surface engineering",
+          "detail": "1. Unimech’s wholly owned subsidiaries signed definitive agreements to acquire a 75.98% stake in Aurai Technologies for cash, with completion expected within seven months. 2. Unimech is entering the surface-engineering and metal-finishing business through an approximately ₹45.0 crore investment commitment, including equity infusion and debt funding.",
+          "source": "https://thewrap.in/india-data/company/UNIMECH",
+          "id": "UNIMECH|2026-11-26|1. Acquisition of Aurai Technologies 2. Entry into surface engineering",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "BLISSGVS",
+      "name": "Bliss GVS Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-01",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "EU GMP certificate for suppositories",
+          "detail": "Bliss GVS Pharma’s Palghar manufacturing facility received EU GMP compliance certification for its suppositories dosage form from Portugal’s National Authority of Medicines and Health Products.",
+          "source": "https://thewrap.in/india-data/company/BLISSGVS",
+          "id": "BLISSGVS|2026-12-01|EU GMP certificate for suppositories",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "EU GMP compliance certificate received",
+          "detail": "Bliss GVS Pharma’s Palghar manufacturing facility received an EU GMP compliance certificate from Portugal’s National Authority of Medicines and Health Products for tablet and semi-solid dosage forms.",
+          "source": "https://thewrap.in/india-data/company/BLISSGVS",
+          "id": "BLISSGVS|2026-11-24|EU GMP compliance certificate received",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "CENTUM",
+      "name": "Centum Electronics Ltd",
+      "industry": "EMS",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-07",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Joint venture with Rafael",
+          "detail": "Centum Electronics and Rafael signed an agreement to establish a new India-based defence company, proposed to be owned 70% by Rafael and 30% by Centum, subject to closing conditions and regulatory approvals.",
+          "source": "https://thewrap.in/india-data/company/CENTUM",
+          "id": "CENTUM|2026-12-07|Joint venture with Rafael",
+          "availableOn": "2026-12-07",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations, Capacity Expansion or New Ventures",
+          "summary": "1. Centum and Rafael agree to establish defence JV 2. Planned incorporation of defence JV company",
+          "detail": "1. Centum entered into a joint venture agreement with Israel’s Rafael Advanced Defense Systems to establish a defence-focused company in India, owned 30% by Centum and 70% by Rafael. 2. The proposed JV company in India will create a defence manufacturing and supply venture; incorporation and operations remain subject to closing conditions and regulatory approvals.",
+          "source": "https://thewrap.in/india-data/company/CENTUM",
+          "id": "CENTUM|2026-12-07|1. Centum and Rafael agree to establish defence JV 2. Planned incorporation of defence JV company",
+          "availableOn": "2026-12-07",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-07",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "CRISIL upgrades credit ratings",
+          "detail": "CRISIL upgraded Centum Electronics’ long-term bank-facility rating to A-/Stable from BBB/Positive and its short-term rating to A2+ from A3+.",
+          "source": "https://thewrap.in/india-data/company/CENTUM",
+          "id": "CENTUM|2026-12-07|CRISIL upgrades credit ratings",
+          "availableOn": "2026-12-07",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "MoU with Pixxel on satellite payload development",
+          "detail": "Centum Electronics signed an MoU with Pixxel to explore joint development of advanced satellite payloads, including miniaturised SAR electronics, and related subsystems.",
+          "source": "https://thewrap.in/india-data/company/CENTUM",
+          "id": "CENTUM|2026-11-24|MoU with Pixxel on satellite payload development",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "PARAGMILK",
+      "name": "Parag Milk Foods Ltd",
+      "industry": "FMCG Dairy Products",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-11",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Investor conference",
+          "detail": "Parag Milk Foods will participate in the India Inc. Spotlight–Phillip Capital PCG Conference in Mumbai on December 18, 2026.",
+          "source": "https://thewrap.in/india-data/company/PARAGMILK",
+          "id": "PARAGMILK|2026-12-11|Investor conference",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SHUKRAMED",
+      "name": "Shukra Medtech Ltd",
+      "industry": "Pharma Others",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Business",
+          "category": "Fund Raising, Joint Ventures or Collaborations, Capacity Expansion or New Ventures, Business Updates",
+          "summary": "1. Preferential warrant issue proposal 2. Proposed EOFlow joint venture 3. Proposed Borns collaboration 4. Proposed medical technology facility 5. Q2 FY27 operating and profit figures",
+          "detail": "1. — 2. Shukra Medtech and South Korea’s EOFlow have entered a definitive agreement for a proposed 60:40 joint venture to manufacture and commercialise a wearable insulin patch pump, with closing targeted for 30 April 2027. 3. A previously disclosed term sheet with Borns envisages technology transfer, manufacturing and commercialisation of surgical robotic systems in India, subject to definitive agreements and approvals. 4. — 5. The update reports consolidated Q2 FY27 operating revenue of Rs. 344.20 crore and consolidated PAT of Rs. 212.71 crore, compared with Rs. 35.88 crore and Rs. 22.38 crore in Q2 FY26, respectively.",
+          "source": "https://thewrap.in/india-data/company/SHUKRAMED",
+          "id": "SHUKRAMED|2026-12-16|1. Preferential warrant issue proposal 2. Proposed EOFlow joint venture 3. Proposed Borns collaboration 4. Proposed medical technology facility 5. Q2 FY27 operating and profit figures",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-09",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations, Capacity Expansion or New Ventures, Fund Raising",
+          "summary": "1. Joint venture agreement with EOFlow 2. Planned Noida manufacturing facility 3. Shukra MedTech contribution to joint venture",
+          "detail": "1. Shukra MedTech executed a definitive agreement with South Korea’s EOFlow to form a proposed 60:40 Indian joint venture for manufacturing and commercializing EOPatch2 wearable insulin patch pumps in India and neighboring South Asian markets. 2. The proposed joint venture plans to establish an initial manufacturing facility in Noida, Uttar Pradesh, for EOPatch2 wearable insulin patch pumps. 3. Shukra MedTech committed a USD 1.5 million cash contribution to the proposed joint venture.",
+          "source": "https://thewrap.in/india-data/company/SHUKRAMED",
+          "id": "SHUKRAMED|2026-12-09|1. Joint venture agreement with EOFlow 2. Planned Noida manufacturing facility 3. Shukra MedTech contribution to joint venture",
+          "availableOn": "2026-12-09",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Business",
+          "category": "Fund Raising, Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "1. Preferential warrant issue approved 2. Proposed MedTech campus 3. Proposed surgical robotics joint venture",
+          "detail": "1. The Board approved a preferential issue of up to 4.50 crore convertible warrants at ₹117 each, with promoter entity Parshva Texchem India Private Limited as the proposed sole allottee, subject to shareholder and exchange approvals. 2. Shukra Medtech plans a ₹587–600 crore campus for advanced medical equipment manufacturing at YEIDA’s Medical Device Park in Greater Noida; the project is not yet commissioned. 3. Shukra Medtech proposes a 60:40 joint venture with US-based Borns Medical Robotics for manufacturing, technology transfer, distribution, commercialisation and servicing across India and Asia-Pacific; definitive agreements and approvals remain pending.",
+          "source": "https://thewrap.in/india-data/company/SHUKRAMED",
+          "id": "SHUKRAMED|2026-12-03|1. Preferential warrant issue approved 2. Proposed MedTech campus 3. Proposed surgical robotics joint venture",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-02",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "Board approves preferential warrant issue",
+          "detail": "The board approved a preferential issue of up to 4.5 crore convertible equity warrants to promoter-group entity Parshva Texchem India Private Limited for up to Rs. 526.5 crore, subject to approvals.",
+          "source": "https://thewrap.in/india-data/company/SHUKRAMED",
+          "id": "SHUKRAMED|2026-12-02|Board approves preferential warrant issue",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "HUBTOWN",
+      "name": "Hubtown Ltd",
+      "industry": "Realty Construction and Contracting",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Risk / regulatory",
+          "category": "Debt Events",
+          "summary": "Partial redemption of unlisted NCDs",
+          "detail": "Hubtown Limited partially redeemed 359 secured, unlisted non-convertible debentures aggregating ₹3,590.00 lakhs.",
+          "source": "https://thewrap.in/india-data/company/HUBTOWN",
+          "id": "HUBTOWN|2026-12-18|Partial redemption of unlisted NCDs",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-11",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "QIP allotment",
+          "detail": "Hubtown allotted 2,73,41,993 equity shares to 36 qualified institutional buyers at ₹219.40 per share, raising ₹59,988.33 lakhs; the filing revises the previously reported total amount.",
+          "source": "https://thewrap.in/india-data/company/HUBTOWN",
+          "id": "HUBTOWN|2026-12-11|QIP allotment",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AONESTEELS",
+      "name": "A-One Steels India Ltd",
+      "industry": "Steel - Medium / Small",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Completed acquisition of additional Vanya Steels stake",
+          "detail": "A-One Steels completed the acquisition of an additional 4.30% stake in Vanya Steels Private Limited from Greta Industries, increasing its holding from 95.70% to 100%.",
+          "source": "https://thewrap.in/india-data/company/AONESTEELS",
+          "id": "AONESTEELS|2026-12-18|Completed acquisition of additional Vanya Steels stake",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-09",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Investment in Roofsol Rays Private Limited",
+          "detail": "A-One Steels India approved an investment of up to Rs. 7,92,00,000 to acquire 19.0667% of Roofsol Rays Private Limited for captive solar power consumption at its Bellary plant.",
+          "source": "https://thewrap.in/india-data/company/AONESTEELS",
+          "id": "AONESTEELS|2026-12-09|Investment in Roofsol Rays Private Limited",
+          "availableOn": "2026-12-09",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-09",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Acquisition of additional stake in Vanya Steels",
+          "detail": "A-One Steels approved the cash acquisition of approximately 4.3% of Vanya Steels from Greta Industries PTE Limited, which would increase its holding to 100%.",
+          "source": "https://thewrap.in/india-data/company/AONESTEELS",
+          "id": "AONESTEELS|2026-12-09|Acquisition of additional stake in Vanya Steels",
+          "availableOn": "2026-12-09",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "Risk / regulatory",
+          "category": "Litigation and Arbitration",
+          "summary": "NCLT matter settled and disposed",
+          "detail": "The NCLT, Bengaluru Bench disposed of the operational creditor’s petition after A-One Steels paid the full settlement amount of Rs. 3,80,00,000/- and the parties mutually settled the matter.",
+          "source": "https://thewrap.in/india-data/company/AONESTEELS",
+          "id": "AONESTEELS|2026-12-04|NCLT matter settled and disposed",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SOLARA",
+      "name": "Solara Active Pharma Sciences Ltd",
+      "industry": "Pharma API",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-07",
+          "type": "Capital",
+          "category": "Rights Issue",
+          "summary": "Rights issue call money received and shares converted",
+          "detail": "The company received applicable call monies and converted 33,793 partly paid-up rights equity shares into fully paid-up equity shares; listing and trading approvals remain to be obtained.",
+          "source": "https://thewrap.in/india-data/company/SOLARA",
+          "id": "SOLARA|2026-12-07|Rights issue call money received and shares converted",
+          "availableOn": "2026-12-07",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "BLSE",
+      "name": "BLS E-Services Ltd",
+      "industry": "IT Services",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AEROPLANE",
+      "name": "Amir Chand Jagdish Kumar (Exports) Ltd",
+      "industry": "Food Processing Rice",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-05",
+          "type": "Routine",
+          "category": "Earnings Call or Presentation",
+          "summary": "Q2 and H1 FY27 investor presentation",
+          "detail": "The company filed an investor presentation covering unaudited Q2 and H1 FY27 financial results and company and industry information.",
+          "source": "https://thewrap.in/india-data/company/AEROPLANE",
+          "id": "AEROPLANE|2026-12-05|Q2 and H1 FY27 investor presentation",
+          "availableOn": "2026-12-05",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Analyst and investor meetings",
+          "detail": "The company scheduled in-person group and one-on-one analyst and investor meetings in Mumbai on December 9, 2026.",
+          "source": "https://thewrap.in/india-data/company/AEROPLANE",
+          "id": "AEROPLANE|2026-12-04|Analyst and investor meetings",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MANAKCOAT",
+      "name": "Manaksia Coated Metals & Industries Ltd",
+      "industry": "Steel Products",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "1. Proposed value-added steel business expansion in Gujarat 2. MoU with Government of Gujarat",
+          "detail": "1. Manaksia Coated Metals & Industries signed an MoU with the Government of Gujarat for a proposed Rs. 545 Cr investment to expand its value-added steel business at its existing facility in Chandrani, Kutch. 2. The company signed an MoU with the Government of Gujarat in connection with its proposed investment and expansion in the state.",
+          "source": "https://thewrap.in/india-data/company/MANAKCOAT",
+          "id": "MANAKCOAT|2026-12-16|1. Proposed value-added steel business expansion in Gujarat 2. MoU with Government of Gujarat",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-02",
+          "type": "Business",
+          "category": "Order Wins, Capacity Expansion or New Ventures",
+          "summary": "1. Export MoUs with global OEM customers 2. Ongoing CCL and Alu-Zinc capacity expansion",
+          "detail": "1. Manaksia Coated Metals & Industries signed export MoUs worth Rs. 800 Cr with three global OEM customers for approximately 86,000 MT of coated steel to be executed over 12 months. 2. The company says capacity expansion across its Colour Coating Line and Alu-Zinc facilities is ongoing, including additional capacity from CCL-2 and Alu-Zinc upgrade investments.",
+          "source": "https://thewrap.in/india-data/company/MANAKCOAT",
+          "id": "MANAKCOAT|2026-12-02|1. Export MoUs with global OEM customers 2. Ongoing CCL and Alu-Zinc capacity expansion",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "TECHNOCRAF",
+      "name": "Technocraft Ventures Ltd",
+      "industry": "Construction Civil and Turnkey",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-23",
+          "type": "Routine",
+          "category": "Earnings Call or Presentation",
+          "summary": "Q2 and H1 FY27 earnings call transcript",
+          "detail": "The company filed the transcript of its Q2 and H1 FY27 earnings conference call held on November 19, 2026, covering unaudited results and business updates.",
+          "source": "https://thewrap.in/india-data/company/TECHNOCRAF",
+          "id": "TECHNOCRAF|2026-11-23|Q2 and H1 FY27 earnings call transcript",
+          "availableOn": "2026-11-23",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Routine",
+          "category": "Earnings Call or Presentation",
+          "summary": "Q2 FY27 earnings call recording",
+          "detail": "The company filed a link to the audio recording of its earnings conference call held on November 19, 2026, discussing unaudited Q2 and half-year FY27 results.",
+          "source": "https://thewrap.in/india-data/company/TECHNOCRAF",
+          "id": "TECHNOCRAF|2026-11-19|Q2 FY27 earnings call recording",
+          "availableOn": "2026-11-19",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "industry": "Building Materials Paints",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Acquisitions, Fund Raising, Business Updates, Order Wins, Capacity Expansion or New Ventures, Mergers",
+          "summary": "1. Acquisition of control of Infra.Market 2. Preferential allotment of shares and CCPS 3. Infra.Market H1 FY27 operating and financial update 4. Daman Ganga Barrage EPC order 5. New ready-mix concrete plant in Odisha 6. Proposed merger of Infra.Market into Shalimar Paints",
+          "detail": "1. Shalimar Paints completed a share swap with 346 Infra.Market shareholders, acquiring control and making Infra.Market its subsidiary. 2. Shalimar Paints allotted equity shares and compulsorily convertible preference shares to Infra.Market shareholders for non-cash consideration under the share swap. 3. Infra.Market reported H1 FY27 revenue of ₹10,302 crore, EBITDA of ₹868 crore and profit after tax of ₹116 crore. 4. Shalimar Paints subsidiary Ketan Construction received acceptance of its tender for the Daman Ganga Barrage EPC project, with a work order to follow after formalities. 5. Subsidiary RDC Concrete commenced commercial operations at a new 60-cubic-metre-per-hour ready-mix concrete plant in Bhubaneswar, Odisha. 6. The Board-approved merger of Infra.Market into Shalimar Paints remains subject to approvals, with a proposed appointed date of 1 April 2027.",
+          "source": "https://thewrap.in/india-data/company/SHALPAINTS",
+          "id": "SHALPAINTS|2026-12-17|1. Acquisition of control of Infra.Market 2. Preferential allotment of shares and CCPS 3. Infra.Market H1 FY27 operating and financial update 4. Daman Ganga Barrage EPC order 5. New ready-mix concrete plant in Odisha 6. Proposed merger of Infra.Market into Shalimar Paints",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "New ready-mix concrete plant commenced operations",
+          "detail": "Step-down subsidiary RDC Concrete (India) Limited commenced commercial operations at its new 60-cubic-metre-per-hour ready-mix concrete plant in Bhubaneswar, Odisha, on December 17, 2026.",
+          "source": "https://thewrap.in/india-data/company/SHALPAINTS",
+          "id": "SHALPAINTS|2026-12-17|New ready-mix concrete plant commenced operations",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Fund Raising, Acquisitions, Leader and Promoter Change",
+          "summary": "1. Preferential equity and CCPS allotment 2. Acquisition of HIML stake 3. CEO appointment",
+          "detail": "1. The company allotted equity shares and CCPS on a preferential basis to acquire a combined 15.71% stake in HIML through a share swap. 2. Shalimar Paints acquired securities representing 15.71% of HIML on a fully diluted basis, gaining control over its board composition and making HIML a subsidiary. 3. Aaditya Sharda was appointed CEO and Key Managerial Personnel effective December 17, 2026.",
+          "source": "https://thewrap.in/india-data/company/SHALPAINTS",
+          "id": "SHALPAINTS|2026-12-17|1. Preferential equity and CCPS allotment 2. Acquisition of HIML stake 3. CEO appointment",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Fund Raising, Acquisitions, Leader and Promoter Change",
+          "summary": "1. Preferential allotment of equity shares and CCPS 2. Acquisition of HIML stake and control 3. CEO appointment",
+          "detail": "1. Shalimar Paints allotted equity shares and compulsorily convertible preference shares to HIML shareholders in a non-cash share swap, for consideration comprising HIML securities. 2. Through the share swap, Shalimar Paints acquired 15.71% of Hella Infra Market Limited on a fully diluted basis and obtained control over its board, making HIML a subsidiary. 3. Aaditya Sharda was appointed Chief Executive Officer and Key Managerial Personnel effective December 17, 2026.",
+          "source": "https://thewrap.in/india-data/company/SHALPAINTS",
+          "id": "SHALPAINTS|2026-12-17|1. Preferential allotment of equity shares and CCPS 2. Acquisition of HIML stake and control 3. CEO appointment",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "BAJAJHCARE",
+      "name": "Bajaj Healthcare Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ETERNAL",
+      "name": "ETERNAL",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "Business",
+          "category": "Acquisitions, Divestments",
+          "summary": "1. Acquisition of Vivish Technologies shares 2. Sale of Adonmo shares",
+          "detail": "1. Eternal Limited completed the acquisition of Series C1 compulsorily convertible preference shares and equity shares in Vivish Technologies Private Limited on December 3, 2026. 2. Eternal Limited completed the sale of 11,214 Series B compulsorily convertible preference shares and 10 equity shares in Adonmo Private Limited to Vivish Technologies Private Limited on December 3, 2026.",
+          "source": "https://thewrap.in/india-data/company/ETERNAL",
+          "id": "ETERNAL|2026-12-04|1. Acquisition of Vivish Technologies shares 2. Sale of Adonmo shares",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-02",
+          "type": "Business",
+          "category": "Product Launches",
+          "summary": "Ether enterprise AI platform launched",
+          "detail": "Eternal opened its Ether enterprise AI platform to enterprises, enabling teams to build and run AI apps, workflows and agents.",
+          "source": "https://thewrap.in/india-data/company/ETERNAL",
+          "id": "ETERNAL|2026-12-02|Ether enterprise AI platform launched",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "GREAVESCOT",
+      "name": "GREAVESCOT",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Investment in wholly owned subsidiary",
+          "detail": "Greaves Cotton remitted AED 4,00,000 as the initial share subscription to its wholly owned subsidiary, Greaves International Trading FZE, for international trading and distribution activities.",
+          "source": "https://thewrap.in/india-data/company/GREAVESCOT",
+          "id": "GREAVESCOT|2026-12-16|Investment in wholly owned subsidiary",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Ampere channel partnership with CSC Grameen eStore",
+          "detail": "Greaves Electric Mobility announced a partnership with CSC Grameen eStore to connect customers in rural and emerging markets with Ampere scooters and authorised dealers, beginning with a pilot in four states.",
+          "source": "https://thewrap.in/india-data/company/GREAVESCOT",
+          "id": "GREAVESCOT|2026-11-26|Ampere channel partnership with CSC Grameen eStore",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "Risk / regulatory",
+          "category": "Litigation and Arbitration",
+          "summary": "Favourable arbitration award",
+          "detail": "An arbitral award was passed in Greaves Cotton Limited’s favour against Deev Genset Sales and Services and its partners, including a permanent injunction and monetary awards.",
+          "source": "https://thewrap.in/india-data/company/GREAVESCOT",
+          "id": "GREAVESCOT|2026-11-21|Favourable arbitration award",
+          "availableOn": "2026-11-21",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Business update",
+          "category": "Business Updates",
+          "summary": "Ampere November E2W registrations and market share",
+          "detail": "Greaves Electric Mobility reported 7,956 E2W registrations and a 6.0% market share in India for November 1–18, 2026, with volumes up 70% over the comparable October period.",
+          "source": "https://thewrap.in/india-data/company/GREAVESCOT",
+          "id": "GREAVESCOT|2026-11-20|Ampere November E2W registrations and market share",
+          "availableOn": "2026-11-20",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SAILIFE",
+      "name": "SAILIFE",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-01",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Bidar production block commenced operations",
+          "detail": "Sai Life Sciences commenced commercial operations of additional production block PB#14 at its Unit IV Bidar facility in Karnataka on 1 December 2026.",
+          "source": "https://thewrap.in/india-data/company/SAILIFE",
+          "id": "SAILIFE|2026-12-01|Bidar production block commenced operations",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Credit ratings assigned and reaffirmed",
+          "detail": "India Ratings assigned IND AA/Stable to ₹1,000 million of bank loan facilities and reaffirmed ratings on facilities aggregating ₹7,690 million.",
+          "source": "https://thewrap.in/india-data/company/SAILIFE",
+          "id": "SAILIFE|2026-11-26|Credit ratings assigned and reaffirmed",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "PVRINOX",
+      "name": "PVRINOX",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Strategic partnership with M3M India",
+          "detail": "PVR INOX entered into a strategic partnership with M3M India to establish 11 premium cinema screens at two retail destinations in Noida and Gurugram, with operations targeted to begin in 2027 and 2028.",
+          "source": "https://thewrap.in/india-data/company/PVRINOX",
+          "id": "PVRINOX|2026-12-18|Strategic partnership with M3M India",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-10",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Opened four-screen multiplex",
+          "detail": "PVR INOX opened a new four-screen multiplex at HSR ARC Mall in Hastinapuram, Hyderabad.",
+          "source": "https://thewrap.in/india-data/company/PVRINOX",
+          "id": "PVRINOX|2026-12-10|Opened four-screen multiplex",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SYNCOMF",
+      "name": "SYNCOMF",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "APLLTD",
+      "name": "APLLTD",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-18",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "USFDA final approval for Riociguat Tablets",
+          "detail": "Alembic Pharmaceuticals received USFDA final approval for its ANDA for Riociguat Tablets in strengths of 0.5 mg, 1 mg, 1.5 mg, 2 mg and 2.5 mg.",
+          "source": "https://thewrap.in/india-data/company/APLLTD",
+          "id": "APLLTD|2026-12-18|USFDA final approval for Riociguat Tablets",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "USFDA inspection reports issued",
+          "detail": "USFDA issued two Establishment Inspection Reports indicating closure of its inspection at Alembic Pharmaceuticals’ Bioequivalence Facility in Vadodara.",
+          "source": "https://thewrap.in/india-data/company/APLLTD",
+          "id": "APLLTD|2026-11-25|USFDA inspection reports issued",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "USFDA final approval for Bosutinib 400 mg",
+          "detail": "Alembic Pharmaceuticals received USFDA final approval for its supplemental ANDA for Bosutinib Tablets, 400 mg.",
+          "source": "https://thewrap.in/india-data/company/APLLTD",
+          "id": "APLLTD|2026-11-24|USFDA final approval for Bosutinib 400 mg",
+          "availableOn": "2026-11-24",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "GMMPFAUDLR",
+      "name": "GMMPFAUDLR",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-15",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Investor group meeting scheduled",
+          "detail": "GMM Pfaudler will hold an in-person group meeting with analysts and institutional investors in Pune on December 21, 2026.",
+          "source": "https://thewrap.in/india-data/company/GMMPFAUDLR",
+          "id": "GMMPFAUDLR|2026-12-15|Investor group meeting scheduled",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Investor meeting scheduled",
+          "detail": "GMM Pfaudler will hold a virtual group meeting with analysts and investors hosted by Sunidhi Securities on December 18, 2026.",
+          "source": "https://thewrap.in/india-data/company/GMMPFAUDLR",
+          "id": "GMMPFAUDLR|2026-12-15|Investor meeting scheduled",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-12-03",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Upcoming plant visit",
+          "detail": "GMM Pfaudler will host an in-person group plant visit for analysts and investors in Gujarat on December 8, 2026.",
+          "source": "https://thewrap.in/india-data/company/GMMPFAUDLR",
+          "id": "GMMPFAUDLR|2026-12-03|Upcoming plant visit",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "Routine",
+          "category": "Investor Meetings",
+          "summary": "Upcoming group investor meeting",
+          "detail": "GMM Pfaudler representatives are scheduled to meet various analysts and investors in person in Mumbai on November 30, 2026.",
+          "source": "https://thewrap.in/india-data/company/GMMPFAUDLR",
+          "id": "GMMPFAUDLR|2026-11-25|Upcoming group investor meeting",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "HLEGLAS",
+      "name": "HLEGLAS",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "INDGN",
+      "name": "INDGN",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-12-16",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Acquisition of Sisua Ltd.",
+          "detail": "Indegene Ireland Ltd., a wholly owned subsidiary of Indegene Limited, acquired 100% of England-based Sisua Ltd. under an agreement signed on 16 December 2026 for cash consideration not exceeding GBP 2.65 million, subject to net working capital adjustments.",
+          "source": "https://thewrap.in/india-data/company/INDGN",
+          "id": "INDGN|2026-12-16|Acquisition of Sisua Ltd.",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Indo-UK Life Science Corridor partnership",
+          "detail": "Indegene became the first industry partner of the Indo-UK Life Science Corridor and will co-develop entrepreneurship programs and support knowledge, talent, and startup exchanges with C-CAMP and Imperial College London.",
+          "source": "https://thewrap.in/india-data/company/INDGN",
+          "id": "INDGN|2026-11-19|Indo-UK Life Science Corridor partnership",
+          "availableOn": "2026-11-19",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MENONBE",
+      "name": "MENONBE",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "date": "2026-11-21",
+          "type": "Risk / regulatory",
+          "category": "Incidents",
+          "summary": "Death of Executive Chairman",
+          "detail": "Executive Chairman Nitin Ram Menon passed away on 21 November 2026, and ceased to hold office on that date.",
+          "source": "https://thewrap.in/india-data/company/MENONBE",
+          "id": "MENONBE|2026-11-21|Death of Executive Chairman",
+          "availableOn": "2026-11-21",
+          "observedOn": "2026-12-20",
+          "stage": "unclassified",
+          "verification": "provider summary"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "QUICKHEAL",
+      "name": "QUICKHEAL",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    }
+  ]
+}
