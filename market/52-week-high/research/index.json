@@ -1,8 +1,9 @@
 {
   "schema": 1,
-  "updatedAsOf": "2026-12-18",
+  "updatedAsOf": "2026-12-21",
   "batches": [
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-21"
   ],
   "companies": {
     "SUNPHARMA": {
@@ -405,7 +406,8 @@
       "name": "Aether Industries Ltd",
       "industry": "Specialty Chemicals",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -415,7 +417,7 @@
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch.",
         "providerCheckedThrough": "2026-12-18"
       }
     },
@@ -711,18 +713,19 @@
       "name": "Bliss GVS Pharma Ltd",
       "industry": "Pharma Formulations",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2025-12-21",
+        "providerCheckedThrough": "2026-12-21",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap search and four consolidated quarterly records completed; older headline-only open offer records remain incomplete. Primary exchange filings reviewed for change of control, EU GMP and result dates; ownership totals revised with dated Q2 update. Total net profit and attributable PAT differ; attributable series retained. Primary evidence review partial."
       }
     },
     "CENTUM": {
@@ -1035,18 +1038,19 @@
       "name": "APLLTD",
       "industry": "Unclassified",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2025-12-21",
+        "providerCheckedThrough": "2026-12-21",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap search returned material filings, including the 19 Dec approval; before 26 Sep older headlines only. Four consolidated quarters and dated results reviewed; older material approvals and regulatory warning verification incomplete. Latest StockScans total PAT differs from attributable PAT; retained attributable series. Primary source review is partial."
       }
     },
     "GMMPFAUDLR": {
