@@ -1,0 +1,374 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-21",
+  "publishedOn": "2026-12-21",
+  "records": [
+    {
+      "ticker": "APLLTD",
+      "name": "APLLTD",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-21",
+        "providerCheckedThrough": "2026-12-21",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap search returned material filings, including the 19 Dec approval; before 26 Sep older headlines only. Four consolidated quarters and dated results reviewed; older material approvals and regulatory warning verification incomplete. Latest StockScans total PAT differs from attributable PAT; retained attributable series. Primary source review is partial."
+      },
+      "events": [
+        {
+          "id": "APLLTD|2026-12-19|USFDA final approval for vortioxetine tablets",
+          "date": "2026-12-19",
+          "availableOn": "2026-12-19",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "Regulatory approvals",
+          "summary": "USFDA final approval for vortioxetine tablets",
+          "detail": "Final ANDA approval covers four strengths: 5, 10, 15 and 20 mg. Approval permits commercialization; launch volume, market share and price realization remain unreported.",
+          "stage": "announced",
+          "verification": "issuer disclosure reproduced by third party",
+          "source": "https://www.bazaarwatch.com/announcement/391002/alembic-pharmaceuticals-ltd-alembic-pharmaceuticals-limited-announces-usfda-final-approval-for-vorti"
+        },
+        {
+          "id": "APLLTD|2026-11-04|Q2 FY27 revenue and attributable profit growth",
+          "date": "2026-11-04",
+          "availableOn": "2026-11-04",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "Results",
+          "summary": "Q2 FY27 revenue and attributable profit growth",
+          "detail": "Revenue from operations ₹2,603.5 crore (+36.3% YoY); attributable PAT ₹335.2 crore (+81.5%). EBITDA margin 21.6% versus about 16.5% year ago. Revenue growth and operating leverage are observed; product-specific earnings attribution is not established.",
+          "stage": "realized",
+          "verification": "primary exchange filing plus provider calculations",
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_209986_04112026223308_iXBRL_WEB.html"
+        },
+        {
+          "id": "APLLTD|2026-11-04|DifGen complex generics partnership expanded",
+          "date": "2026-11-04",
+          "availableOn": "2026-11-04",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "Collaboration",
+          "summary": "DifGen complex generics partnership expanded",
+          "detail": "The companies plan to develop and commercialize more complex US generics. Commercial timing and economics were not disclosed in the provider summary.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/APLLTD"
+        },
+        {
+          "id": "APLLTD|2026-10-30|Final ANDA approval for venetoclax",
+          "date": "2026-10-30",
+          "availableOn": "2026-10-30",
+          "observedOn": "2026-12-21",
+          "type": "Risk / regulatory",
+          "category": "Regulatory approval",
+          "summary": "Final ANDA approval for venetoclax",
+          "detail": "FDA approval provides a path to sale; commercial launch and pricing remain unverified.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/APLLTD"
+        },
+        {
+          "id": "APLLTD|2026-10-19|UAE distribution subsidiary established",
+          "date": "2026-10-19",
+          "availableOn": "2026-10-19",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "New venture",
+          "summary": "UAE distribution subsidiary established",
+          "detail": "A newly incorporated UAE entity will explore sales and distribution opportunities; revenue contribution remains unknown.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/APLLTD"
+        },
+        {
+          "id": "APLLTD|2026-07-19|USFDA warning letter reported",
+          "date": "2026-07-19",
+          "availableOn": "2026-07-19",
+          "observedOn": "2026-12-21",
+          "type": "Risk / regulatory",
+          "category": "Regulatory warning",
+          "summary": "USFDA warning letter reported",
+          "detail": "Older provider headline refers to a warning letter; facility, actual letter date, remediation and financial consequences not verified. Date is the feed date, not assumed issue date.",
+          "stage": "unclassified",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/APLLTD"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2025-12",
+          "availableOn": "2026-02-05",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 1876.3,
+          "revenueYoY": 10.8,
+          "ebitda": 293.5,
+          "opm": 15.6,
+          "pat": 133,
+          "patYoY": -3.9,
+          "source": "https://alembicpharmaceuticals.com/webfiles/media/2025-2026/Press-Release-December-2025.pdf",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-05-15",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 1847.7,
+          "revenueYoY": 4.4,
+          "ebitda": 227.9,
+          "opm": 12.3,
+          "pat": 202.7,
+          "patYoY": 29.2,
+          "source": "https://nsearchives.nseindia.com/corporate/APLLTD_15052026205548_Outcome_15052026v1.pdf",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-08-04",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 2149.8,
+          "revenueYoY": 25.7,
+          "ebitda": 331.9,
+          "opm": 15.4,
+          "pat": 173.1,
+          "patYoY": 12.1,
+          "source": "https://alembicpharmaceuticals.com/webfiles/pdf/Investor/notices/2026-2027/intimation-under-regulation-30-newspaper-publication-Of-the-financial-results-for-the-quarter-ended-30th-june-2026.pdf",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations."
+        },
+        {
+          "period": "2026-09",
+          "availableOn": "2026-11-04",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 2603.5,
+          "revenueYoY": 36.3,
+          "ebitda": 563.3,
+          "opm": 21.6,
+          "pat": 335.2,
+          "patYoY": 81.5,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_209986_04112026223308_iXBRL_WEB.html",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations. Revenue and attributable profit corroborated by issuer newspaper disclosure; StockScans reports total PAT ₹334 crore."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-21",
+        "observedOn": "2026-12-21",
+        "driver": "Complex generics, portfolio approvals and operating leverage",
+        "thesis": "Revenue YoY growth accelerated from 4.4% in March to 36.3% in September; EBITDA margin increased to 21.6%. Continued approvals expand the addressable portfolio but do not prove product-level revenue.",
+        "risk": "FDA compliance, launch competition, generic price erosion and R&D cost; July warning remains unresolved in this review.",
+        "milestone": "Monitor actual launches, US portfolio sales and margin persistence.",
+        "grade": "B",
+        "gradeReason": "Reported operating growth and approvals, but exact product attribution and older primary filings incomplete.",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_209986_04112026223308_iXBRL_WEB.html"
+      }
+    },
+    {
+      "ticker": "BLISSGVS",
+      "name": "Bliss GVS Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-21",
+        "providerCheckedThrough": "2026-12-21",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap search and four consolidated quarterly records completed; older headline-only open offer records remain incomplete. Primary exchange filings reviewed for change of control, EU GMP and result dates; ownership totals revised with dated Q2 update. Total net profit and attributable PAT differ; attributable series retained. Primary evidence review partial."
+      },
+      "events": [
+        {
+          "id": "BLISSGVS|2026-12-01|EU GMP certificate for suppositories",
+          "date": "2026-12-01",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-21",
+          "type": "Risk / regulatory",
+          "category": "USFDA or Pharma Regulators",
+          "summary": "EU GMP certificate for suppositories",
+          "detail": "Portuguese regulator certified the Palghar site's suppository manufacturing compliance. Certification supports regulatory eligibility but is not an order or evidence of realized sales.",
+          "stage": "announced",
+          "verification": "primary exchange filing",
+          "source": "https://nsearchives.nseindia.com/corporate/BLISSGVS_01122026191558_Intimation_Apporval_of_EUGMP_sd.pdf"
+        },
+        {
+          "id": "BLISSGVS|2026-11-04|UK mesalazine suppository authorization",
+          "date": "2026-11-04",
+          "availableOn": "2026-11-04",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "Regulatory approval",
+          "summary": "UK mesalazine suppository authorization",
+          "detail": "UK subsidiary Asterisk Lifesciences obtained marketing authorization for mesalazine 1g suppositories; launch economics are not supplied.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/BLISSGVS"
+        },
+        {
+          "id": "BLISSGVS|2026-09-28|Anupam Rasayan and PAC acquired control",
+          "date": "2026-09-28",
+          "availableOn": "2026-09-28",
+          "observedOn": "2026-12-21",
+          "type": "Capital",
+          "category": "Change of control",
+          "summary": "Anupam Rasayan and PAC acquired control",
+          "detail": "The board filing states the acquirer and PAC collectively held 47.95% on 28 September after completion of the transaction; board changes followed. Synergy is not yet realized evidence.",
+          "stage": "realized",
+          "verification": "primary exchange filing",
+          "source": "https://nsearchives.nseindia.com/corporate/BLISSGVS_28092026204916_Outcome___BM___Bliss_GVS___1_Board_Meeting.pdf"
+        },
+        {
+          "id": "BLISSGVS|2026-10-29|Q2 disclosure updates acquirer shareholding",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-21",
+          "type": "Capital",
+          "category": "Change of control update",
+          "summary": "Q2 disclosure updates acquirer shareholding",
+          "detail": "The Q2 filing states total acquisition of 50.07% across the purchaser and PAC; the company says the control change had no impact on Q2 results. No causal attribution of earnings to the acquisition.",
+          "stage": "realized",
+          "verification": "primary exchange filing",
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_206813_29102026204754_iXBRL_WEB.html"
+        },
+        {
+          "id": "BLISSGVS|2026-10-29|Q2 FY27 growth and margin improvement",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "Results",
+          "summary": "Q2 FY27 growth and margin improvement",
+          "detail": "Revenue ₹313.4 crore (+28.2% YoY); operating margin 25.7%, versus approximately 17.8% year ago. Attributable PAT ₹52.3 crore (+91.7%). Standalone impairment reversal is distinct from consolidated operating performance.",
+          "stage": "realized",
+          "verification": "primary filing plus provider calculations",
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_206813_29102026204754_iXBRL_WEB.html"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2025-12",
+          "availableOn": "2026-02-10",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 218.3,
+          "revenueYoY": 3.7,
+          "ebitda": 34.8,
+          "opm": 15.9,
+          "pat": 23.3,
+          "patYoY": -2.3,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_141726_10022026192029_iXBRL_WEB.html",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-05-12",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 257,
+          "revenueYoY": 29.8,
+          "ebitda": 44.4,
+          "opm": 17.3,
+          "pat": 35.6,
+          "patYoY": 128.9,
+          "source": "https://nsearchives.nseindia.com/corporate/BLISSGVS_12052026225810_BM_Outcome_12052026_signed.pdf",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-08-12",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 285.6,
+          "revenueYoY": 37.6,
+          "ebitda": 76.4,
+          "opm": 26.8,
+          "pat": 50.1,
+          "patYoY": 16.4,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_186130_12082026194332_iXBRL_WEB.html",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations."
+        },
+        {
+          "period": "2026-09",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-21",
+          "basis": "consolidated",
+          "revenue": 313.4,
+          "revenueYoY": 28.2,
+          "ebitda": 80.6,
+          "opm": 25.7,
+          "pat": 52.3,
+          "patYoY": 91.7,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_206813_29102026204754_iXBRL_WEB.html",
+          "notes": "Consolidated quarterly financials from TheWrap; PAT is profit attributable to owners, not total net profit. Primary source confirms declaration date; EBITDA and growth are provider calculations. StockScans reports total PAT ₹53 crore; profit attributable to owners is ₹52.3 crore."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-21",
+        "observedOn": "2026-12-21",
+        "driver": "Regulated-market dosage forms and ownership transition",
+        "thesis": "Four-quarter revenues grew year on year, with improved operating margins. EU/UK regulatory progress expands commercial possibilities. Change of control is realized but synergies are not.",
+        "risk": "New ownership integration, regulatory compliance, contract and launch conversion, customer mix.",
+        "milestone": "Track post-acquisition results, actual regulated-market sales and margin durability.",
+        "grade": "B",
+        "gradeReason": "Reported operating growth and verified regulatory milestones; commercial sales linkage not yet proven.",
+        "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_206813_29102026204754_iXBRL_WEB.html"
+      }
+    },
+    {
+      "ticker": "AETHER",
+      "name": "Aether Industries Ltd",
+      "industry": "Specialty Chemicals",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch.",
+        "providerCheckedThrough": "2026-12-18"
+      },
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations, Capacity Expansion or New Ventures",
+          "summary": "BASF HALS joint venture and planned Panoli plant",
+          "detail": "Aether 50.1%, BASF 49.9%; JV formation targeted Q1 2027 subject to approvals, construction planned 2027, operations targeted 2028. BASF affiliates will market products. No realized revenue or quantified return yet.",
+          "source": "https://nsearchives.nseindia.com/corporate/AETHER_04122026182829_51.pdf",
+          "id": "AETHER|2026-12-04|1. Joint venture with BASF for light stabilizers 2. Planned HALS manufacturing plant at Panoli",
+          "availableOn": "2026-12-04",
+          "observedOn": "2026-12-21",
+          "stage": "announced",
+          "verification": "primary exchange filing"
+        },
+        {
+          "id": "AETHER|2026-08-02|Dow India collaboration",
+          "date": "2026-08-02",
+          "availableOn": "2026-08-02",
+          "observedOn": "2026-12-21",
+          "type": "Business",
+          "category": "Collaboration",
+          "summary": "Dow India collaboration",
+          "detail": "Management's 30 October call (filed 4 November) confirms multiyear research program with Dow on advanced silicone manufacturing technology, originally announced 31 July. Teams working on technology development; commercial viability not demonstrated. Original provider headline date retained.",
+          "stage": "in execution",
+          "verification": "primary exchange-filed transcript; original July filing not retrieved",
+          "source": "https://nsearchives.nseindia.com/corporate/AETHER_04112026181752_46.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": {
+        "asOf": "2026-12-21",
+        "observedOn": "2026-12-21",
+        "driver": "Specialty chemicals, contracted manufacturing and new production capacity",
+        "thesis": "Commercial production and contracted projects are progressing, with further capacity planned. Revenue increased year over year in each reported quarter; margin varies by quarter.",
+        "risk": "HALS project remains planned, regulatory approvals and construction risk remain; Dow program is R&D, not commercial revenue. Prior Q2 provider discrepancy unresolved.",
+        "milestone": "Monitor HALS JV formation in Q1 2027 (subject to approvals), 2027 construction and 2028 operations target; Dow technology development is ongoing.",
+        "grade": "B",
+        "gradeReason": "Documented operating developments and financial trends; direct linkage and original filings not fully verified.",
+        "source": "https://nsearchives.nseindia.com/corporate/AETHER_04122026182829_51.pdf"
+      }
+    }
+  ]
+}
