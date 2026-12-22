@@ -1,0 +1,1058 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-22",
+  "publishedOn": "2026-12-22",
+  "records": [
+    {
+      "ticker": "DIVISLAB",
+      "name": "Divis Laboratories Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-22",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete."
+      },
+      "events": [
+        {
+          "id": "DIVISLAB|2026-11-07|Results|september-quarter-profit-rose",
+          "date": "2026-11-07",
+          "availableOn": "2026-11-07",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Results",
+          "summary": "September quarter profit rose",
+          "detail": "Consolidated total income ₹3,770 crore and PAT ₹1,127 crore versus ₹689 crore a year earlier; forex gain declined.",
+          "stage": "realized",
+          "verification": "primary filing",
+          "source": "https://www.divislabs.com/wp-content/uploads/2026/11/Outcome_BoardMeeting_07-11-2026_DivisLabs.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-11-07",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 3676,
+          "revenueYoY": 35.4,
+          "ebitda": 1566,
+          "opm": 42.6,
+          "pat": 1127,
+          "patYoY": 63.6,
+          "source": "https://www.divislabs.com/wp-content/uploads/2026/11/Outcome_BoardMeeting_07-11-2026_DivisLabs.pdf",
+          "notes": "TheWrap operating revenue and EBITDA; total income and PAT checked against issuer."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-08-01",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 3080,
+          "revenueYoY": 27.8,
+          "ebitda": 1255,
+          "opm": 40.7,
+          "pat": 902,
+          "patYoY": 30.5,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_181440_01082026125725_iXBRL_WEB.html",
+          "notes": "Consolidated provider figures; report date confirmed, individual line items not all independently checked."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-05-23",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 2831,
+          "revenueYoY": 9.5,
+          "ebitda": 934,
+          "opm": 33,
+          "pat": 751,
+          "patYoY": 13.4,
+          "source": "https://nsearchives.nseindia.com/corporate/DIVISLAB_23052026120719_Outcome_of_Board_Meeting_23052026_DivisLab.pdf",
+          "notes": "PAT and availability verified, operating metrics provider."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-22",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 2604,
+          "revenueYoY": 12.3,
+          "ebitda": 890,
+          "opm": 34.2,
+          "pat": 583,
+          "patYoY": -1,
+          "source": "https://thewrap.in/india-data/company/DIVISLAB",
+          "notes": "Provider quarter; actual publication date not confirmed, conservative observed date used."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-22",
+        "observedOn": "2026-12-22",
+        "driver": "Operating growth and profitability",
+        "thesis": "Latest four reported quarters show higher operating revenue and sequential profitability; segment and project-level attribution needs further work.",
+        "risk": "Product/customer concentration, execution and FX; not a proven price catalyst.",
+        "milestone": "September quarter actual earnings",
+        "grade": "B",
+        "gradeReason": "Documented operating growth, catalyst attribution not fully verified.",
+        "source": "https://www.divislabs.com/wp-content/uploads/2026/11/Outcome_BoardMeeting_07-11-2026_DivisLabs.pdf"
+      }
+    },
+    {
+      "ticker": "LAURUSLABS",
+      "name": "Laurus Labs Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-22",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete."
+      },
+      "events": [
+        {
+          "id": "LAURUSLABS|2026-10-29|Acquisitions|agreement-for-60-of-galenvs-sciences",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Agreement for 60% of Galenvs Sciences",
+          "detail": "Adds oligonucleotide development and purification capability; commercial integration and closing are not assumed.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://www.lauruslabs.com/Investors/PDF/Q2/Transcript292026.pdf"
+        },
+        {
+          "id": "LAURUSLABS|2026-10-29|Capacity Expansion|commercial-peptide-capacity-commissioned",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Commercial peptide capacity commissioned",
+          "detail": "Management reported commercial peptide manufacturing commissioned with SPPS capacity exceeding 16,000 litres; capacity utilization and revenue ramp remain to be demonstrated.",
+          "stage": "commercialized",
+          "verification": "primary filing",
+          "source": "https://www.lauruslabs.com/Investors/PDF/Q2/Transcript292026.pdf"
+        },
+        {
+          "id": "LAURUSLABS|2026-10-29|Acquisitions|peptide-resin-technology-investment",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Peptide-resin technology investment",
+          "detail": "Majority stake in SI & C Resins intended to improve peptide synthesis input security; integration remains a risk.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://www.lauruslabs.com/Investors/PDF/Q2/Transcript292026.pdf"
+        },
+        {
+          "id": "LAURUSLABS|2026-10-29|Capacity Expansion|fermentation-facility-progressing",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Fermentation facility progressing",
+          "detail": "LB-4 commissioning targeted for FY27 Q3; actual start and utilization not yet confirmed.",
+          "stage": "in execution",
+          "verification": "primary filing",
+          "source": "https://www.lauruslabs.com/Investors/PDF/Q2/Transcript292026.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 2206.4,
+          "revenueYoY": 33.4,
+          "ebitda": 762,
+          "opm": 34.5,
+          "pat": 441.5,
+          "patYoY": 126.4,
+          "source": "https://www.lauruslabs.com/disclosures.html",
+          "notes": "Issuer presentation EBITDA ₹762 crore; provider EBITDA 750.3 was differently defined. PAT attributable to owners from provider; margin calculated from issuer EBITDA/revenue."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-07-24",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 2026.3,
+          "revenueYoY": 29.1,
+          "ebitda": 644,
+          "opm": 31.8,
+          "pat": 367.6,
+          "patYoY": 125.5,
+          "source": "https://www.lauruslabs.com/Investors/PDF/PressReleases/PressRelease_Laurus_Labs_Announces_Q1_FY27_Results_Revenue_at_%E2%82%B92%2C026_Cr_EBITDA_at_%E2%82%B9644_Cr_31.8%25_margins.pdf",
+          "notes": "Issuer EBITDA and margin; provider precise revenue and attributable PAT."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-04-30",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 1811.6,
+          "revenueYoY": 5.3,
+          "ebitda": null,
+          "opm": null,
+          "pat": 279.1,
+          "patYoY": 19.5,
+          "source": "https://www.lauruslabs.com/Investors/PDF/Q4/InvPresentation30042026.pdf",
+          "notes": "Provider figures; EBITDA/margin omitted pending comparable issuer reconciliation."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-01-23",
+          "observedOn": "2026-12-22",
+          "basis": "consolidated",
+          "revenue": 1778.3,
+          "revenueYoY": 25.7,
+          "ebitda": 485,
+          "opm": 27.3,
+          "pat": 251.7,
+          "patYoY": 172.7,
+          "source": "https://www.lauruslabs.com/Investors/PDF/PressReleases/Laurus_Labs_9M_FY26_Results_Revenue_5001Cr_EBITDA_1303Cr.pdf",
+          "notes": "Issuer EBITDA/margin; provider precise revenue and attributable PAT."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-22",
+        "observedOn": "2026-12-22",
+        "driver": "CDMO commercial delivery and complex chemistry expansion",
+        "thesis": "Quarterly operating growth and peptide capacity commissioning support longer-term growth; management attributes performance to CDMO and generics.",
+        "risk": "Capacity utilization, integration and commissioning risk; no assumption of forecast revenue.",
+        "milestone": "Peptide facility operating; LB-4 commissioning and acquisitions to monitor.",
+        "grade": "B",
+        "gradeReason": "Documented execution and growth; future capacity revenue unproven.",
+        "source": "https://www.lauruslabs.com/Investors/PDF/Q2/Transcript292026.pdf"
+      }
+    },
+    {
+      "ticker": "AUROPHARMA",
+      "name": "Aurobindo Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "AUROPHARMA|2026-12-19|Acquisitions|us-supplements-acquisition-agreement",
+          "date": "2026-12-19",
+          "availableOn": "2026-12-19",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "US supplements acquisition agreement",
+          "detail": "Subsidiary signed definitive agreement for 70% of Lightning Intermediate I, a vitamins, minerals and supplements business; provider reports cash consideration of US$115.5m plus milestone payment. Completion not independently confirmed.",
+          "stage": "announced",
+          "verification": "primary filing for agreement; provider amount",
+          "source": "https://nsearchives.nseindia.com/corporate/AUROPHARMA_19122026091425_LtrToSEsUSAcquisiiton19122026.pdf"
+        },
+        {
+          "id": "AUROPHARMA|2026-12-11|Regulatory|positive-chmp-biosimilar-opinion",
+          "date": "2026-12-11",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Regulatory",
+          "summary": "Positive CHMP biosimilar opinion",
+          "detail": "Recommendation for Bevqolva; formal marketing authorization not yet established. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/AUROPHARMA"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "GLENMARK",
+      "name": "Glenmark Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "GLENMARK|2026-12-17|Regulatory|fda-permits-first-in-human-study",
+          "date": "2026-12-17",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Regulatory",
+          "summary": "FDA permits first-in-human study",
+          "detail": "ISB 2301 may enter Phase 1; company targets H1 2027 trial start. This is not commercialization or marketing approval.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/GLENMARK_17122026084820_SEPressRelease17122026.pdf"
+        },
+        {
+          "id": "GLENMARK|2026-12-05|Litigation|us-antitrust-settlement-proposed",
+          "date": "2026-12-05",
+          "availableOn": "2026-12-05",
+          "observedOn": "2026-12-22",
+          "type": "Risk / regulatory",
+          "category": "Litigation",
+          "summary": "US antitrust settlement proposed",
+          "detail": "Provider reports $6.6m settlement payment subject to court approval. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/GLENMARK"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "LTTS",
+      "name": "L&T Technology Services Ltd",
+      "industry": "Engineering R and D",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "LTTS|2026-12-15|Order Wins|five-year-50m-cybersecurity-contract",
+          "date": "2026-12-15",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Order Wins",
+          "summary": "Five-year $50m cybersecurity contract",
+          "detail": "Industrial operational-technology security services contract creates multi-year revenue opportunity; actual delivery and margins remain uncertain.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://www.ltts.com/sites/default/files/investors/exchange-announcements/LTTSReg3015122026signed.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "STARHEALTH",
+      "name": "Star Health & Allied Insurance Company Ltd",
+      "industry": "Finance Non Life Insurance",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ACUTAAS",
+      "name": "Acutaas Chemicals Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "ACUTAAS|2026-12-05|Capacity Expansion|semiconductor-chemicals-subsidiary-approved",
+          "date": "2026-12-05",
+          "availableOn": "2026-12-05",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Semiconductor chemicals subsidiary approved",
+          "detail": "Proposal to move partnership business into a subsidiary; growth depends on execution. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/ACUTAAS"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "FORCEMOT",
+      "name": "Force Motors Ltd",
+      "industry": "Auto Bus and LCVs",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "FORCEMOT|2026-12-01|Sales|november-sales-rose-21-44-yoy",
+          "date": "2026-12-01",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Sales",
+          "summary": "November sales rose 21.44% YoY",
+          "detail": "3,501 total units reported including 83 export units. Primary filing not yet reviewed.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/FORCEMOT"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "DATAPATTNS",
+      "name": "Data Patterns (India) Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "INOXINDIA",
+      "name": "Inox India Ltd",
+      "industry": "Cryogenic Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "INOXINDIA|2026-12-03|Capacity Expansion|-500-crore-gujarat-investment-mou",
+          "date": "2026-12-03",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "₹500 crore Gujarat investment MoU",
+          "detail": "Proposed investments in cryogenic and space manufacturing; MoU is not committed revenue. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/INOXINDIA"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "COHANCE",
+      "name": "Cohance Lifesciences Ltd",
+      "industry": "Pharma API",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "COHANCE|2026-12-18|Regulatory|api-facility-classified-oai-by-usfda",
+          "date": "2026-12-18",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-22",
+          "type": "Risk / regulatory",
+          "category": "Regulatory",
+          "summary": "API facility classified OAI by USFDA",
+          "detail": "Jaggaiahpet facility accounts for under 2% of FY26 consolidated revenue from US sales. Remediation and possible regulatory restrictions remain risks.",
+          "stage": "in execution",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/SUVENPHARMROHIT_18122026164249_USFDA_Jaggiapet_OAI_18Dec26.pdf"
+        },
+        {
+          "id": "COHANCE|2026-12-08|Regulatory|suryapet-operations-permitted-conditionally",
+          "date": "2026-12-08",
+          "availableOn": "2026-12-08",
+          "observedOn": "2026-12-22",
+          "type": "Risk / regulatory",
+          "category": "Regulatory",
+          "summary": "Suryapet operations permitted conditionally",
+          "detail": "Pollution control closure directions reportedly revoked for three months subject to conditions. Primary filing not yet reviewed.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/COHANCE"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "CHALET",
+      "name": "Chalet Hotels Ltd",
+      "industry": "Hotels",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "CHALET|2026-12-02|Credit Rating|rating-outlook-revised-to-positive",
+          "date": "2026-12-02",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-22",
+          "type": "Business update",
+          "category": "Credit Rating",
+          "summary": "Rating outlook revised to positive",
+          "detail": "Provider reports reaffirmed long-term rating with improved outlook. Primary filing not yet reviewed.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/CHALET"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "POLYMED",
+      "name": "Poly Medicure Ltd",
+      "industry": "Medical Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ENGINERSIN",
+      "name": "Engineers India Ltd",
+      "industry": "Infra Engineering General",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "CYIENT",
+      "name": "Cyient Ltd",
+      "industry": "Engineering R and D",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "CYIENT|2026-12-03|Order Wins|-145m-plus-multi-year-telecom-managed-services-agreement",
+          "date": "2026-12-03",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Order Wins",
+          "summary": "$145m-plus multi-year telecom managed-services agreement",
+          "detail": "European telecom customer; delivery schedule and margins remain to be verified. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/CYIENT"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AKUMS",
+      "name": "Akums Drugs & Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "AKUMS|2026-12-19|Capacity Expansion|baddi-oral-solid-dosage-plant-starts-commercial-production",
+          "date": "2026-12-19",
+          "availableOn": "2026-12-19",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Baddi oral-solid-dosage plant starts commercial production",
+          "detail": "Initial capacity stated at 100 crore doses per year; planned expansion to 700 crore by FY28 Q2 is a target.",
+          "stage": "commercialized",
+          "verification": "issuer filing reproduced by third party",
+          "source": "https://bazaarwatch.com/announcement/390713/akums-drugs-and-pharmaceuticals-limited-commencement-of-commercial-production-operations"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "PARAS",
+      "name": "Paras Defence and Space Technologies Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "PARAS|2026-12-03|Collaboration|airbus-industrial-partnership-announced",
+          "date": "2026-12-03",
+          "availableOn": "2026-12-03",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Collaboration",
+          "summary": "Airbus industrial partnership announced",
+          "detail": "Local industrial partnership and bidding opportunity; not a firm order. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/PARAS"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SETL",
+      "name": "Standard Engineering Technology Ltd",
+      "industry": "Glass lining Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "SETL|2026-12-22|Capacity Expansion|speed-engineering-subsidiary-incorporated",
+          "date": "2026-12-22",
+          "availableOn": "2026-12-22",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Speed Engineering subsidiary incorporated",
+          "detail": "New entity covers industrial piping and workforce services; no revenue reported. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SETL"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "UNIMECH",
+      "name": "Unimech Aerospace and Manufacturing Ltd",
+      "industry": "Engineering Heavy General",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "UNIMECH|2026-12-17|Groundbreaking of semiconductor manufacturing centre",
+          "date": "2026-12-17",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "₹320 crore semiconductor facility groundbreaking",
+          "detail": "New Bengaluru facility expands manufacturing footprint and capability for complex assemblies; construction and customer ramp remain ahead.",
+          "stage": "in execution",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/UNIMECH_17122026095907_SE_Press_Release_SEMICON_17122026__1_.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "DYNAMATECH",
+      "name": "Dynamatic Technologies Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "DYNAMATECH|2026-12-15|Regulatory|dgft-penalty-order-and-planned-appeal",
+          "date": "2026-12-15",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-22",
+          "type": "Risk / regulatory",
+          "category": "Regulatory",
+          "summary": "DGFT penalty order and planned appeal",
+          "detail": "₹5 crore penalty, company intends to contest. Primary filing not yet reviewed.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/DYNAMATECH"
+        },
+        {
+          "id": "DYNAMATECH|2026-12-10|Incidents|cyber-incident-disclosed",
+          "date": "2026-12-10",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-22",
+          "type": "Risk / regulatory",
+          "category": "Incidents",
+          "summary": "Cyber incident disclosed",
+          "detail": "Reported isolated affected IT assets; company stated operations continued. Primary filing not yet reviewed.",
+          "stage": "unclassified",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/DYNAMATECH"
+        },
+        {
+          "id": "DYNAMATECH|2026-12-18|Business update|uav-business-moved-to-subsidiary",
+          "date": "2026-12-18",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Business update",
+          "summary": "UAV business moved to subsidiary",
+          "detail": "Transfer effective 4 December; shareholders' agreement disclosed. Primary filing not yet reviewed.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/DYNAMATECH"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AJAXENGG",
+      "name": "Ajax Engineering Ltd",
+      "industry": "Capital Goods EPC and Cranes",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "AJAXENGG|2026-12-16|Acquisitions|veerya-attachments-acquisition-approved",
+          "date": "2026-12-16",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Veerya Attachments acquisition approved",
+          "detail": "₹913 crore cash consideration for first 85%; balance 15% contingent on FY27 audit and closing conditions.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/AJAX123_16122026100237_Board_Meeting_outcome_-16122026_sd.pdf"
+        },
+        {
+          "id": "AJAXENGG|2026-12-21|Acquisitions|veerya-first-tranche-closed",
+          "date": "2026-12-21",
+          "availableOn": "2026-12-21",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Veerya first tranche closed",
+          "detail": "Issuer disclosure reproduced by BazaarWatch confirms 85% stake completed; remaining 15% later.",
+          "stage": "realized",
+          "verification": "issuer filing reproduced by third party",
+          "source": "https://www.bazaarwatch.com/announcement/393695/ajax-engineering-ltd-disclosure-regarding-acquisition-pursuant-to-regulation-30-of-sebi-lodr-regulat"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ROSSTECH",
+      "name": "Rossell Techsys Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "ROSSTECH|2026-12-10|Order Wins|over-6-7m-semiconductor-wiring-order",
+          "date": "2026-12-10",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Order Wins",
+          "summary": "Over $6.7m semiconductor wiring order",
+          "detail": "Reported overseas customer order; delivery period is 3–12 months per provider, with revenue contingent on execution.",
+          "stage": "announced",
+          "verification": "issuer filing reproduced by third party",
+          "source": "https://www.bazaarwatch.com/announcement/374677/rossell-techsys-ltd-disclosure-under-regulation-30-of-the-sebi-listing-obligations-and-disclosure-re"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "HARSHA",
+      "name": "Harsha Engineers International Ltd",
+      "industry": "Bearings",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "VSSL",
+      "name": "Vardhman Special Steels Ltd",
+      "industry": "Steel Products",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "VSSL|2026-12-10|Capacity Expansion|environmental-clearance-for-steel-capacity-expansion",
+          "date": "2026-12-10",
+          "availableOn": "2026-12-10",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Environmental clearance for steel capacity expansion",
+          "detail": "Permission enables expanded output; commissioning and utilization not established. Primary filing not yet reviewed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/VSSL"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "KRISHNADEF",
+      "name": "Krishna Defence & Allied Industries Ltd",
+      "industry": "Shipping Proxy",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "NELCAST",
+      "name": "Nelcast Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ZETWERK",
+      "name": "Zetwerk Manufacturing Businesses Ltd",
+      "industry": "Engineering - Light - General - Medium / Small",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "ZETWERK|2026-12-21|Capacity Expansion|renewable-power-subsidiary-approved",
+          "date": "2026-12-21",
+          "availableOn": "2026-12-21",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Renewable-power subsidiary approved",
+          "detail": "Board approved a new subsidiary for renewable generation and sale; operations and revenue are not yet established.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/ZETWERK_21122026155642_BMRegulation30NewCompanyFinal.pdf"
+        },
+        {
+          "id": "ZETWERK|2026-12-19|Acquisitions|additional-kadet-defence-stake",
+          "date": "2026-12-19",
+          "availableOn": "2026-12-19",
+          "observedOn": "2026-12-22",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Additional Kadet Defence stake",
+          "detail": "Provider reports ₹5 crore investment increased holding to 37.93%; operating impact not established. Primary filing not yet reviewed.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/ZETWERK"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "TONBO",
+      "name": "Tonbo Imaging India Ltd",
+      "industry": "Electronics - Others",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SMT",
+      "name": "Sahajanand Medical Technologies Ltd",
+      "industry": "Medical Equipment",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      },
+      "events": [
+        {
+          "id": "SMT|2026-12-08|Regulatory|medical-device-audit-completed",
+          "date": "2026-12-08",
+          "availableOn": "2026-12-08",
+          "observedOn": "2026-12-22",
+          "type": "Risk / regulatory",
+          "category": "Regulatory",
+          "summary": "Medical device audit completed",
+          "detail": "Provider reports four minor nonconformities; remediation remains relevant. Primary filing not yet reviewed.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SMT"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    }
+  ]
+}
