@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "updatedAsOf": "2026-12-21",
+  "updatedAsOf": "2026-12-22",
   "batches": [
     "2026-12-18",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "companies": {
     "SUNPHARMA": {
@@ -333,11 +334,12 @@
     "ZETWERK": {
       "name": "Zetwerk Manufacturing Businesses Ltd",
       "industry": "Engineering - Light - General - Medium / Small",
-      "batches": [
-        "2026-12-18"
-      ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-18",
+        "2026-12-22"
+      ],
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -572,7 +574,7 @@
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -622,11 +624,12 @@
     "AKUMS": {
       "name": "Akums Drugs & Pharmaceuticals Ltd",
       "industry": "Pharma Formulations",
-      "batches": [
-        "2026-12-18"
-      ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-18",
+        "2026-12-22"
+      ],
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -676,11 +679,12 @@
     "SETL": {
       "name": "Standard Engineering Technology Ltd",
       "industry": "Glass lining Equipment",
-      "batches": [
-        "2026-12-18"
-      ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-18",
+        "2026-12-22"
+      ],
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -694,11 +698,12 @@
     "UNIMECH": {
       "name": "Unimech Aerospace and Manufacturing Ltd",
       "industry": "Engineering Heavy General",
-      "batches": [
-        "2026-12-18"
-      ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-18",
+        "2026-12-22"
+      ],
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -735,7 +740,7 @@
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -933,7 +938,7 @@
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -1141,6 +1146,456 @@
         "latestPeriod": null,
         "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
         "providerCheckedThrough": null
+      }
+    },
+    "DIVISLAB": {
+      "name": "Divis Laboratories Ltd",
+      "industry": "Pharma CRAMS",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-22",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete."
+      }
+    },
+    "LAURUSLABS": {
+      "name": "Laurus Labs Ltd",
+      "industry": "Pharma CRAMS",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-22",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete."
+      }
+    },
+    "AUROPHARMA": {
+      "name": "Aurobindo Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "GLENMARK": {
+      "name": "Glenmark Pharmaceuticals Ltd",
+      "industry": "Pharma Formulations",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "LTTS": {
+      "name": "L&T Technology Services Ltd",
+      "industry": "Engineering R and D",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "STARHEALTH": {
+      "name": "Star Health & Allied Insurance Company Ltd",
+      "industry": "Finance Non Life Insurance",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "ACUTAAS": {
+      "name": "Acutaas Chemicals Ltd",
+      "industry": "Pharma CRAMS",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "FORCEMOT": {
+      "name": "Force Motors Ltd",
+      "industry": "Auto Bus and LCVs",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "DATAPATTNS": {
+      "name": "Data Patterns (India) Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "INOXINDIA": {
+      "name": "Inox India Ltd",
+      "industry": "Cryogenic Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "COHANCE": {
+      "name": "Cohance Lifesciences Ltd",
+      "industry": "Pharma API",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "CHALET": {
+      "name": "Chalet Hotels Ltd",
+      "industry": "Hotels",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "POLYMED": {
+      "name": "Poly Medicure Ltd",
+      "industry": "Medical Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "ENGINERSIN": {
+      "name": "Engineers India Ltd",
+      "industry": "Infra Engineering General",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "CYIENT": {
+      "name": "Cyient Ltd",
+      "industry": "Engineering R and D",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "PARAS": {
+      "name": "Paras Defence and Space Technologies Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "DYNAMATECH": {
+      "name": "Dynamatic Technologies Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "AJAXENGG": {
+      "name": "Ajax Engineering Ltd",
+      "industry": "Capital Goods EPC and Cranes",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "ROSSTECH": {
+      "name": "Rossell Techsys Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "HARSHA": {
+      "name": "Harsha Engineers International Ltd",
+      "industry": "Bearings",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "VSSL": {
+      "name": "Vardhman Special Steels Ltd",
+      "industry": "Steel Products",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "KRISHNADEF": {
+      "name": "Krishna Defence & Allied Industries Ltd",
+      "industry": "Shipping Proxy",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "NELCAST": {
+      "name": "Nelcast Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "TONBO": {
+      "name": "Tonbo Imaging India Ltd",
+      "industry": "Electronics - Others",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+      }
+    },
+    "SMT": {
+      "name": "Sahajanand Medical Technologies Ltd",
+      "industry": "Medical Equipment",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "batches": [
+        "2026-12-22"
+      ],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
       }
     }
   }
