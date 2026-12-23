@@ -1,10 +1,11 @@
 {
   "schema": 1,
-  "updatedAsOf": "2026-12-22",
+  "updatedAsOf": "2026-12-23",
   "batches": [
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "companies": {
     "SUNPHARMA": {
@@ -137,18 +138,19 @@
       "name": "Mankind Pharma Ltd",
       "industry": "Pharma Formulations",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Completed 12-month provider filings query (older than 26 Sep headline only); four consolidated quarters and selected primary filings checked, material older filings and full primary verification remain incomplete."
       }
     },
     "NYKAA": {
@@ -263,7 +265,8 @@
       "name": "Navin Fluorine International Ltd",
       "industry": "Chemicals Fluorine",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -273,8 +276,8 @@
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
-        "providerCheckedThrough": "2026-12-18"
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. 23 Dec overlap complete; AHF start and Solstice contract economics independently checked, remaining primary review pending.",
+        "providerCheckedThrough": "2026-12-23"
       }
     },
     "POONAWALLA": {
@@ -409,7 +412,8 @@
       "industry": "Specialty Chemicals",
       "batches": [
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -419,8 +423,8 @@
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch.",
-        "providerCheckedThrough": "2026-12-18"
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch. Incremental overlap query through 23 Dec completed.",
+        "providerCheckedThrough": "2026-12-23"
       }
     },
     "THELEELA": {
@@ -517,7 +521,8 @@
       "name": "Shaily Engineering Plastics Ltd",
       "industry": "Plastics Plastic and Plastic Products",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
@@ -527,8 +532,8 @@
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed.",
-        "providerCheckedThrough": "2026-12-18"
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. 23 Dec overlap complete; December UAE announcement and ADIO agreement matched to primary disclosures. Older filings pending.",
+        "providerCheckedThrough": "2026-12-23"
       }
     },
     "ACE": {
@@ -719,18 +724,19 @@
       "industry": "Pharma Formulations",
       "batches": [
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-21",
-        "providerCheckedThrough": "2026-12-21",
+        "providerCheckedThrough": "2026-12-23",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap search and four consolidated quarterly records completed; older headline-only open offer records remain incomplete. Primary exchange filings reviewed for change of control, EU GMP and result dates; ownership totals revised with dated Q2 update. Total net profit and attributable PAT differ; attributable series retained. Primary evidence review partial."
+        "notes": "12-month TheWrap search and four consolidated quarterly records completed; older headline-only open offer records remain incomplete. Primary exchange filings reviewed for change of control, EU GMP and result dates; ownership totals revised with dated Q2 update. Total net profit and attributable PAT differ; attributable series retained. Primary evidence review partial. Incremental overlap query through 23 Dec completed."
       }
     },
     "CENTUM": {
@@ -986,21 +992,22 @@
       }
     },
     "SAILIFE": {
-      "name": "SAILIFE",
-      "industry": "Unclassified",
+      "name": "Sai Life Sciences Ltd",
+      "industry": "Pharma CRAMS",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Completed 12-month provider filings query (older than 26 Sep headline only); four consolidated quarters and selected primary filings checked, material older filings and full primary verification remain incomplete."
       }
     },
     "PVRINOX": {
@@ -1044,18 +1051,19 @@
       "industry": "Unclassified",
       "batches": [
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-21",
-        "providerCheckedThrough": "2026-12-21",
+        "providerCheckedThrough": "2026-12-23",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap search returned material filings, including the 19 Dec approval; before 26 Sep older headlines only. Four consolidated quarters and dated results reviewed; older material approvals and regulatory warning verification incomplete. Latest StockScans total PAT differs from attributable PAT; retained attributable series. Primary source review is partial."
+        "notes": "12-month TheWrap search returned material filings, including the 19 Dec approval; before 26 Sep older headlines only. Four consolidated quarters and dated results reviewed; older material approvals and regulatory warning verification incomplete. Latest StockScans total PAT differs from attributable PAT; retained attributable series. Primary source review is partial. Incremental overlap query through 23 Dec completed."
       }
     },
     "GMMPFAUDLR": {
@@ -1154,16 +1162,17 @@
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22",
       "batches": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-22",
-        "providerCheckedThrough": "2026-12-22",
+        "providerCheckedThrough": "2026-12-23",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete."
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed."
       }
     },
     "LAURUSLABS": {
@@ -1172,16 +1181,17 @@
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22",
       "batches": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-22",
-        "providerCheckedThrough": "2026-12-22",
+        "providerCheckedThrough": "2026-12-23",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete."
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed."
       }
     },
     "AUROPHARMA": {
