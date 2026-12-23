@@ -1,0 +1,503 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-23",
+  "publishedOn": "2026-12-23",
+  "records": [
+    {
+      "ticker": "MANKIND",
+      "name": "Mankind Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Completed 12-month provider filings query (older than 26 Sep headline only); four consolidated quarters and selected primary filings checked, material older filings and full primary verification remain incomplete."
+      },
+      "events": [
+        {
+          "id": "MANKIND|2026-10-15|Acquisitions|belgian-cell-therapy-stake-approved",
+          "date": "2026-10-15",
+          "availableOn": "2026-10-15",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Belgian cell therapy stake approved",
+          "detail": "Board approved a 70% stake in Armed Cell Therapeutics through its Dutch subsidiary and another EUR45m in subsidiary funding, raising the investment ceiling to EUR50m. Provider reports EUR48m consideration; this figure and completion remain unconfirmed in reviewed primary material.",
+          "stage": "announced",
+          "verification": "primary filing for approval; consideration provider summary",
+          "source": "https://nsearchives.nseindia.com/corporate/MANKIND1_26102026151729_Outcome26102026sd.pdf"
+        },
+        {
+          "id": "MANKIND|2026-10-26|Results|september-quarter-operating-growth",
+          "date": "2026-10-26",
+          "availableOn": "2026-10-26",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Results",
+          "summary": "September quarter operating growth",
+          "detail": "Reported consolidated operating revenue ₹4,337.9 crore, 17.3% above year-earlier provider figure. Attributable profit ₹711.5 crore (+39.1%).",
+          "stage": "realized",
+          "verification": "primary filing and provider financials",
+          "source": "https://nsearchives.nseindia.com/corporate/MANKIND1_26102026151729_Outcome26102026sd.pdf"
+        },
+        {
+          "id": "MANKIND|2026-10-26|Mergers|internal-subsidiary-merger-schemes",
+          "date": "2026-10-26",
+          "availableOn": "2026-10-26",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Mergers",
+          "summary": "Internal subsidiary merger schemes",
+          "detail": "Board approved internal restructuring of Prolijune and Pavi into the parent and noted the separate Upakarma/Mankind Consumer Products proposal; required approvals remain.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/MANKIND"
+        },
+        {
+          "id": "MANKIND|2026-08-23|Licensing|insulin-analogues-licensing-headline",
+          "date": "2026-08-23",
+          "availableOn": "2026-08-23",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Licensing",
+          "summary": "Insulin analogues licensing headline",
+          "detail": "Provider headline reports an exclusive arrangement with Chongqing Chenan for commercialization of two insulin analogues in India; terms and status unresolved.",
+          "stage": "announced",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/MANKIND"
+        },
+        {
+          "id": "MANKIND|2026-03-22|Acquisitions|rivotril-brand-acquisition-headline",
+          "date": "2026-03-22",
+          "availableOn": "2026-03-22",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Rivotril brand acquisition headline",
+          "detail": "Older provider headline reports brand purchase; closing, terms and contribution need primary verification.",
+          "stage": "unclassified",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/MANKIND"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-10-26",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 4337.9,
+          "revenueYoY": 17.3,
+          "ebitda": 1171.3,
+          "opm": 27,
+          "pat": 711.5,
+          "patYoY": 39.1,
+          "source": "https://nsearchives.nseindia.com/corporate/MANKIND1_26102026151729_Outcome26102026sd.pdf",
+          "notes": "TheWrap consolidated operating metrics and attributable PAT; release date and selected operating figures checked against NSE disclosure."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 4030.6,
+          "revenueYoY": 12.9,
+          "ebitda": 1056.2,
+          "opm": 26.2,
+          "pat": 574.1,
+          "patYoY": 31,
+          "source": "https://thewrap.in/india-data/company/MANKIND",
+          "notes": "TheWrap consolidated figures, attributable PAT; exact first report availability not independently confirmed; conservative collection date applied."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 3442.9,
+          "revenueYoY": 11.8,
+          "ebitda": 929.9,
+          "opm": 27,
+          "pat": 554.4,
+          "patYoY": 31.7,
+          "source": "https://thewrap.in/india-data/company/MANKIND",
+          "notes": "TheWrap consolidated figures, attributable PAT; exact first report availability not independently confirmed; conservative collection date applied."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 3567.2,
+          "revenueYoY": 10.4,
+          "ebitda": 919.4,
+          "opm": 25.8,
+          "pat": 408.8,
+          "patYoY": 7.5,
+          "source": "https://thewrap.in/india-data/company/MANKIND",
+          "notes": "TheWrap consolidated figures, attributable PAT; exact first report availability not independently confirmed; conservative collection date applied."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-23",
+        "driver": "Operating growth and niche therapy portfolio expansion",
+        "thesis": "Four quarters show positive year-on-year revenue and attributable profit growth. Approved biotech investment may widen the product pipeline; no commercial or earnings contribution established.",
+        "risk": "Acquisition integration, development and licensing execution; separate existing earnings from speculative pipeline.",
+        "milestone": "Confirm transaction completion, regulator approvals and disclosed commercialization results.",
+        "grade": "B",
+        "gradeReason": "Reported multi-quarter growth, transaction execution not yet proven.",
+        "source": "https://nsearchives.nseindia.com/corporate/MANKIND1_26102026151729_Outcome26102026sd.pdf"
+      }
+    },
+    {
+      "ticker": "SAILIFE",
+      "name": "Sai Life Sciences Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Completed 12-month provider filings query (older than 26 Sep headline only); four consolidated quarters and selected primary filings checked, material older filings and full primary verification remain incomplete."
+      },
+      "events": [
+        {
+          "date": "2026-12-01",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures",
+          "summary": "Bidar production block commenced operations",
+          "detail": "NSE disclosure confirms that extra production block PB14 began commercial operations at Unit IV in Bidar on 1 Dec; sales and utilization not disclosed.",
+          "source": "https://nsearchives.nseindia.com/corporate/SAILIFE_01122026150028_Stx_Capacity_Addition_01122026_Signed.pdf",
+          "id": "SAILIFE|2026-12-01|Bidar production block commenced operations",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-23",
+          "stage": "commercialized",
+          "verification": "primary filing"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Credit ratings assigned and reaffirmed",
+          "detail": "India Ratings disclosure records AA/Stable rating actions on bank facilities; this is credit evidence, not realized growth.",
+          "source": "https://nsearchives.nseindia.com/corporate/SAILIFE_26112026181006_Stx_Credit_Rating_26112026_Signed.pdf",
+          "id": "SAILIFE|2026-11-26|Credit ratings assigned and reaffirmed",
+          "availableOn": "2026-11-26",
+          "observedOn": "2026-12-23",
+          "stage": "realized",
+          "verification": "primary filing"
+        },
+        {
+          "id": "SAILIFE|2026-11-13|Credit Rating|long-term-bank-rating-upgrade",
+          "date": "2026-11-13",
+          "availableOn": "2026-11-13",
+          "observedOn": "2026-12-23",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Long-term bank rating upgrade",
+          "detail": "India Ratings raised long-term bank debt rating from AA- to AA with stable outlook and retained A1+ short-term rating.",
+          "stage": "realized",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/SAILIFE_13112026215150_Stx_Credit_Rating_13112026_Signed.pdf"
+        },
+        {
+          "id": "SAILIFE|2026-11-05|Results|september-quarter-operating-growth",
+          "date": "2026-11-05",
+          "availableOn": "2026-11-05",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Results",
+          "summary": "September quarter operating growth",
+          "detail": "Consolidated operating revenue ₹658.6 crore and net profit ₹98.3 crore, versus ₹537.5 crore and ₹83.8 crore a year before.",
+          "stage": "realized",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/SAILIFE_05112026225952_Stx_Outcome_of_BM_05112026_Signed.pdf"
+        },
+        {
+          "id": "SAILIFE|2026-11-06|Capacity Expansion|first-half-capital-spending",
+          "date": "2026-11-06",
+          "availableOn": "2026-11-06",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "First-half capital spending",
+          "detail": "Provider summary of issuer press release states ₹621 crore H1 capex; independent capex reconciliation pending.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SAILIFE"
+        },
+        {
+          "id": "SAILIFE|2026-02-01|Collaboration|mabtech-collaboration-headline",
+          "date": "2026-02-01",
+          "availableOn": "2026-02-01",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "Collaboration",
+          "summary": "Mabtech collaboration headline",
+          "detail": "Older headline reports strategic collaboration; agreement detail and commercialization are not verified.",
+          "stage": "unclassified",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/SAILIFE"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-11-05",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 658.6,
+          "revenueYoY": 22.5,
+          "ebitda": 186.4,
+          "opm": 28.3,
+          "pat": 98.3,
+          "patYoY": 17.3,
+          "source": "https://nsearchives.nseindia.com/corporate/SAILIFE_05112026225952_Stx_Outcome_of_BM_05112026_Signed.pdf",
+          "notes": "TheWrap consolidated operating metrics and attributable PAT; release date and selected operating figures checked against NSE disclosure."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 554.3,
+          "revenueYoY": 11.7,
+          "ebitda": 148,
+          "opm": 26.7,
+          "pat": 73.3,
+          "patYoY": 21.2,
+          "source": "https://thewrap.in/india-data/company/SAILIFE",
+          "notes": "TheWrap consolidated figures, attributable PAT; exact first report availability not independently confirmed; conservative collection date applied."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 602.1,
+          "revenueYoY": 3.9,
+          "ebitda": 176.5,
+          "opm": 29.3,
+          "pat": 104.2,
+          "patYoY": 18.1,
+          "source": "https://thewrap.in/india-data/company/SAILIFE",
+          "notes": "TheWrap consolidated figures, attributable PAT; exact first report availability not independently confirmed; conservative collection date applied."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-23",
+          "basis": "consolidated",
+          "revenue": 556.5,
+          "revenueYoY": 26.5,
+          "ebitda": 187.9,
+          "opm": 33.8,
+          "pat": 100.4,
+          "patYoY": 86.4,
+          "source": "https://thewrap.in/india-data/company/SAILIFE",
+          "notes": "TheWrap consolidated figures, attributable PAT; exact first report availability not independently confirmed; conservative collection date applied."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-23",
+        "driver": "CRDMO capacity expansion and operating growth",
+        "thesis": "All four quarters have positive year-on-year revenue growth; Bidar PB14 has moved into commercial operation. No quantified new-block revenue is disclosed.",
+        "risk": "Utilization, customer demand, qualification and capex payback; latest margin below Dec 2025 quarter.",
+        "milestone": "Track utilization and contribution from PB14, future margin and cash flow.",
+        "grade": "B",
+        "gradeReason": "Primary commercial milestone and reported quarterly growth, direct earnings attribution incomplete.",
+        "source": "https://nsearchives.nseindia.com/corporate/SAILIFE_01122026150028_Stx_Capacity_Addition_01122026_Signed.pdf"
+      }
+    },
+    {
+      "ticker": "SHAILY",
+      "name": "Shaily Engineering Plastics Ltd",
+      "industry": "Plastics Plastic and Plastic Products",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. 23 Dec overlap complete; December UAE announcement and ADIO agreement matched to primary disclosures. Older filings pending.",
+        "providerCheckedThrough": "2026-12-23"
+      },
+      "events": [
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "Abu Dhabi healthcare manufacturing facility planned",
+          "detail": "Issuer plans a 72,000 square metre KEZAD site with stated annual capacity of 150 million injection devices. This is an announcement, not commissioned capacity.",
+          "source": "https://nsearchives.nseindia.com/corporate/Shailyengineering_17122026132234_Intimation_of_ADIO_Agreement_Press_Release.pdf",
+          "id": "SHAILY|2026-12-17|1. Abu Dhabi medical-device manufacturing facility planned 2. Partnership with Abu Dhabi Investment Office",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-23",
+          "stage": "announced",
+          "verification": "primary filing"
+        },
+        {
+          "date": "2026-12-17",
+          "type": "Business",
+          "category": "Capacity Expansion or New Ventures, Joint Ventures or Collaborations",
+          "summary": "ADIO support agreement executed",
+          "detail": "Separate regulatory disclosure confirms agreement for the same project. Support depends on negotiated milestones and performance indicators; no independently established future revenue.",
+          "source": "https://nsearchives.nseindia.com/corporate/Shailyengineering_17122026132008_DISCLOSURE_UNDER_REG_30_-_INTIMATION_OF_AGREEMENT.pdf",
+          "id": "SHAILY|2026-12-17|1. Medical-device plant in Abu Dhabi 2. Agreement with Abu Dhabi Investment Office",
+          "availableOn": "2026-12-17",
+          "observedOn": "2026-12-23",
+          "stage": "in execution",
+          "verification": "primary filing"
+        }
+      ],
+      "quarters": [],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-23",
+        "driver": "Medical-device and injection-device capacity expansion",
+        "thesis": "Quarterly revenue and operating margin improved from FY26 Q4 to FY27 Q2. UAE facility and pen-capacity expansion may add future manufacturing capacity, but announcements are not realized sales.",
+        "risk": "The Abu Dhabi plan shows 75 million pens in the October presentation and 150 million injection devices in December; scope/units may differ. Confirm comparable capacity before treating this as an increase.",
+        "milestone": "Commission and validate pen-capacity addition; track UAE project milestones.",
+        "grade": "B",
+        "gradeReason": "December announcement and agreement verified from exchange disclosures; financial linkage and full historical primary verification incomplete.",
+        "source": "https://nsearchives.nseindia.com/corporate/Shailyengineering_17122026132234_Intimation_of_ADIO_Agreement_Press_Release.pdf"
+      }
+    },
+    {
+      "ticker": "NAVINFLUOR",
+      "name": "Navin Fluorine International Ltd",
+      "industry": "Chemicals Fluorine",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. 23 Dec overlap complete; AHF start and Solstice contract economics independently checked, remaining primary review pending.",
+        "providerCheckedThrough": "2026-12-23"
+      },
+      "events": [
+        {
+          "id": "NAVINFLUOR|2026-02-08|Hydrofluoric acid capacity production headline",
+          "date": "2026-02-06",
+          "availableOn": "2026-02-06",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "HF capacity",
+          "summary": "Dahej AHF plant commenced production",
+          "detail": "Original NSE disclosure dated 6 February (correcting provider headline date 8 February) reports 40,000 tonnes/year hydrofluoric acid plant commissioned and in production following previously announced ₹450 crore capex.",
+          "stage": "commercialized",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/NAVINFLUOR_06022026144641_IntimationunderReg30Feb2026.pdf"
+        },
+        {
+          "id": "NAVINFLUOR|2026-10-29|HFO supply contract extended",
+          "date": "2026-10-29",
+          "availableOn": "2026-10-29",
+          "observedOn": "2026-12-23",
+          "type": "Business",
+          "category": "HFO supply",
+          "summary": "HFO supply contract extended",
+          "detail": "11 November issuer presentation confirms the HFO agreement extension by four years over the original seven, with approximately US$180m incremental potential and US$590m total potential over 11 years; no annual or realized revenue implied. Original event date from provider.",
+          "stage": "announced",
+          "verification": "primary presentation for terms; initial date provider",
+          "source": "https://nsearchives.nseindia.com/corporate/NAVINFLUOR_11112026143600_NFILStockExchangeIntimation11112026.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AETHER",
+      "name": "Aether Industries Ltd",
+      "industry": "Specialty Chemicals",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-19",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch. Incremental overlap query through 23 Dec completed.",
+        "providerCheckedThrough": "2026-12-23"
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "APLLTD",
+      "name": "APLLTD",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-21",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap search returned material filings, including the 19 Dec approval; before 26 Sep older headlines only. Four consolidated quarters and dated results reviewed; older material approvals and regulatory warning verification incomplete. Latest StockScans total PAT differs from attributable PAT; retained attributable series. Primary source review is partial. Incremental overlap query through 23 Dec completed."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "BLISSGVS",
+      "name": "Bliss GVS Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-21",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap search and four consolidated quarterly records completed; older headline-only open offer records remain incomplete. Primary exchange filings reviewed for change of control, EU GMP and result dates; ownership totals revised with dated Q2 update. Total net profit and attributable PAT differ; attributable series retained. Primary evidence review partial. Incremental overlap query through 23 Dec completed."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "DIVISLAB",
+      "name": "Divis Laboratories Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "LAURUSLABS",
+      "name": "Laurus Labs Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    }
+  ]
+}
