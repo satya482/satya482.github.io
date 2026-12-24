@@ -1,0 +1,898 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-24",
+  "publishedOn": "2026-12-24",
+  "records": [
+    {
+      "ticker": "AEGISLOG",
+      "name": "Aegis Logistics Ltd",
+      "industry": "Logistics",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider search complete to 23 Dec; entries before 26 Sep headline-only. Four consolidated provider quarters; selected primary acquisition/investment documents verified, full review incomplete."
+      },
+      "events": [
+        {
+          "id": "AEGISLOG|2026-12-01|Investment|singapore-subsidiary-funding-approved",
+          "date": "2026-12-01",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Investment",
+          "summary": "Singapore subsidiary funding approved",
+          "detail": "Board approved US$600 million preference-share subscription into overseas subsidiary ALIPL to support expansion. Approval is not a completed cash expenditure or operating contribution.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/AEGISCHEM_01122026121009_ALL_Outcome_BM_01122026_s.pdf"
+        },
+        {
+          "id": "AEGISLOG|2026-11-16|Fund Raising|qip-allotment-completed",
+          "date": "2026-11-16",
+          "availableOn": "2026-11-16",
+          "observedOn": "2026-12-24",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "QIP allotment completed",
+          "detail": "Provider reports ₹3,500 crore equity allotment at ₹1,210 per share; dilution and deployment should be monitored.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/AEGISLOG"
+        },
+        {
+          "id": "AEGISLOG|2026-10-13|Acquisitions|tristar-majority-stake-agreement",
+          "date": "2026-10-13",
+          "availableOn": "2026-10-13",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Tristar majority stake agreement",
+          "detail": "Board approved purchase of about 89.8% of Tristar via Singapore subsidiary; provider and exchange filing identify US$809m equity consideration, subject to closing approvals.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/AEGISCHEM_13102026232700_ALL_SE_BM_Outcome_AcquisitionTristar_Signed.pdf"
+        },
+        {
+          "id": "AEGISLOG|2026-10-15|Capacity Expansion|jnpa-lpg-bottling-commissioned",
+          "date": "2026-10-15",
+          "availableOn": "2026-10-15",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "JNPA LPG bottling commissioned",
+          "detail": "Provider reports a new 35,000 tonne/year LPG bottling unit commissioned at JNPA; utilization not yet established.",
+          "stage": "commercialized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/AEGISLOG"
+        },
+        {
+          "id": "AEGISLOG|2026-10-21|Credit Rating|long-term-bank-rating-watch",
+          "date": "2026-10-21",
+          "availableOn": "2026-10-21",
+          "observedOn": "2026-12-24",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Long-term bank rating watch",
+          "detail": "CARE placed long-term bank facility rating on watch with developing implications; provider summary; not a downgrade.",
+          "stage": "unclassified",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/AEGISLOG"
+        },
+        {
+          "id": "AEGISLOG|2026-08-16|Capacity Expansion|liquid-and-propane-terminal-projects",
+          "date": "2026-08-16",
+          "availableOn": "2026-08-16",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Liquid and propane terminal projects",
+          "detail": "Older provider headlines describe planned liquids and propane storage at JNPA and commissioning of ammonia storage at Pipavav. Exact dates and economics need primary verification.",
+          "stage": "unclassified",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/AEGISLOG"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2213.3,
+          "revenueYoY": -3.5,
+          "ebitda": 434.3,
+          "opm": 19.6,
+          "pat": 260.6,
+          "patYoY": 45.1,
+          "source": "https://thewrap.in/india-data/company/AEGISLOG",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2356.9,
+          "revenueYoY": 37.1,
+          "ebitda": 713.6,
+          "opm": 30.3,
+          "pat": 484.4,
+          "patYoY": 268.9,
+          "source": "https://thewrap.in/india-data/company/AEGISLOG",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2594.4,
+          "revenueYoY": 52.2,
+          "ebitda": 624.2,
+          "opm": 24.1,
+          "pat": 410.4,
+          "patYoY": 45.7,
+          "source": "https://thewrap.in/india-data/company/AEGISLOG",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 1725.4,
+          "revenueYoY": 1.1,
+          "ebitda": 297.1,
+          "opm": 17.2,
+          "pat": 176.8,
+          "patYoY": 42.3,
+          "source": "https://thewrap.in/india-data/company/AEGISLOG",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-24",
+        "driver": "Terminal capacity and overseas expansion",
+        "thesis": "Attributable PAT rose in all four reported quarters year-on-year, but September operating revenue fell and EBITDA margin moderated. The international investment and proposed Tristar deal represent future expansion, not realized operating growth.",
+        "risk": "Integration, equity dilution, financing and throughput; assess declining sequential margin.",
+        "milestone": "Verify deal close, funding drawdown and new-terminal throughput.",
+        "grade": "B",
+        "gradeReason": "Quarterly performance and investment evidence; direct catalyst attribution not established.",
+        "source": "https://nsearchives.nseindia.com/corporate/AEGISCHEM_01122026121009_ALL_Outcome_BM_01122026_s.pdf"
+      }
+    },
+    {
+      "ticker": "ENCUBE",
+      "name": "Encube Ethicals Ltd",
+      "industry": "Pharmaceuticals - Indian - Bulk Drugs & Formln M/S",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "12-month provider search complete to 23 Dec; entries before 26 Sep headline-only. Listed 10 Dec; provider returned no filed quarterly results. Offer-document analysis and earlier primary review pending."
+      },
+      "events": [
+        {
+          "id": "ENCUBE|2026-12-11|USFDA approval|progesterone-gel-anda-approved",
+          "date": "2026-12-11",
+          "availableOn": "2026-12-11",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "USFDA approval",
+          "summary": "Progesterone gel ANDA approved",
+          "detail": "USFDA approval of 8% progesterone gel; issuer states eligibility for 180-day competitive generic therapy exclusivity from first commercial marketing. No sales or launch date confirmed.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/ENCUBE_ETHICALS_11122026165319_Encube_Cover_Letter_and_Press_Release_-_SD.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-24",
+        "driver": "Specialty topical product approvals",
+        "thesis": "Approval opens a potential regulated-market sales opportunity; exclusivity eligibility is not proof of launch or contribution.",
+        "risk": "Launch timing, pricing, manufacturing compliance and competitive response.",
+        "milestone": "Confirm first commercial marketing and reported sales.",
+        "grade": "C",
+        "gradeReason": "Regulatory milestone confirmed; no post-listing results available.",
+        "source": "https://nsearchives.nseindia.com/corporate/ENCUBE_ETHICALS_11122026165319_Encube_Cover_Letter_and_Press_Release_-_SD.pdf"
+      }
+    },
+    {
+      "ticker": "KMEW",
+      "name": "Knowledge Marine & Engineering Works Ltd",
+      "industry": "Shipping",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider search complete to 23 Dec; entries before 26 Sep headline-only. Four consolidated provider quarters; selected recent order verified. Sparse provider history and prior contracts need further review."
+      },
+      "events": [
+        {
+          "id": "KMEW|2026-12-23|Order Wins|paradip-maintenance-dredging-award",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Order Wins",
+          "summary": "Paradip maintenance dredging award",
+          "detail": "Issuer announced a ₹443.36 crore (including GST) maintenance dredging award over three years for Paradip Port; targeted annual dredging volume about 4.14 million cubic metres. Award total is not immediate or annual revenue.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.in/corporate/KMEW_23122026114831_Intimation_LOA_PPA_Maintenance_Dredging.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 70.8,
+          "revenueYoY": 41.1,
+          "ebitda": 28.3,
+          "opm": 40,
+          "pat": 19.2,
+          "patYoY": 71.6,
+          "source": "https://thewrap.in/india-data/company/KMEW",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 115.4,
+          "revenueYoY": 138.1,
+          "ebitda": 73.4,
+          "opm": 63.6,
+          "pat": 61.7,
+          "patYoY": 447.9,
+          "source": "https://thewrap.in/india-data/company/KMEW",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 67.6,
+          "revenueYoY": 42.4,
+          "ebitda": 18.6,
+          "opm": 27.5,
+          "pat": 26.2,
+          "patYoY": 140.6,
+          "source": "https://thewrap.in/india-data/company/KMEW",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 90,
+          "revenueYoY": 56.3,
+          "ebitda": 38.5,
+          "opm": 42.8,
+          "pat": 30.4,
+          "patYoY": 90.8,
+          "source": "https://thewrap.in/india-data/company/KMEW",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-24",
+        "driver": "Marine maintenance contracts and vessel execution",
+        "thesis": "Provider financials show four quarters of revenue and attributable PAT growth year-on-year but materially variable margins. Recent Paradip award increases prospective work; actual billed revenue will follow execution.",
+        "risk": "Dredger availability, execution volumes, fuel costs, receivables and contract timing.",
+        "milestone": "Track work commencement, billed volume, utilization and cash conversion.",
+        "grade": "B",
+        "gradeReason": "Multi-quarter reported growth plus primary award; future revenue not proven.",
+        "source": "https://nsearchives.nseindia.in/corporate/KMEW_23122026114831_Intimation_LOA_PPA_Maintenance_Dredging.pdf"
+      }
+    },
+    {
+      "ticker": "BELRISE",
+      "name": "Belrise Industries Ltd",
+      "industry": "Auto Two Wheeler Parts",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-23",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider search complete to 23 Dec; entries before 26 Sep headline-only. Four consolidated quarters; primary Sep results and acquisition presentation reviewed, older deal and orders need source verification."
+      },
+      "events": [
+        {
+          "id": "BELRISE|2026-12-18|Acquisitions|audeline-purchase-agreement",
+          "date": "2026-12-18",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Audeline purchase agreement",
+          "detail": "Issuer presentation confirms agreement to acquire all of Audeline via UK subsidiary; deal is subject to closing conditions. Provider reports EUR90.82m consideration, not independently checked in the reviewed primary document.",
+          "stage": "announced",
+          "verification": "primary filing for agreement; amount provider summary",
+          "source": "https://nsearchives.nseindia.in/corporate/BELRISE_18122026162354_Belrise_Investor_Presentation_Audeline_18122026.pdf"
+        },
+        {
+          "id": "BELRISE|2026-11-27|Acquisitions|hyva-india-tipper-body-business",
+          "date": "2026-11-27",
+          "availableOn": "2026-11-27",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Hyva India tipper-body business",
+          "detail": "Provider reports agreement for purchase of Hyva India tipper-body business for about US$5.65m; completion and accounting contribution unconfirmed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/BELRISE"
+        },
+        {
+          "id": "BELRISE|2026-12-16|Credit Rating|bank-facility-ratings-reaffirmed",
+          "date": "2026-12-16",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-24",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Bank facility ratings reaffirmed",
+          "detail": "Provider reports CRISIL reaffirmed AA/Stable long-term and A1+ short-term ratings; not an operating catalyst.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/BELRISE"
+        },
+        {
+          "id": "BELRISE|2026-11-13|Results|september-quarter-manufacturing-growth",
+          "date": "2026-11-13",
+          "availableOn": "2026-11-13",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Results",
+          "summary": "September quarter manufacturing growth",
+          "detail": "Issuer reported 26% manufacturing revenue growth and 25% adjusted profit growth; consolidated operating revenue was ₹2,746 crore. Adjusted measures are distinct from statutory earnings.",
+          "stage": "realized",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/BELRISE_13112026191557_BELRISE_Intimation_of_Press_Release_Sep_2026_Signed.pdf"
+        },
+        {
+          "id": "BELRISE|2026-11-13|Orders and capacity|new-chassis-and-aerospace-programs",
+          "date": "2026-11-13",
+          "availableOn": "2026-11-13",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Orders and capacity",
+          "summary": "New chassis and aerospace programs",
+          "detail": "Provider summary of issuer results describes chassis programs, track-beam order extension and new plants at Dharwad and Sambhajinagar. Ramp-up target Q1 FY28 is guidance, not actual sales.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/BELRISE"
+        },
+        {
+          "id": "BELRISE|2026-11-02|Licensing|yamato-technology-agreement",
+          "date": "2026-11-02",
+          "availableOn": "2026-11-02",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Licensing",
+          "summary": "Yamato technology agreement",
+          "detail": "Provider reports licence and technical support from Yamato for selected filtration and intake manifold products in India; revenue not verified.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/BELRISE"
+        },
+        {
+          "id": "BELRISE|2026-03-22|Acquisitions|chester-hall-acquisition-headline",
+          "date": "2026-03-22",
+          "availableOn": "2026-03-22",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Chester Hall acquisition headline",
+          "detail": "Provider headline reports precision-engineering acquisition; original release and closing details remain unresolved.",
+          "stage": "unclassified",
+          "verification": "provider headline only",
+          "source": "https://thewrap.in/india-data/company/BELRISE"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-11-13",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2746.4,
+          "revenueYoY": 16.7,
+          "ebitda": 330.6,
+          "opm": 12,
+          "pat": 166.5,
+          "patYoY": 25.2,
+          "source": "https://nsearchives.nseindia.com/corporate/BELRISE_13112026183818_BELRISE_Outcome_of_Board_Meeting_13112026_FINAL.pdf",
+          "notes": "Consolidated provider figures; primary release checked for availability and selected financial lines, not independent of all provider calculations. PAT attributable to owners."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2546.5,
+          "revenueYoY": 12.6,
+          "ebitda": 293.3,
+          "opm": 11.5,
+          "pat": 121.7,
+          "patYoY": 9.1,
+          "source": "https://thewrap.in/india-data/company/BELRISE",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2552.8,
+          "revenueYoY": 12.2,
+          "ebitda": 290.1,
+          "opm": 11.4,
+          "pat": 130.2,
+          "patYoY": 18.4,
+          "source": "https://thewrap.in/india-data/company/BELRISE",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-24",
+          "observedOn": "2026-12-24",
+          "basis": "consolidated",
+          "revenue": 2340.5,
+          "revenueYoY": null,
+          "ebitda": 286.9,
+          "opm": 12.3,
+          "pat": 122,
+          "patYoY": null,
+          "source": "https://thewrap.in/india-data/company/BELRISE",
+          "notes": "Consolidated provider data, PAT attributable; exact original result date not independently checked, conservative observation date used."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-23",
+        "observedOn": "2026-12-24",
+        "driver": "Manufacturing programs and aerospace diversification",
+        "thesis": "Three comparable quarters show positive revenue growth; new production programs and overseas expansion may broaden the product mix. No assumption that acquisition revenue has already been consolidated.",
+        "risk": "Execution and integration, repayment of funding, OEM dependency and program schedules.",
+        "milestone": "Verify acquisition completion and new program ramp-up against FY28 guidance.",
+        "grade": "B",
+        "gradeReason": "Operating growth and verified acquisition agreement; commercial contribution unresolved.",
+        "source": "https://nsearchives.nseindia.com/corporate/BELRISE_13112026183818_BELRISE_Outcome_of_Board_Meeting_13112026_FINAL.pdf"
+      }
+    },
+    {
+      "ticker": "LUMAXTECH",
+      "name": "Lumax Auto Technologies Ltd",
+      "industry": "Diversified Auto Components",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. "
+      },
+      "events": [
+        {
+          "id": "LUMAXTECH|2026-12-23|Capacity Expansion|japan-branch-registration",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Japan branch registration",
+          "detail": "Provider reports registration of a branch in Japan to develop business and technology relationships; no orders or revenue disclosed.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/LUMAXTECH"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ONEPOINT",
+      "name": "One Point One Solutions Ltd",
+      "industry": "IT Enabled Services",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. "
+      },
+      "events": [
+        {
+          "id": "ONEPOINT|2026-12-23|Credit Rating|bank-loan-ratings-assigned",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Bank loan ratings assigned",
+          "detail": "Provider reports India Ratings assigned A-/Stable and A2+ banking facility ratings and affirmed issuer rating; does not establish business growth.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/ONEPOINT"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "VADILALIND",
+      "name": "Vadilal Industries Ltd",
+      "industry": "FMCG Dairy Products",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. "
+      },
+      "events": [
+        {
+          "id": "VADILALIND|2026-12-15|Credit Rating|negative-rating-watch-removed",
+          "date": "2026-12-15",
+          "availableOn": "2026-12-15",
+          "observedOn": "2026-12-24",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Negative rating watch removed",
+          "detail": "Provider reports reaffirmed bank ratings with stable long-term outlook and removal of negative watch; no operating revenue implication established.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/VADILALIND"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "TEMPSENS",
+      "name": "Tempsens Instruments (India) Ltd",
+      "industry": "Engineering Light General",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. No material event located in the returned recent provider summary; lack of evidence is not evidence of absence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ARMEE",
+      "name": "Armee Infotech Ltd",
+      "industry": "Computers - Software - Medium / Small",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. No material event located in the returned recent provider summary; lack of evidence is not evidence of absence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "industry": "Miscellaneous",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. No material event located in the returned recent provider summary; lack of evidence is not evidence of absence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "CHALET",
+      "name": "Chalet Hotels Ltd",
+      "industry": "Hotels",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete."
+      },
+      "events": [
+        {
+          "id": "CHALET|2026-12-23|Acquisitions|six-senses-vana-purchase-agreement",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Six Senses Vana purchase agreement",
+          "detail": "After market close, issuer disclosed binding documents for purchase of an operating 86-room Dehradun wellness retreat for ₹478.5 crore before adjustments and transaction costs, subject to conditions. Not evidence for the earlier close.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/CHALET_23122026210140_Reg30IntimationVana23122026.pdf"
+        },
+        {
+          "id": "CHALET|2026-12-23|Fund Raising|airport-hotel-subsidiary-equity-dilution",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "Airport hotel subsidiary equity dilution",
+          "detail": "Provider reports new subsidiary equity allotment diluted parent holding from 100% to 70%; transaction details pending.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/CHALET"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "COFORGE",
+      "name": "Coforge Ltd",
+      "industry": "IT Services",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "COFORGE|2026-12-23|Product Launch|lexicon-ai-product-introduced",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Product Launch",
+          "summary": "Lexicon AI product introduced",
+          "detail": "Issuer launched a knowledge layer for banking and financial services AI systems, designed to add financial-domain and governance context; no contracted revenue disclosed.",
+          "stage": "commercialized",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.in/corporate/COFORGE_23122026143055_IntimationofPressReleasellDecember232026signed.pdf"
+        },
+        {
+          "id": "COFORGE|2026-12-23|Collaboration|identity-security-partnership",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Collaboration",
+          "summary": "Identity-security partnership",
+          "detail": "Provider reports partnership with Vobis ARC to address enterprise identity-security work; revenue and client commitments not disclosed.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/COFORGE"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "INDGN",
+      "name": "INDGN",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "INDGN|2026-12-23|Mergers|austrian-subsidiary-merger",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Mergers",
+          "summary": "Austrian subsidiary merger",
+          "detail": "Provider reports internal merger of two indirect wholly owned CAKE entities effective 23 December; no incremental sales inferred.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/INDGN"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "PVRINOX",
+      "name": "PVRINOX",
+      "industry": "Unclassified",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "PVRINOX|2026-12-23|Capacity Expansion|kerala-cinemas-planned-with-lulu",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Kerala cinemas planned with LuLu",
+          "detail": "Provider reports two cinema locations announced in Calicut and Kottayam in expanded LuLu relationship; opening dates not established.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/PVRINOX"
+        },
+        {
+          "id": "PVRINOX|2026-12-22|Capacity Expansion|gurugram-cinema-opened",
+          "date": "2026-12-22",
+          "availableOn": "2026-12-22",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Gurugram cinema opened",
+          "detail": "Provider reports opening a five-screen Gurugram cinema at AIPL Joy Central; operating contribution yet to be reported.",
+          "stage": "commercialized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/PVRINOX"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
+      "industry": "Building Materials Paints",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "SHALPAINTS|2026-12-22|Order Wins|tile-export-orders",
+          "date": "2026-12-22",
+          "availableOn": "2026-12-22",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Order Wins",
+          "summary": "Tile export orders",
+          "detail": "Issuer confirms step-down subsidiaries received tile export orders totaling about EUR10.62m, expected execution over the next three months. Order value is not realized consolidated revenue.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/SHALPAINTS_22122026161816_BSENSEReg30.pdf"
+        },
+        {
+          "id": "SHALPAINTS|2026-12-22|Order Wins|rdc-concrete-work-order",
+          "date": "2026-12-22",
+          "availableOn": "2026-12-22",
+          "observedOn": "2026-12-24",
+          "type": "Business",
+          "category": "Order Wins",
+          "summary": "RDC Concrete work order",
+          "detail": "Issuer disclosed a ₹50.3 crore ready-mix supply award for cement plant expansion in Madhya Pradesh, with execution up to December 2028.",
+          "stage": "announced",
+          "verification": "primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/SHALPAINTS_22122026161816_BSENSEReg30.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "HONASA",
+      "name": "Honasa Consumer Ltd",
+      "industry": "New age Platform E Retail",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete.",
+        "providerCheckedThrough": null
+      },
+      "events": [
+        {
+          "id": "HONASA|2026-12-22|Ownership|peak-xv-and-other-shareholder-reductions",
+          "date": "2026-12-22",
+          "availableOn": "2026-12-22",
+          "observedOn": "2026-12-24",
+          "type": "Capital",
+          "category": "Ownership",
+          "summary": "Peak XV and other shareholder reductions",
+          "detail": "Provider reports Peak XV Partners Investments VI cut holding with persons acting in concert from 11.5% to 3.55%; Sequoia Capital Global Growth Fund III and Redwood Trust also disclosed reductions. These are ownership changes, not business growth.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/HONASA"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "VSSL",
+      "name": "Vardhman Special Steels Ltd",
+      "industry": "Steel Products",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending. Recovery run checked 22–23 Dec for material filings; seed-only history remains incomplete."
+      },
+      "events": [
+        {
+          "id": "VSSL|2026-12-23|Ownership|promoter-holding-disclosure",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-24",
+          "type": "Capital",
+          "category": "Ownership",
+          "summary": "Promoter holding disclosure",
+          "detail": "Provider reports Paul Oswal and others increased holdings from 50.05% to 52.07%; underlying transaction details not independently verified.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/VSSL"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    }
+  ]
+}
