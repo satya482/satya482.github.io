@@ -418,7 +418,7 @@
         "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-24",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-19",
@@ -528,7 +528,7 @@
         "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-19",
@@ -1003,7 +1003,7 @@
         "2026-12-23"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-23",
@@ -1166,7 +1166,7 @@
       "name": "Divis Laboratories Ltd",
       "industry": "Pharma CRAMS",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22",
         "2026-12-23"
@@ -1185,7 +1185,7 @@
       "name": "Laurus Labs Ltd",
       "industry": "Pharma CRAMS",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22",
         "2026-12-23"
@@ -1258,7 +1258,7 @@
       "name": "Star Health & Allied Insurance Company Ltd",
       "industry": "Finance Non Life Insurance",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22"
       ],
@@ -1276,7 +1276,7 @@
       "name": "Acutaas Chemicals Ltd",
       "industry": "Pharma CRAMS",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22"
       ],
@@ -1348,7 +1348,7 @@
       "name": "Cohance Lifesciences Ltd",
       "industry": "Pharma API",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22"
       ],
@@ -1403,7 +1403,7 @@
       "name": "Engineers India Ltd",
       "industry": "Infra Engineering General",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22"
       ],
@@ -1475,7 +1475,7 @@
       "name": "Ajax Engineering Ltd",
       "industry": "Capital Goods EPC and Cranes",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22"
       ],
@@ -1511,7 +1511,7 @@
       "name": "Harsha Engineers International Ltd",
       "industry": "Bearings",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-22"
       ],
@@ -1620,7 +1620,7 @@
       "name": "Aegis Logistics Ltd",
       "industry": "Logistics",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-24"
       ],
@@ -1656,7 +1656,7 @@
       "name": "Knowledge Marine & Engineering Works Ltd",
       "industry": "Shipping",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-24"
       ],
@@ -1674,7 +1674,7 @@
       "name": "Belrise Industries Ltd",
       "industry": "Auto Two Wheeler Parts",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-24"
       ],
@@ -1692,7 +1692,7 @@
       "name": "Lumax Auto Technologies Ltd",
       "industry": "Diversified Auto Components",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "batches": [
         "2026-12-24"
       ],
@@ -1794,6 +1794,54 @@
         "quarterCount": 0,
         "latestPeriod": null,
         "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. No material event located in the returned recent provider summary; lack of evidence is not evidence of absence."
+      }
+    },
+    "FINEORG": {
+      "name": "Fine Organic Industries Ltd",
+      "industry": "Chemicals Organic",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "batches": [],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "New 24 Dec high; selected dated evidence in daily snapshot. Earlier 24 Dec immutable batch already exists; full-year filings, four quarters and persistent evidence batch pending next available dated research batch."
+      }
+    },
+    "ASTRAMICRO": {
+      "name": "Astra Microwave Products Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "batches": [],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "New 24 Dec high; selected dated evidence in daily snapshot. Earlier 24 Dec immutable batch already exists; full-year filings, four quarters and persistent evidence batch pending next available dated research batch."
+      }
+    },
+    "GALAPREC": {
+      "name": "Gala Precision Engineering Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "batches": [],
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "New 24 Dec high; selected dated evidence in daily snapshot. Earlier 24 Dec immutable batch already exists; full-year filings, four quarters and persistent evidence batch pending next available dated research batch."
       }
     }
   }
