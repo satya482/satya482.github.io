@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-28",
+  "publishedOn": "2026-12-28",
+  "records": [
+    {
+      "ticker": "SONACOMS",
+      "name": "Sona BLW Precision Forgings Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-28",
+        "providerCheckedThrough": "2026-12-28",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "TheWrap returned 14 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending."
+      },
+      "events": [
+        {
+          "id": "SONACOMS|2026-12-28|Capacity Expansion|reducer-gear-capex",
+          "date": "2026-12-28",
+          "availableOn": "2026-12-28",
+          "observedOn": "2026-12-28",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "Reducer gear capacity plan",
+          "detail": "Board-approved ₹148.94 crore investment for 397,000 additional reducer gears annually by FY28. Expansion into electric passenger vehicles is a target, not realized output; financing and customer demand matter.",
+          "stage": "announced",
+          "verification": "TheWrap summary and secondary reporting; primary Dec 28 filing not opened",
+          "source": "https://www.marketscreener.com/news/sona-blw-precision-forgings-limited-approves-capital-expenditure-for-capacity-enhancement-of-reducer-ce7959dbdf8ffe27"
+        },
+        {
+          "id": "SONACOMS|2026-12-28|Joint Ventures or Collaborations|ev-business-transfer-ancillary-agreements",
+          "date": "2026-12-28",
+          "availableOn": "2026-12-28",
+          "observedOn": "2026-12-28",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "EV business transfer documentation",
+          "detail": "Three related agreements signed for the proposed EV-business transfer to a wholly owned subsidiary. Pending shareholder consent and closing; no realized change in consolidated revenue demonstrated.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SONACOMS"
+        },
+        {
+          "id": "SONACOMS|2026-10-26|Business Updates|q2-fy27-results-and-new-orders",
+          "date": "2026-10-26",
+          "availableOn": "2026-10-26",
+          "observedOn": "2026-12-28",
+          "type": "Business",
+          "category": "Business Updates",
+          "summary": "EV revenue and order additions",
+          "detail": "Issuer reports Q2 revenue growth of 35%, BEV revenue growth of 129% and ₹3,600 crore new business awards, with ₹25,100 crore net order book. Orders are not immediate revenue; execution and margins remain key.",
+          "stage": "realized",
+          "verification": "primary issuer results release",
+          "source": "https://nsearchives.nseindia.in/corporate/SONACOMS_26102026172559_Press_release.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-10-26",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1546.4,
+          "revenueYoY": 35.2,
+          "ebitda": 356.2,
+          "opm": 23,
+          "pat": 223.4,
+          "patYoY": 29.3,
+          "source": "https://nsearchives.nseindia.in/corporate/SONACOMS_26102026172559_Press_release.pdf",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-07-23",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1310.4,
+          "revenueYoY": 54,
+          "ebitda": 302.6,
+          "opm": 23.1,
+          "pat": 180.5,
+          "patYoY": 44.7,
+          "source": "https://sonacomstar.com/investor/board-meetings",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-04-30",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1272.3,
+          "revenueYoY": 46.5,
+          "ebitda": 310.6,
+          "opm": 24.4,
+          "pat": 186.9,
+          "patYoY": 13.9,
+          "source": "https://sonacomstar.com/investor/board-meetings",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-01-23",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1208.5,
+          "revenueYoY": 39.2,
+          "ebitda": 304.6,
+          "opm": 25.2,
+          "pat": 150.8,
+          "patYoY": -0.3,
+          "source": "https://sonacomstar.com/investor/board-meetings",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-28",
+        "observedOn": "2026-12-28",
+        "driver": "EV drivetrain orders and gear capacity",
+        "thesis": "Four reported quarters show sales growth, with September BEV sales accelerating and new programs awarded. EBITDA margin fell from 25.2% in December to 23.0% in September; announced gear capacity is forward-looking.",
+        "risk": "Customer-program concentration, launch timing, capital spending, EV demand and margin mix.",
+        "milestone": "Watch new program production, order book conversion and FY28 capacity installation.",
+        "grade": "B",
+        "gradeReason": "Reported growth and execution evidence; incremental capex not yet commercialized.",
+        "source": "https://nsearchives.nseindia.in/corporate/SONACOMS_26102026172559_Press_release.pdf"
+      }
+    },
+    {
+      "ticker": "PHOENIXLTD",
+      "name": "Phoenix Mills Ltd",
+      "industry": "Realty Commercial",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-28",
+        "providerCheckedThrough": "2026-12-28",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "TheWrap returned 26 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending."
+      },
+      "events": [
+        {
+          "id": "PHOENIXLTD|2026-12-16|Joint Ventures or Collaborations|sgh-captive-solar-supply",
+          "date": "2026-12-16",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-28",
+          "type": "Business",
+          "category": "Joint Ventures or Collaborations",
+          "summary": "Captive solar power agreements",
+          "detail": "Subsidiary SGH Realty signed equity subscription and electricity supply agreements with Torrent entities to access captive renewable energy. Future cost benefit depends on generation and contracted terms; savings not disclosed.",
+          "stage": "in execution",
+          "verification": "primary exchange filing",
+          "source": "https://nsearchives.nseindia.com/corporate/PHOENIXLTD_16122026150343_PML_SGH_acquisitionIntimationl_final.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-10-30",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1152.8,
+          "revenueYoY": 3.4,
+          "ebitda": 710.3,
+          "opm": 61.6,
+          "pat": 325.7,
+          "patYoY": 7.1,
+          "source": "https://nsearchives.nseindia.com/corporate/PHOENIXLTD_30102026191824_PML_outcome_of_Board_Meeting_sd.pdf",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-07-28",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1074.9,
+          "revenueYoY": 12.8,
+          "ebitda": 641.5,
+          "opm": 59.7,
+          "pat": 296.9,
+          "patYoY": 23.3,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_179427_28072026190708_iXBRL_WEB.html",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-04-27",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1233.2,
+          "revenueYoY": 21.3,
+          "ebitda": 749.6,
+          "opm": 60.8,
+          "pat": 403.3,
+          "patYoY": 50,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_153339_27042026211147_iXBRL_WEB.html",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-01-28",
+          "observedOn": "2026-12-28",
+          "basis": "consolidated",
+          "revenue": 1121.2,
+          "revenueYoY": 15,
+          "ebitda": 656.3,
+          "opm": 58.5,
+          "pat": 275.8,
+          "patYoY": 4.2,
+          "source": "https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_138611_29012026181106_iXBRL_WEB.html",
+          "notes": "TheWrap consolidated data, PAT attributable to owners; result release date cross-checked with issuer or exchange board records; selected latest operating figures checked, full line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-28",
+        "observedOn": "2026-12-28",
+        "driver": "Commercial property occupancy and consumption",
+        "thesis": "Reported consolidated sales grew year-on-year in all four provider quarters; September growth slowed to 3.4% while OPM was reported at 61.6%. Captive solar contract may affect costs but savings are not quantified.",
+        "risk": "Occupancy, tenant sales, project execution, financing and minority interests.",
+        "milestone": "Track operating leasing/consumption, new asset ramp-up and power procurement delivery.",
+        "grade": "B",
+        "gradeReason": "Four reported quarters and documented agreement; causal impact of agreement not yet shown.",
+        "source": "https://nsearchives.nseindia.com/corporate/PHOENIXLTD_30102026191824_PML_outcome_of_Board_Meeting_sd.pdf"
+      }
+    },
+    {
+      "ticker": "AEGISVOPAK",
+      "name": "Aegis Vopak Terminals Ltd",
+      "industry": "Miscellaneous",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. No material event located in the returned recent provider summary; lack of evidence is not evidence of absence. 28 Dec provider summary captured; primary lease documentation and full bootstrap pending."
+      },
+      "events": [
+        {
+          "id": "AEGISVOPAK|2026-12-28|Capacity Expansion|jnpa-lease-transfer-registration",
+          "date": "2026-12-28",
+          "availableOn": "2026-12-28",
+          "observedOn": "2026-12-28",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "JNPA lease transfer agreement",
+          "detail": "Provider reports a tripartite lease transfer agreement for a JNPA plot. Effect is conditional on registration; no commissioning or throughput established.",
+          "stage": "announced",
+          "verification": "provider summary; primary filing not located",
+          "source": "https://thewrap.in/india-data/company/AEGISVOPAK"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MANKIND",
+      "name": "Mankind Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-28",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Completed 12-month provider filings query (older than 26 Sep headline only); four consolidated quarters and selected primary filings checked, material older filings and full primary verification remain incomplete. Complete returned overlap query 21–28 Dec; no new material results; primary review still incomplete."
+      },
+      "events": [
+        {
+          "id": "MANKIND|2026-12-25|Earnings Call or Presentation|q3-fy27-call-scheduled",
+          "date": "2026-12-25",
+          "availableOn": "2026-12-25",
+          "observedOn": "2026-12-28",
+          "type": "Routine",
+          "category": "Earnings Call or Presentation",
+          "summary": "Q3 results call scheduled",
+          "detail": "Provider reports a 21 January 2027 results call is scheduled. No new earnings figures or guidance released by this notice.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/MANKIND"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "DIVISLAB",
+      "name": "Divis Laboratories Ltd",
+      "industry": "Pharma CRAMS",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-22",
+        "providerCheckedThrough": "2026-12-28",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed. Complete returned overlap query 21–28 Dec; no new material results; primary review still incomplete."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "GALAPREC",
+      "name": "Gala Precision Engineering Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "New 24 Dec high; selected dated evidence in daily snapshot. Earlier 24 Dec immutable batch already exists; full-year filings, four quarters and persistent evidence batch pending next available dated research batch. Prior 24 Dec immutable daily event incorporated into research batch; full filing and financial bootstrap remains pending."
+      },
+      "events": [
+        {
+          "id": "GALAPREC|2026-12-18|Credit Rating|rated-facilities-expanded",
+          "date": "2026-12-18",
+          "availableOn": "2026-12-18",
+          "observedOn": "2026-12-28",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "Rated facilities increased from ₹62 crore to ₹118 crore",
+          "detail": "Crisil reaffirmed A-/Stable and A2+ after the earlier rating upgrade; the increase in rated facilities is not proof of actual borrowing or operating growth.",
+          "stage": "unclassified",
+          "verification": "prior archived primary filing",
+          "source": "https://nsearchives.nseindia.com/corporate/GALAPRE_18122026210815_Credit_ratingintimation_-_New.pdf"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "FINEORG",
+      "name": "Fine Organic Industries Ltd",
+      "industry": "Chemicals Organic",
+      "coverage": {
+        "status": "seed",
+        "historyFrom": null,
+        "providerCheckedThrough": null,
+        "filingsCheckedThrough": null,
+        "quarterCount": 0,
+        "latestPeriod": null,
+        "notes": "New 24 Dec high; selected dated evidence in daily snapshot. Earlier 24 Dec immutable batch already exists; full-year filings, four quarters and persistent evidence batch pending next available dated research batch. Prior 24 Dec immutable daily event incorporated into research batch; full filing and financial bootstrap remains pending."
+      },
+      "events": [
+        {
+          "id": "FINEORG|2026-12-09|Capacity Expansion|us-manufacturing-investment",
+          "date": "2026-12-09",
+          "availableOn": "2026-12-09",
+          "observedOn": "2026-12-28",
+          "type": "Business",
+          "category": "Capacity Expansion",
+          "summary": "US manufacturing investment",
+          "detail": "The company reported injecting US$3.5m into its US subsidiary for a South Carolina manufacturing unit. Capital invested is not commissioned capacity or revenue. Exchange announcement mirror and provider headline; full primary document not independently opened.",
+          "stage": "in execution",
+          "verification": "archived exchange-announcement mirror; primary not opened",
+          "source": "https://bazaarwatch.com/announcement/372140/fine-organic-industries-ltd-as-enclosed"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    }
+  ]
+}
