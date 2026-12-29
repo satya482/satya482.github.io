@@ -1,13 +1,14 @@
 {
   "schema": 1,
-  "updatedAsOf": "2026-12-28",
+  "updatedAsOf": "2026-12-29",
   "batches": [
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "companies": {
     "SUNPHARMA": {
@@ -254,7 +255,7 @@
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-29",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -309,7 +310,7 @@
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-29",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -417,18 +418,19 @@
       "batches": [
         "2026-12-18",
         "2026-12-21",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-29",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-19",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch. Incremental overlap query through 23 Dec completed.",
-        "providerCheckedThrough": "2026-12-23"
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch. Incremental overlap query through 23 Dec completed. 29 Dec overlap complete; no new material filings beyond already archived events. Additional earlier primary milestone found; other outstanding primary evidence remains.",
+        "providerCheckedThrough": "2026-12-29"
       }
     },
     "THELEELA": {
@@ -527,18 +529,19 @@
       "industry": "Plastics Plastic and Plastic Products",
       "batches": [
         "2026-12-18",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-29"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-29",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-19",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. 23 Dec overlap complete; December UAE announcement and ADIO agreement matched to primary disclosures. Older filings pending.",
-        "providerCheckedThrough": "2026-12-23"
+        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. 23 Dec overlap complete; December UAE announcement and ADIO agreement matched to primary disclosures. Older filings pending. 29 Dec overlap complete; no new material filings beyond already archived events. Additional earlier primary milestone found; other outstanding primary evidence remains.",
+        "providerCheckedThrough": "2026-12-29"
       }
     },
     "ACE": {
@@ -602,7 +605,7 @@
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-29",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -947,28 +950,29 @@
       "name": "Bajaj Healthcare Ltd",
       "industry": "Pharma Formulations",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-29"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider query returned 9 filings; selected acquisition evidence and four standalone quarters. Consolidated not filed; primary verification pending."
       }
     },
     "ETERNAL": {
-      "name": "ETERNAL",
-      "industry": "Unclassified",
+      "name": "Eternal Ltd",
+      "industry": "E Commerce Platform Food",
       "batches": [
         "2026-12-18"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-29",
       "coverage": {
         "status": "seed",
         "historyFrom": null,
@@ -1036,21 +1040,22 @@
       }
     },
     "SYNCOMF": {
-      "name": "SYNCOMF",
-      "industry": "Unclassified",
+      "name": "Syncom Formulations (India) Ltd",
+      "industry": "Pharma Others",
       "batches": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-29"
       ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-29",
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2026-10-01",
+        "providerCheckedThrough": null,
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Requested 12 months but provider returned only 1 Oct to 29 Dec; no cursor advancement. Four consolidated quarters retrieved; primary reconciliation and growth driver pending."
       }
     },
     "APLLTD": {
@@ -1168,20 +1173,21 @@
       "name": "Divis Laboratories Ltd",
       "industry": "Pharma CRAMS",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-22",
         "2026-12-23",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-22",
-        "providerCheckedThrough": "2026-12-28",
+        "providerCheckedThrough": "2026-12-29",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed. Complete returned overlap query 21–28 Dec; no new material results; primary review still incomplete."
+        "notes": "12-month TheWrap query completed; provider returns only headlines before 26 Sep. Four consolidated quarters stored, selected primary issuer reports checked. Full historical verification incomplete. Incremental overlap query through 23 Dec completed. Complete returned overlap query 21–28 Dec; no new material results; primary review still incomplete. 29 Dec overlap complete; no new material filings beyond already archived events. "
       }
     },
     "LAURUSLABS": {
@@ -1261,7 +1267,7 @@
       "name": "Star Health & Allied Insurance Company Ltd",
       "industry": "Finance Non Life Insurance",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-22"
       ],
@@ -1297,7 +1303,7 @@
       "name": "Force Motors Ltd",
       "industry": "Auto Bus and LCVs",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-22"
       ],
@@ -1369,7 +1375,7 @@
       "name": "Chalet Hotels Ltd",
       "industry": "Hotels",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-22",
         "2026-12-24"
@@ -1406,7 +1412,7 @@
       "name": "Engineers India Ltd",
       "industry": "Infra Engineering General",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-22"
       ],
@@ -1514,7 +1520,7 @@
       "name": "Harsha Engineers International Ltd",
       "industry": "Bearings",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-22"
       ],
@@ -1695,7 +1701,7 @@
       "name": "Lumax Auto Technologies Ltd",
       "industry": "Diversified Auto Components",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-24"
       ],
@@ -1731,7 +1737,7 @@
       "name": "Vadilal Industries Ltd",
       "industry": "FMCG Dairy Products",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-29",
       "batches": [
         "2026-12-24"
       ],
@@ -1856,18 +1862,19 @@
       "name": "Sona BLW Precision Forgings Ltd",
       "industry": "Castings Forgings and Fasteners",
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "batches": [
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-28",
-        "providerCheckedThrough": "2026-12-28",
+        "providerCheckedThrough": "2026-12-29",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "TheWrap returned 14 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending."
+        "notes": "TheWrap returned 14 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending. 29 Dec overlap complete; no new material filings beyond already archived events. "
       }
     },
     "PHOENIXLTD": {
@@ -1886,6 +1893,132 @@
         "quarterCount": 4,
         "latestPeriod": "2026-09",
         "notes": "TheWrap returned 26 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending."
+      }
+    },
+    "IVALUE": {
+      "name": "Ivalue Infosolutions Ltd",
+      "industry": "Technology Distribution",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 6 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled."
+      }
+    },
+    "KRISHANA": {
+      "name": "Krishana Phoschem Ltd",
+      "industry": "Fertilisers",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 14 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Consolidated record unavailable; standalone only. Four quarterly provider records, figures and availability dates only partially reconciled."
+      }
+    },
+    "ENDURANCE": {
+      "name": "Endurance Technologies Ltd",
+      "industry": "Diversified Auto Components",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 24 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled."
+      }
+    },
+    "MOTILALOFS": {
+      "name": "Motilal Oswal Financial Services Ltd",
+      "industry": "Finance Capital Markets Wealth Management",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 16 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled."
+      }
+    },
+    "CRAFTSMAN": {
+      "name": "Craftsman Automation Ltd",
+      "industry": "Diversified Auto Components",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 24 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled."
+      }
+    },
+    "360ONE": {
+      "name": "360 ONE WAM Ltd",
+      "industry": "Finance Capital Markets Wealth Management",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 15 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled."
+      }
+    },
+    "METROPOLIS": {
+      "name": "Metropolis Healthcare Ltd",
+      "industry": "Diagnostic Services",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "batches": [
+        "2026-12-29"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-29",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 10 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled."
       }
     }
   }
