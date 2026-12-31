@@ -1,0 +1,349 @@
+{
+  "schema": 1,
+  "date": "2026-12-31",
+  "classifiedOn": "2026-12-31",
+  "taxonomy": {
+    "IVALUE": {
+      "sector": "IT Hardware",
+      "industry": "Technology Distribution",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:IVALUE"
+    },
+    "MBAPL": {
+      "sector": "Fertilizers",
+      "industry": "Fertilisers",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:MBAPL"
+    },
+    "LUMAXTECH": {
+      "sector": "Auto Ancillaries",
+      "industry": "Diversified Auto Components",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "ALIVUS": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma API",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:ALIVUS"
+    },
+    "AJAXENGG": {
+      "sector": "Capital Goods Non Electrical Equipment",
+      "industry": "Capital Goods EPC and Cranes",
+      "subindustry": null,
+      "source": "StockScans exact ticker match: https://www.stockscans.in/company/NSE:AJAXENGG"
+    },
+    "METROPOLIS": {
+      "sector": "Healthcare",
+      "industry": "Diagnostic Services",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:METROPOLIS"
+    },
+    "AEGISLOG": {
+      "sector": "Trading",
+      "industry": "Logistics",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "MANKIND": {
+      "sector": "Pharmaceuticals",
+      "industry": "Pharma Formulations",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:MANKIND"
+    },
+    "FORCEMOT": {
+      "sector": "Automobile",
+      "industry": "Auto Bus and LCVs",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:FORCEMOT"
+    },
+    "JYOTICNC": {
+      "sector": "Capital Goods Non Electrical Equipment",
+      "industry": "CNC Machines",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:JYOTICNC"
+    },
+    "MOTILALOFS": {
+      "sector": "Stock and Commodity Brokers",
+      "industry": "Finance Capital Markets Wealth Management",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:MOTILALOFS"
+    },
+    "INDHOTEL": {
+      "sector": "Hotels and Restaurants",
+      "industry": "Hotels",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:INDHOTEL"
+    },
+    "ENDURANCE": {
+      "sector": "Auto Ancillaries",
+      "industry": "Diversified Auto Components",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:ENDURANCE"
+    },
+    "HONASA": {
+      "sector": "Trading",
+      "industry": "New age Platform E Retail",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "EICHERMOT": {
+      "sector": "Automobile",
+      "industry": "Auto Two and Three Wheelers",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:EICHERMOT"
+    },
+    "MEESHO": {
+      "sector": "Logistics",
+      "industry": "New age Platform E Retail",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:MEESHO"
+    },
+    "CHALET": {
+      "sector": "Hotels and Restaurants",
+      "industry": "Hotels",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:CHALET"
+    },
+    "ETERNAL": {
+      "sector": "E Commerce and App based Aggregator",
+      "industry": "E Commerce Platform Food",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:ETERNAL"
+    },
+    "PHOENIXLTD": {
+      "sector": "Realty",
+      "industry": "Realty Commercial",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:PHOENIXLTD"
+    },
+    "SHRIPISTON": {
+      "sector": "Auto Ancillaries",
+      "industry": "Auto Engine Parts",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:SHRIPISTON"
+    },
+    "NYKAA": {
+      "sector": "E Commerce and App based Aggregator",
+      "industry": "New age Platform E Retail",
+      "subindustry": null,
+      "source": "StockScans exact company match"
+    },
+    "SONACOMS": {
+      "sector": "Auto Ancillaries",
+      "industry": "Castings Forgings and Fasteners",
+      "subindustry": null,
+      "source": "https://www.stockscans.in/company/NSE:SONACOMS"
+    }
+  },
+  "industryContext": {
+    "Finance Capital Markets Wealth Management": {
+      "score": 82.2,
+      "status": "Outperforming",
+      "members": 4,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "New age Platform E Retail": {
+      "score": 75.6,
+      "status": "Outperforming",
+      "members": 7,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Diversified Auto Components": {
+      "score": 72.5,
+      "status": "Outperforming",
+      "members": 20,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "E Commerce Platform Food": {
+      "score": 71.2,
+      "status": "Outperforming",
+      "members": 2,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Pharma Formulations": {
+      "score": 66.6,
+      "status": "Consolidating",
+      "members": 47,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "CNC Machines": {
+      "score": 62.6,
+      "status": "Consolidating",
+      "members": 3,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Capital Goods EPC and Cranes": {
+      "score": 59.2,
+      "status": "Consolidating",
+      "members": 4,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Pharma API": {
+      "score": 52.6,
+      "status": "Consolidating",
+      "members": 17,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Realty Commercial": {
+      "score": 52.5,
+      "status": "Consolidating",
+      "members": 3,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Hotels": {
+      "score": 52.1,
+      "status": "Accumulating",
+      "members": 19,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Castings Forgings and Fasteners": {
+      "score": 46.7,
+      "status": "Consolidating",
+      "members": 18,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Auto Two and Three Wheelers": {
+      "score": 41.9,
+      "status": "Accumulating",
+      "members": 7,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Auto Engine Parts": {
+      "score": 39.3,
+      "status": "Consolidating",
+      "members": 4,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Auto Bus and LCVs": {
+      "score": 29.5,
+      "status": "Underperforming",
+      "members": 4,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Diagnostic Services": {
+      "score": 20.9,
+      "status": "Underperforming",
+      "members": 9,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Technology Distribution": {
+      "score": 20.6,
+      "status": "Underperforming",
+      "members": 5,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Fertilisers": {
+      "score": 15.1,
+      "status": "Underperforming",
+      "members": 14,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    },
+    "Logistics": {
+      "score": 13.5,
+      "status": "Underperforming",
+      "members": 17,
+      "source": "https://www.stockscans.in/",
+      "date": "2026-12-31"
+    }
+  },
+  "themes": {
+    "Pharma CDMO": {
+      "tickerList": [
+        "DIVISLAB",
+        "LAURUSLABS",
+        "ANTHEM",
+        "SAILIFE",
+        "PPLPHARMA",
+        "NEULANDLAB",
+        "SYNGENE",
+        "COHANCE",
+        "ONESOURCE",
+        "DCAL",
+        "ACUTAAS",
+        "BLUEJET",
+        "HIKAL",
+        "AARTIPHARM",
+        "SOLARA",
+        "JUBLPHARMA",
+        "GLAND",
+        "SHILPAMED",
+        "CONCORDBIO",
+        "SAKAR",
+        "AKUMS",
+        "INNOVACAP",
+        "WINDLAS",
+        "SENORES",
+        "BAJAJHCARE",
+        "JUBLINGREA",
+        "VIMTALABS"
+      ],
+      "membershipSource": "Existing Satya curated research page",
+      "membershipDate": "2026-12-19",
+      "page": "../../theme/pharma-cdmo/",
+      "providerContext": {
+        "source": "TheWrap",
+        "score": 96.3,
+        "status": "Leading",
+        "members": 23,
+        "date": "2026-12-20",
+        "note": "Provider industry, separate membership; retrieved date (weekly score)."
+      }
+    },
+    "Precision Engineering": {
+      "tickerList": [
+        "AZAD",
+        "MTARTECH",
+        "DYNAMATECH",
+        "UNIMECH",
+        "INDOMIM",
+        "PTCIL",
+        "AEQUS",
+        "BALUFORGE",
+        "SANSERA",
+        "CRAFTSMAN",
+        "RKFORGE",
+        "BHARATFORG",
+        "HAPPYFORGE",
+        "SHANTIGEAR",
+        "MENONBE",
+        "PRECAM",
+        "SUNDRMFAST",
+        "GNA",
+        "RACLGEAR",
+        "JYOTICNC",
+        "TEMPSENS",
+        "SEDEMAC"
+      ],
+      "membershipSource": "Existing Satya curated research page",
+      "membershipDate": "2026-12-19",
+      "page": "../../theme/precision-engineering/",
+      "providerContext": {
+        "source": "TheWrap",
+        "score": 97.3,
+        "status": "Leading",
+        "members": 24,
+        "date": "2026-12-20",
+        "note": "Provider industry, separate membership; retrieved date (weekly score)."
+      }
+    }
+  },
+  "notes": "Exact StockScans classification for 22/22 current rows; no subindustry inferred. 18 uniquely matched industry contexts; 7 comparable close-basis sessions; sustained groups: Pharma CRAMS (4 distinct, 4 repeat, 6 active); Pharma Formulations (8 distinct, 4 repeat, 6 active); Castings Forgings and Fasteners (3 distinct, 2 repeat, 6 active); Diversified Auto Components (4 distinct, 3 repeat, 6 active). Existing verified theme memberships retained. No new standalone page without a unique primary-verified multi-quarter business case. Same 22 market rows and prices; five younger provisional highs withheld."
+}
