@@ -33,12 +33,6 @@
       "subindustry": null,
       "source": "StockScans exact ticker match: https://www.stockscans.in/company/NSE:AJAXENGG"
     },
-    "METROPOLIS": {
-      "sector": "Healthcare",
-      "industry": "Diagnostic Services",
-      "subindustry": null,
-      "source": "https://www.stockscans.in/company/NSE:METROPOLIS"
-    },
     "AEGISLOG": {
       "sector": "Trading",
       "industry": "Logistics",
@@ -345,5 +339,5 @@
       }
     }
   },
-  "notes": "Exact StockScans classification for 22/22 current rows; no subindustry inferred. 18 uniquely matched industry contexts; 7 comparable close-basis sessions; sustained groups: Pharma CRAMS (4 distinct, 4 repeat, 6 active); Pharma Formulations (8 distinct, 4 repeat, 6 active); Castings Forgings and Fasteners (3 distinct, 2 repeat, 6 active); Diversified Auto Components (4 distinct, 3 repeat, 6 active). Existing verified theme memberships retained. No new standalone page without a unique primary-verified multi-quarter business case. Same 22 market rows and prices; five younger provisional highs withheld."
+  "notes": "Exact StockScans classification for 21/21 current rows; no subindustry inferred. 18 uniquely matched industry contexts; 7 comparable close-basis sessions; sustained groups: Pharma CRAMS (4 distinct, 4 repeat, 6 active); Pharma Formulations (8 distinct, 4 repeat, 6 active); Castings Forgings and Fasteners (3 distinct, 2 repeat, 6 active); Diversified Auto Components (4 distinct, 3 repeat, 6 active). Existing verified theme memberships retained. No new standalone page without a unique primary-verified multi-quarter business case. Same 21 final-close-reconciled market rows and prices; five younger provisional highs withheld. Same-session final-close reconciliation: METROPOLIS removed from today's high membership; historical classifications and provider industry context retained. ALIVUS remains eligible. Repeated-high and industry membership counts derive from corrected archive."
 }
