@@ -1,0 +1,1511 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-31",
+  "publishedOn": "2026-12-31",
+  "records": [
+    {
+      "ticker": "MBAPL",
+      "name": "Madhya Bharat Agro Products Ltd",
+      "industry": "Fertilisers",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 22 events, 22 rows; older headlines only, selected material filings reviewed, primary review incomplete. standalone quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "MBAPL|2026-12-02|Capacity|dhule-dap-npk-commercial-production",
+          "date": "2026-12-02",
+          "availableOn": "2026-12-02",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Capacity",
+          "summary": "Dhule DAP/NPK commercial production",
+          "detail": "Provider reported commercial production on 2 Dec from 330,000 tonne annual facility; earlier issuer presentation confirms capacity but exact start date still provider-only.",
+          "stage": "commercialized",
+          "verification": "Capacity verified; Dec 2 milestone provider summary",
+          "source": "https://nsearchives.nseindia.com/corporate/MBAPL_23112026144628_MBAPL.pdf"
+        },
+        {
+          "id": "MBAPL|2026-12-08|Credit Rating|icra-rating-watch-removed",
+          "date": "2026-12-08",
+          "availableOn": "2026-12-08",
+          "observedOn": "2026-12-31",
+          "type": "Risk / regulatory",
+          "category": "Credit Rating",
+          "summary": "ICRA rating watch removed",
+          "detail": "Bank ratings reaffirmed, negative watch removed; CP assigned A1.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/MBAPL"
+        },
+        {
+          "id": "MBAPL|2026-11-23|Capacity|dhule-integrated-plant-milestone",
+          "date": "2026-11-23",
+          "availableOn": "2026-11-23",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Capacity",
+          "summary": "Dhule integrated plant milestone",
+          "detail": "Issuer call describes commissioned fertilizer and captive acid plants; FY28 capacity target ~1.6m tonnes annually, not realized.",
+          "stage": "in execution",
+          "verification": "primary filing verified",
+          "source": "https://nsearchives.nseindia.com/corporate/MBAPL_23112026144628_MBAPL.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 715.2,
+          "revenueYoY": 58.9,
+          "ebitda": 127.8,
+          "opm": 17.9,
+          "pat": 77.8,
+          "patYoY": 155.6,
+          "source": "https://thewrap.in/india-data/company/MBAPL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 416.3,
+          "revenueYoY": 1.6,
+          "ebitda": 65.9,
+          "opm": 15.8,
+          "pat": 33,
+          "patYoY": 16.9,
+          "source": "https://thewrap.in/india-data/company/MBAPL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 394.7,
+          "revenueYoY": 33,
+          "ebitda": 41.2,
+          "opm": 10.4,
+          "pat": 59.8,
+          "patYoY": 319.3,
+          "source": "https://thewrap.in/india-data/company/MBAPL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 612.4,
+          "revenueYoY": 115.8,
+          "ebitda": 66.5,
+          "opm": 10.9,
+          "pat": 31.8,
+          "patYoY": 77.4,
+          "source": "https://thewrap.in/india-data/company/MBAPL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Integrated fertilizer capacity",
+        "thesis": "Dhule capacity expansion plus reported quarterly sales and profit growth.",
+        "risk": "Ramp, feedstock prices and working capital.",
+        "milestone": "Track output/utilization of DAP/NPK and captive acid, cash conversion.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/MBAPL"
+      }
+    },
+    {
+      "ticker": "ALIVUS",
+      "name": "Alivus Life Sciences Ltd",
+      "industry": "Pharma API",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 18 events, 18 rows; older headlines only, selected material filings reviewed, primary review incomplete. standalone quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "ALIVUS|2026-11-27|Acquisitions|iqgen-x-acquisition-closing",
+          "date": "2026-11-27",
+          "availableOn": "2026-11-27",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "IQGEN-X acquisition closing",
+          "detail": "Issuer confirmed final 10.99% tranche completed, total holding 76%. Future integration contribution unreported.",
+          "stage": "realized",
+          "verification": "primary filing verified",
+          "source": "https://nsearchives.nseindia.com/corporate/GLS_27112026185035_BSE_NSE_Closing2_Signed.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 682,
+          "revenueYoY": 16,
+          "ebitda": 265.2,
+          "opm": 38.9,
+          "pat": 196.7,
+          "patYoY": 51.3,
+          "source": "https://thewrap.in/india-data/company/ALIVUS",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 640.4,
+          "revenueYoY": 6.4,
+          "ebitda": 211.7,
+          "opm": 33.1,
+          "pat": 160.1,
+          "patYoY": 31.7,
+          "source": "https://thewrap.in/india-data/company/ALIVUS",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 689.1,
+          "revenueYoY": 6.1,
+          "ebitda": 214.5,
+          "opm": 31.1,
+          "pat": 162.7,
+          "patYoY": 14.7,
+          "source": "https://thewrap.in/india-data/company/ALIVUS",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 672.9,
+          "revenueYoY": 4.8,
+          "ebitda": 231.3,
+          "opm": 34.4,
+          "pat": 150.3,
+          "patYoY": 9.7,
+          "source": "https://thewrap.in/india-data/company/ALIVUS",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "API expansion via acquisition",
+        "thesis": "Acquired controlling stake in IQGEN-X; reported standalone margins improved.",
+        "risk": "Integration, regulatory compliance and post-acquisition reporting basis.",
+        "milestone": "Track consolidated reporting and acquired operations contribution.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/ALIVUS"
+      }
+    },
+    {
+      "ticker": "INDHOTEL",
+      "name": "Indian Hotels Co Ltd",
+      "industry": "Hotels",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 15 events, 15 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "INDHOTEL|2026-10-21|Business update|ginger-network-and-revised-guidance",
+          "date": "2026-10-21",
+          "availableOn": "2026-10-21",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Business update",
+          "summary": "Ginger network and revised guidance",
+          "detail": "Provider reports Ginger reached 100 operating hotels; upgraded FY27 revenue growth guidance to 15–17%, not realized.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/INDHOTEL"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2484.3,
+          "revenueYoY": 21.7,
+          "ebitda": 705.8,
+          "opm": 28.4,
+          "pat": 349.5,
+          "patYoY": 22.7,
+          "source": "https://thewrap.in/india-data/company/INDHOTEL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Operating revenue, not total income."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2339.2,
+          "revenueYoY": 14.6,
+          "ebitda": 672.7,
+          "opm": 28.8,
+          "pat": 357.9,
+          "patYoY": 20.8,
+          "source": "https://thewrap.in/india-data/company/INDHOTEL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2765.3,
+          "revenueYoY": 14,
+          "ebitda": 972.7,
+          "opm": 35.2,
+          "pat": 599.9,
+          "patYoY": 14.8,
+          "source": "https://thewrap.in/india-data/company/INDHOTEL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2842,
+          "revenueYoY": 12.2,
+          "ebitda": 1075.8,
+          "opm": 37.9,
+          "pat": 903.2,
+          "patYoY": 55.1,
+          "source": "https://thewrap.in/india-data/company/INDHOTEL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Hotel network growth",
+        "thesis": "Ginger reached 100 hotels; operating revenue growth reported, guidance is not actual.",
+        "risk": "Occupancy, room rates and capex/management contracts.",
+        "milestone": "Track new hotel openings and FY27 realized growth.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/INDHOTEL"
+      }
+    },
+    {
+      "ticker": "EICHERMOT",
+      "name": "Eicher Motors Ltd",
+      "industry": "Auto Two and Three Wheelers",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 21 events, 21 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "EICHERMOT|2026-12-01|Business update|royal-enfield-november-volume-growth",
+          "date": "2026-12-01",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Business update",
+          "summary": "Royal Enfield November volume growth",
+          "detail": "Provider reports 110,769 motorcycles sold, +10% YoY; VECV volume down 1.3% YoY.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/EICHERMOT"
+        },
+        {
+          "id": "EICHERMOT|2026-12-01|Capacity|tamil-nadu-ev-ecosystem-mou",
+          "date": "2026-12-01",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Capacity",
+          "summary": "Tamil Nadu EV ecosystem MoU",
+          "detail": "₹1,000 crore investment plan over seven years; not realized expenditure.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/EICHERMOT"
+        },
+        {
+          "id": "EICHERMOT|2026-12-23|Acquisitions|wickedride-investment-agreement",
+          "date": "2026-12-23",
+          "availableOn": "2026-12-23",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "WickedRide investment agreement",
+          "detail": "Agreements to invest up to ₹43 crore for up to 4.8% stake.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/EICHERMOT"
+        },
+        {
+          "id": "EICHERMOT|2026-12-21|Business update|lubricant-recycling-pilot",
+          "date": "2026-12-21",
+          "availableOn": "2026-12-21",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Business update",
+          "summary": "Lubricant recycling pilot",
+          "detail": "Royal Enfield and HPCL launched pilot to collect and re-refine used lubricant.",
+          "stage": "in execution",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/EICHERMOT"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 7421.7,
+          "revenueYoY": 20.3,
+          "ebitda": 1759.5,
+          "opm": 23.7,
+          "pat": 1573.4,
+          "patYoY": 14.9,
+          "source": "https://thewrap.in/india-data/company/EICHERMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 6632.4,
+          "revenueYoY": 31.5,
+          "ebitda": 1590.6,
+          "opm": 24,
+          "pat": 1462.5,
+          "patYoY": 21.3,
+          "source": "https://thewrap.in/india-data/company/EICHERMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 6080.1,
+          "revenueYoY": 16,
+          "ebitda": 1513.7,
+          "opm": 24.9,
+          "pat": 1520,
+          "patYoY": 11.6,
+          "source": "https://thewrap.in/india-data/company/EICHERMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 6114,
+          "revenueYoY": 22.9,
+          "ebitda": 1556.7,
+          "opm": 25.5,
+          "pat": 1420.6,
+          "patYoY": 21.4,
+          "source": "https://thewrap.in/india-data/company/EICHERMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Motorcycle volumes and product expansion",
+        "thesis": "Reported revenue growth and November Royal Enfield sales up; EV investment is planned.",
+        "risk": "Demand, product ramp, EV economics and VECV weakness.",
+        "milestone": "Track volume/mix and realized margin, EV commitments.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/EICHERMOT"
+      }
+    },
+    {
+      "ticker": "MEESHO",
+      "name": "Meesho Ltd",
+      "industry": "New age Platform E Retail",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2026-02-08",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 15 events, 15 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2026-02-08 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "MEESHO|2026-11-25|Capacity|lending-subsidiary-incorporated",
+          "date": "2026-11-25",
+          "availableOn": "2026-11-25",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Capacity",
+          "summary": "Lending subsidiary incorporated",
+          "detail": "Meesho Finance formed to develop lending capabilities; no actual lending growth established.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/MEESHO"
+        },
+        {
+          "id": "MEESHO|2026-11-07|Acquisitions|kirana-club-transaction-tranches",
+          "date": "2026-11-07",
+          "availableOn": "2026-11-07",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Kirana Club transaction tranches",
+          "detail": "Provider reports completion of two tranches for 92.74% interest, aggregate consideration about ₹186.7 crore.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/MEESHO"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 4131.6,
+          "revenueYoY": 34.4,
+          "ebitda": -229.2,
+          "opm": -5.5,
+          "pat": -132.4,
+          "patYoY": null,
+          "source": "https://thewrap.in/india-data/company/MEESHO",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 3712.8,
+          "revenueYoY": 48.3,
+          "ebitda": -224.6,
+          "opm": -6.1,
+          "pat": -132.8,
+          "patYoY": null,
+          "source": "https://thewrap.in/india-data/company/MEESHO",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 3531.2,
+          "revenueYoY": 47.1,
+          "ebitda": -254.8,
+          "opm": -7.2,
+          "pat": -166.3,
+          "patYoY": null,
+          "source": "https://thewrap.in/india-data/company/MEESHO",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 3517.6,
+          "revenueYoY": 31.3,
+          "ebitda": -538.9,
+          "opm": -15.3,
+          "pat": -490.7,
+          "patYoY": null,
+          "source": "https://thewrap.in/india-data/company/MEESHO",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Online commerce scale and new services",
+        "thesis": "Provider reported revenue increases while EBITDA losses narrowed; lending and acquisitions broaden services.",
+        "risk": "Negative EBITDA, credit risk and integration.",
+        "milestone": "Track sustainable EBITDA and lending approvals.",
+        "grade": "C",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/MEESHO"
+      }
+    },
+    {
+      "ticker": "SHRIPISTON",
+      "name": "SPR Auto Technologies Ltd",
+      "industry": "Auto Engine Parts",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 15 events, 15 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "SHRIPISTON|2026-12-01|Acquisitions|solar-project-equity-investment",
+          "date": "2026-12-01",
+          "availableOn": "2026-12-01",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Solar project equity investment",
+          "detail": "SPR acquired 40.22% stake in Sunsure Solarpark Forty for ₹6 crore; future cost savings unverified.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SHRIPISTON"
+        },
+        {
+          "id": "SHRIPISTON|2026-10-31|Fund Raising|qip-completed",
+          "date": "2026-10-31",
+          "availableOn": "2026-10-31",
+          "observedOn": "2026-12-31",
+          "type": "Capital",
+          "category": "Fund Raising",
+          "summary": "QIP completed",
+          "detail": "Provider reports ₹1,000 crore equity raise; dilution and deployment to track.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/SHRIPISTON"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1648.2,
+          "revenueYoY": 62.1,
+          "ebitda": 273.9,
+          "opm": 16.6,
+          "pat": 158.5,
+          "patYoY": 13.3,
+          "source": "https://thewrap.in/india-data/company/SHRIPISTON",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1474.4,
+          "revenueYoY": 53.1,
+          "ebitda": 258,
+          "opm": 17.5,
+          "pat": 144.4,
+          "patYoY": 8,
+          "source": "https://thewrap.in/india-data/company/SHRIPISTON",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1455.8,
+          "revenueYoY": 47.3,
+          "ebitda": 267.9,
+          "opm": 18.4,
+          "pat": 156.3,
+          "patYoY": 6.7,
+          "source": "https://thewrap.in/india-data/company/SHRIPISTON",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1023.2,
+          "revenueYoY": 20.7,
+          "ebitda": 205.8,
+          "opm": 20.1,
+          "pat": 123,
+          "patYoY": 2.6,
+          "source": "https://thewrap.in/india-data/company/SHRIPISTON",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Auto component scale and renewable power",
+        "thesis": "Reported revenue growth but margins lower; power procurement could affect costs.",
+        "risk": "Integration, financing dilution, margin conversion.",
+        "milestone": "Track renewable supply and reported margins.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/SHRIPISTON"
+      }
+    },
+    {
+      "ticker": "LUMAXTECH",
+      "name": "Lumax Auto Technologies Ltd",
+      "industry": "Diversified Auto Components",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 10 events, 10 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "LUMAXTECH|2026-11-03|Capacity|manesar-mechatronics-project",
+          "date": "2026-11-03",
+          "availableOn": "2026-11-03",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Capacity",
+          "summary": "Manesar mechatronics project",
+          "detail": "Board approved ~₹150 crore plant; planned commissioning in phases from Q3 FY28.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/LUMAXTECH"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1555.5,
+          "revenueYoY": 34.5,
+          "ebitda": 209.5,
+          "opm": 13.5,
+          "pat": 105.5,
+          "patYoY": 57.8,
+          "source": "https://thewrap.in/india-data/company/LUMAXTECH",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1363.6,
+          "revenueYoY": 32.9,
+          "ebitda": 190.2,
+          "opm": 13.9,
+          "pat": 98.6,
+          "patYoY": 82.7,
+          "source": "https://thewrap.in/india-data/company/LUMAXTECH",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1416.9,
+          "revenueYoY": 25.1,
+          "ebitda": 203.2,
+          "opm": 14.3,
+          "pat": 88.1,
+          "patYoY": 50.9,
+          "source": "https://thewrap.in/india-data/company/LUMAXTECH",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 1270.7,
+          "revenueYoY": 40.3,
+          "ebitda": 175.9,
+          "opm": 13.8,
+          "pat": 82.5,
+          "patYoY": 84,
+          "source": "https://thewrap.in/india-data/company/LUMAXTECH",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Auto components and mechatronics expansion",
+        "thesis": "Reported revenue growth; greenfield projects and Japan branch expand opportunity.",
+        "risk": "Capex execution and capacity utilization.",
+        "milestone": "Track Manesar commissioning and customer orders.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/LUMAXTECH"
+      }
+    },
+    {
+      "ticker": "AJAXENGG",
+      "name": "Ajax Engineering Ltd",
+      "industry": "Capital Goods EPC and Cranes",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 13 events, 13 rows; older headlines only, selected material filings reviewed, primary review incomplete. standalone quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "AJAXENGG|2026-12-16|Acquisitions|veerya-attachments-acquisition-approved",
+          "date": "2026-12-16",
+          "availableOn": "2026-12-16",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Veerya Attachments acquisition approved",
+          "detail": "₹913 crore cash consideration for first 85%; balance 15% contingent on FY27 audit and closing conditions.",
+          "stage": "announced",
+          "verification": "primary filing verified; subsequent completion remains provider evidence",
+          "source": "https://nsearchives.nseindia.com/corporate/AJAX123_16122026100237_Board_Meeting_outcome_-16122026_sd.pdf"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 487,
+          "revenueYoY": 9.5,
+          "ebitda": 51.5,
+          "opm": 10.6,
+          "pat": 50.9,
+          "patYoY": 30.3,
+          "source": "https://thewrap.in/india-data/company/AJAXENGG",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 474.6,
+          "revenueYoY": 1.7,
+          "ebitda": 59.1,
+          "opm": 12.5,
+          "pat": 55.6,
+          "patYoY": 5.2,
+          "source": "https://thewrap.in/india-data/company/AJAXENGG",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 757.7,
+          "revenueYoY": 0.3,
+          "ebitda": 114.7,
+          "opm": 15.1,
+          "pat": 95,
+          "patYoY": 4.4,
+          "source": "https://thewrap.in/india-data/company/AJAXENGG",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "standalone",
+          "revenue": 433.5,
+          "revenueYoY": -20.9,
+          "ebitda": 44.5,
+          "opm": 10.3,
+          "pat": 38.2,
+          "patYoY": -43.9,
+          "source": "https://thewrap.in/india-data/company/AJAXENGG",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending. Provider reports standalone because consolidated unavailable; not interchangeable."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Construction equipment and attachments",
+        "thesis": "Veerya acquisition expands product exposure; earnings growth uneven.",
+        "risk": "Integration, acquisition financing and construction demand.",
+        "milestone": "Track acquired business contribution and remaining closing.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/AJAXENGG"
+      }
+    },
+    {
+      "ticker": "FORCEMOT",
+      "name": "Force Motors Ltd",
+      "industry": "Auto Bus and LCVs",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 7 events, 7 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "FORCEMOT|2026-11-01|Sales|october-vehicle-sales-",
+          "date": "2026-11-01",
+          "availableOn": "2026-11-01",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Sales",
+          "summary": "October vehicle sales growth",
+          "detail": "Total 4,104 units, +44.76% YoY reported.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/FORCEMOT"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2924.7,
+          "revenueYoY": 40.5,
+          "ebitda": 433.6,
+          "opm": 14.8,
+          "pat": 293.9,
+          "patYoY": -16.2,
+          "source": "https://thewrap.in/india-data/company/FORCEMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2440,
+          "revenueYoY": 6.2,
+          "ebitda": 327.8,
+          "opm": 13.4,
+          "pat": 216.6,
+          "patYoY": 22.8,
+          "source": "https://thewrap.in/india-data/company/FORCEMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2549.8,
+          "revenueYoY": 8.2,
+          "ebitda": 414.3,
+          "opm": 16.2,
+          "pat": 278.5,
+          "patYoY": -35.9,
+          "source": "https://thewrap.in/india-data/company/FORCEMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2128.6,
+          "revenueYoY": 12.7,
+          "ebitda": 374,
+          "opm": 17.6,
+          "pat": 406.1,
+          "patYoY": 252.2,
+          "source": "https://thewrap.in/india-data/company/FORCEMOT",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Vehicle volume expansion",
+        "thesis": "October and November volume growth; quarterly profit growth inconsistent.",
+        "risk": "Demand cyclicality and margin/product mix.",
+        "milestone": "Track monthly units and margins.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/FORCEMOT"
+      }
+    },
+    {
+      "ticker": "HONASA",
+      "name": "Honasa Consumer Ltd",
+      "industry": "New age Platform E Retail",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 22 events, 22 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "HONASA|2026-12-30|Acquisitions|couch-commerce-control-proposal",
+          "date": "2026-12-30",
+          "availableOn": "2026-12-30",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Acquisitions",
+          "summary": "Couch Commerce control proposal",
+          "detail": "Approved acquisition of another 26% for ₹85 crore to take holding to roughly 51%; closing conditions outstanding.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/HONASA"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 731.2,
+          "revenueYoY": 35.9,
+          "ebitda": 92.9,
+          "opm": 12.7,
+          "pat": 73.1,
+          "patYoY": 86.3,
+          "source": "https://thewrap.in/india-data/company/HONASA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 755.9,
+          "revenueYoY": 27,
+          "ebitda": 110.2,
+          "opm": 14.6,
+          "pat": 90.2,
+          "patYoY": 118.4,
+          "source": "https://thewrap.in/india-data/company/HONASA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 657.1,
+          "revenueYoY": 23.2,
+          "ebitda": 77.2,
+          "opm": 11.8,
+          "pat": 69.2,
+          "patYoY": 177,
+          "source": "https://thewrap.in/india-data/company/HONASA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 601.5,
+          "revenueYoY": 16.2,
+          "ebitda": 65.5,
+          "opm": 10.9,
+          "pat": 50.2,
+          "patYoY": 92.9,
+          "source": "https://thewrap.in/india-data/company/HONASA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Brand portfolio expansion and distribution",
+        "thesis": "Reported sales and earnings growth, portfolio expansion via subsidiary investment.",
+        "risk": "Brand execution, marketing costs and acquisition integration.",
+        "milestone": "Check Couch Commerce closing and brand profitability.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/HONASA"
+      }
+    },
+    {
+      "ticker": "CHALET",
+      "name": "Chalet Hotels Ltd",
+      "industry": "Hotels",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 19 events, 19 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 502,
+          "revenueYoY": -31.7,
+          "ebitda": 217.5,
+          "opm": 43.3,
+          "pat": 216.3,
+          "patYoY": 39.7,
+          "source": "https://thewrap.in/india-data/company/CHALET",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 512.3,
+          "revenueYoY": -42.7,
+          "ebitda": 234,
+          "opm": 45.7,
+          "pat": 86.1,
+          "patYoY": -57.6,
+          "source": "https://thewrap.in/india-data/company/CHALET",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 558.2,
+          "revenueYoY": 6.9,
+          "ebitda": 265.8,
+          "opm": 47.6,
+          "pat": 163,
+          "patYoY": 31.6,
+          "source": "https://thewrap.in/india-data/company/CHALET",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 581.7,
+          "revenueYoY": 27.1,
+          "ebitda": 265.1,
+          "opm": 45.6,
+          "pat": 124.1,
+          "patYoY": 28.5,
+          "source": "https://thewrap.in/india-data/company/CHALET",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Hospitality asset expansion",
+        "thesis": "Proposed wellness asset extends portfolio; reported revenue declines require reconciliation.",
+        "risk": "Funding, integration and occupancy; project execution.",
+        "milestone": "Track Vana closing and hotel operating revenue.",
+        "grade": "C",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/CHALET"
+      }
+    },
+    {
+      "ticker": "ETERNAL",
+      "name": "Eternal Ltd",
+      "industry": "E Commerce Platform Food",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 8 events, 8 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 24138,
+          "revenueYoY": 77.6,
+          "ebitda": 752,
+          "opm": 3.1,
+          "pat": 125,
+          "patYoY": 92.3,
+          "source": "https://thewrap.in/india-data/company/ETERNAL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 20211,
+          "revenueYoY": 182,
+          "ebitda": 594,
+          "opm": 2.9,
+          "pat": 92,
+          "patYoY": 268,
+          "source": "https://thewrap.in/india-data/company/ETERNAL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 17292,
+          "revenueYoY": 196.5,
+          "ebitda": 486,
+          "opm": 2.8,
+          "pat": 174,
+          "patYoY": 346.2,
+          "source": "https://thewrap.in/india-data/company/ETERNAL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 16315,
+          "revenueYoY": 201.9,
+          "ebitda": 368,
+          "opm": 2.3,
+          "pat": 102,
+          "patYoY": 72.9,
+          "source": "https://thewrap.in/india-data/company/ETERNAL",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Commerce and enterprise platform expansion",
+        "thesis": "Reported sales and EBITDA increased, but revenue recognition comparability and low margin need care.",
+        "risk": "Competition, fulfillment costs and monetization.",
+        "milestone": "Track segment margins, cash flow and AI adoption.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/ETERNAL"
+      }
+    },
+    {
+      "ticker": "NYKAA",
+      "name": "FSN E-Commerce Ventures Ltd",
+      "industry": "New age Platform E Retail",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-31",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider query returned 14 events, 14 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      },
+      "events": [
+        {
+          "id": "NYKAA|2026-12-28|Ownership|dot-key-shareholder-agreement",
+          "date": "2026-12-28",
+          "availableOn": "2026-12-28",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Ownership",
+          "summary": "Dot & Key shareholder agreement",
+          "detail": "Approved amendment and option for founders to acquire additional shares, subject to documentation and conditions.",
+          "stage": "announced",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/NYKAA"
+        }
+      ],
+      "quarters": [
+        {
+          "period": "2026-09",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 3006,
+          "revenueYoY": 28.1,
+          "ebitda": 262.6,
+          "opm": 8.7,
+          "pat": 100.8,
+          "patYoY": 192.8,
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-06",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2782,
+          "revenueYoY": 29.1,
+          "ebitda": 236.1,
+          "opm": 8.5,
+          "pat": 80,
+          "patYoY": 243.1,
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2026-03",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2648.2,
+          "revenueYoY": 28.4,
+          "ebitda": 222.9,
+          "opm": 8.4,
+          "pat": 78.4,
+          "patYoY": 286.5,
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        },
+        {
+          "period": "2025-12",
+          "availableOn": "2026-12-31",
+          "observedOn": "2026-12-31",
+          "basis": "consolidated",
+          "revenue": 2873.3,
+          "revenueYoY": 26.7,
+          "ebitda": 229.8,
+          "opm": 8,
+          "pat": 63.3,
+          "patYoY": 142.4,
+          "source": "https://thewrap.in/india-data/company/NYKAA",
+          "notes": "Reported provider figures; original availability date unresolved, conservative observation date used; full primary line-item reconciliation pending."
+        }
+      ],
+      "assessment": {
+        "asOf": "2026-12-31",
+        "observedOn": "2026-12-31",
+        "driver": "Beauty brand portfolio and retail expansion",
+        "thesis": "Reported revenue growth and margin improvement; new brand investments remain contingent.",
+        "risk": "Acquisition integration, founder arrangements and profitability.",
+        "milestone": "Track brand scaling and 82 East closing.",
+        "grade": "B",
+        "gradeReason": "Evidence strength only; incomplete primary verification.",
+        "source": "https://thewrap.in/india-data/company/NYKAA"
+      }
+    },
+    {
+      "ticker": "IVALUE",
+      "name": "Ivalue Infosolutions Ltd",
+      "industry": "Technology Distribution",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 6 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 31 Dec overlap complete; 1 returned; retained prior evidence."
+      },
+      "events": [
+        {
+          "id": "IVALUE|2026-12-30|Capacity|bangladesh-subsidiary-incorporated",
+          "date": "2026-12-30",
+          "availableOn": "2026-12-30",
+          "observedOn": "2026-12-31",
+          "type": "Business",
+          "category": "Capacity",
+          "summary": "Bangladesh subsidiary incorporated",
+          "detail": "Provider reports formation of Asia iValue Bangladesh for digital infrastructure and technology advisory. Commercial sales not yet verified.",
+          "stage": "realized",
+          "verification": "provider summary",
+          "source": "https://thewrap.in/india-data/company/IVALUE"
+        }
+      ],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "METROPOLIS",
+      "name": "Metropolis Healthcare Ltd",
+      "industry": "Diagnostic Services",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 10 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "AEGISLOG",
+      "name": "Aegis Logistics Ltd",
+      "industry": "Logistics",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider search complete to 23 Dec; entries before 26 Sep headline-only. Four consolidated provider quarters; selected primary acquisition/investment documents verified, full review incomplete. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MANKIND",
+      "name": "Mankind Pharma Ltd",
+      "industry": "Pharma Formulations",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-23",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Completed 12-month provider filings query (older than 26 Sep headline only); four consolidated quarters and selected primary filings checked, material older filings and full primary verification remain incomplete. Complete returned overlap query 21–28 Dec; no new material results; primary review still incomplete. 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "JYOTICNC",
+      "name": "Jyoti CNC Automation Ltd",
+      "industry": "CNC Machines",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-30",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month provider search returned 13 filings; older headlines only and full primary filing verification outstanding. Selected material events and four provider quarters reviewed. 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "MOTILALOFS",
+      "name": "Motilal Oswal Financial Services Ltd",
+      "industry": "Finance Capital Markets Wealth Management",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 16 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "ENDURANCE",
+      "name": "Endurance Technologies Ltd",
+      "industry": "Diversified Auto Components",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-29",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "12-month TheWrap query returned 24 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "PHOENIXLTD",
+      "name": "Phoenix Mills Ltd",
+      "industry": "Realty Commercial",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-28",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "TheWrap returned 26 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    },
+    {
+      "ticker": "SONACOMS",
+      "name": "Sona BLW Precision Forgings Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2025-12-28",
+        "providerCheckedThrough": "2026-12-31",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "TheWrap returned 14 filing rows for trailing 12 months; older documents can be headline-only, provider may omit routine records. Four consolidated quarterly records; reported result dates checked; selected primary evidence only. Full material filing review and financial reconciliation pending. 29 Dec overlap complete; no new material filings beyond already archived events.  30 Dec overlap complete (2 filings; no distinct new material events). 31 Dec overlap complete; 2 returned; retained prior evidence."
+      },
+      "events": [],
+      "quarters": [],
+      "assessment": null
+    }
+  ]
+}
