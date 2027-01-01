@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAsOf": "2026-12-31",
+  "updatedAsOf": "2027-01-01",
   "batches": [
     "2026-12-18",
     "2026-12-21",
@@ -10,7 +10,8 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "companies": {
     "SUNPHARMA": {
@@ -90,19 +91,20 @@
     "APOLLOHOSP": {
       "name": "Apollo Hospitals Enterprise Ltd",
       "industry": "Hospitals",
-      "batches": [
-        "2026-12-18"
-      ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2026-12-18",
+        "2027-01-01"
+      ],
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2026-01-01",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 12 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained.",
+        "providerCheckedThrough": "2027-01-01"
       }
     },
     "CIPLA": {
@@ -165,20 +167,21 @@
     "NYKAA": {
       "name": "FSN E-Commerce Ventures Ltd",
       "industry": "New age Platform E Retail",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-18",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-31",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 14 events, 14 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "COFORGE": {
@@ -403,41 +406,43 @@
     "URBANCO": {
       "name": "Urban Company Ltd",
       "industry": "E Commerce Platform Utility",
-      "batches": [
-        "2026-12-18"
-      ],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2026-12-18",
+        "2027-01-01"
+      ],
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
+        "status": "partial",
+        "historyFrom": "2026-01-01",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Selected 30-day events carried over from initial snapshot; full-year filings and four-quarter financial research pending.",
-        "providerCheckedThrough": null
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 15 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained.",
+        "providerCheckedThrough": "2027-01-01"
       }
     },
     "AETHER": {
       "name": "Aether Industries Ltd",
       "industry": "Specialty Chemicals",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-18",
         "2026-12-21",
         "2026-12-23",
         "2026-12-29",
-        "2026-12-30"
+        "2026-12-30",
+        "2027-01-01"
       ],
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-30",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-19",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider filings search completed; older entries before 26 Sep 2026 are headline-only and primary filing verification remains pending. Four consolidated quarters retrieved and cross-checked against StockScans; source-level discrepancies disclosed. On 21 Dec verified BASF JV and Dow research program against exchange disclosures; older June production commencement still unresolved. Provider cursor unchanged; no wholesale refetch. Incremental overlap query through 23 Dec completed. 29 Dec overlap complete; no new material filings beyond already archived events. Additional earlier primary milestone found; other outstanding primary evidence remains. 30 Dec overlap complete (0 filings; no distinct new material events).",
-        "providerCheckedThrough": "2026-12-30"
+        "notes": "Provider search 2026-12-28 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained.",
+        "providerCheckedThrough": "2027-01-01"
       }
     },
     "THELEELA": {
@@ -515,21 +520,22 @@
     "HONASA": {
       "name": "Honasa Consumer Ltd",
       "industry": "New age Platform E Retail",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-18",
         "2026-12-24",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-31",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 22 events, 22 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 2 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "SHAILY": {
@@ -976,20 +982,21 @@
     "ETERNAL": {
       "name": "Eternal Ltd",
       "industry": "E Commerce Platform Food",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-18",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-31",
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 8 events, 8 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "GREAVESCOT": {
@@ -1278,18 +1285,19 @@
       "name": "Star Health & Allied Insurance Company Ltd",
       "industry": "Finance Non Life Insurance",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-22"
+        "2026-12-22",
+        "2027-01-01"
       ],
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
-        "providerCheckedThrough": null,
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 27 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "ACUTAAS": {
@@ -1314,19 +1322,20 @@
       "name": "Force Motors Ltd",
       "industry": "Auto Bus and LCVs",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-22",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 7 events, 7 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 1 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "DATAPATTNS": {
@@ -1497,19 +1506,20 @@
       "name": "Ajax Engineering Ltd",
       "industry": "Capital Goods EPC and Cranes",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-22",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 13 events, 13 rows; older headlines only, selected material filings reviewed, primary review incomplete. standalone quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 1 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "ROSSTECH": {
@@ -1534,18 +1544,19 @@
       "name": "Harsha Engineers International Ltd",
       "industry": "Bearings",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-22"
+        "2026-12-22",
+        "2027-01-01"
       ],
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
-        "providerCheckedThrough": null,
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 6 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "VSSL": {
@@ -1589,18 +1600,19 @@
       "name": "Nelcast Ltd",
       "industry": "Castings Forgings and Fasteners",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-22"
+        "2026-12-22",
+        "2027-01-01"
       ],
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
-        "providerCheckedThrough": null,
+        "status": "partial",
+        "historyFrom": "2026-10-05",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "First observed closing high; 30-day provider query reviewed selectively; full 12-month filings and four-quarter research pending."
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-10-05 to 2027-01-01: 8 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Earlier provider history unavailable. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "TONBO": {
@@ -1643,20 +1655,21 @@
       "name": "Aegis Logistics Ltd",
       "industry": "Logistics",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-24",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-23",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month provider search complete to 23 Dec; entries before 26 Sep headline-only. Four consolidated provider quarters; selected primary acquisition/investment documents verified, full review incomplete. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "ENCUBE": {
@@ -1754,18 +1767,19 @@
       "name": "Vadilal Industries Ltd",
       "industry": "FMCG Dairy Products",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-24"
+        "2026-12-24",
+        "2027-01-01"
       ],
       "coverage": {
-        "status": "seed",
-        "historyFrom": null,
-        "providerCheckedThrough": null,
+        "status": "partial",
+        "historyFrom": "2026-09-30",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
-        "quarterCount": 0,
-        "latestPeriod": null,
-        "notes": "Recent 30-day provider search to 23 Dec only; 12-month filings and four-quarter bootstrap pending. "
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-09-30 to 2027-01-01: 7 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Earlier provider history unavailable. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "TEMPSENS": {
@@ -1920,19 +1934,20 @@
       "name": "Ivalue Infosolutions Ltd",
       "industry": "Technology Distribution",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-29",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-29",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap query returned 6 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 31 Dec overlap complete; 1 returned; retained prior evidence."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 1 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "KRISHANA": {
@@ -1957,40 +1972,42 @@
       "name": "Endurance Technologies Ltd",
       "industry": "Diversified Auto Components",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-29",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap query returned 24 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "MOTILALOFS": {
       "name": "Motilal Oswal Financial Services Ltd",
       "industry": "Finance Capital Markets Wealth Management",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-29",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "12-month TheWrap query returned 16 filings; older summaries can be headline-only. Selected material events reviewed, full primary filing verification pending. Four quarterly provider records, figures and availability dates only partially reconciled. 30 Dec overlap complete (0 filings; no distinct new material events). 31 Dec overlap complete; 0 returned; retained prior evidence."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "CRAFTSMAN": {
@@ -2144,18 +2161,19 @@
       "name": "Madhya Bharat Agro Products Ltd",
       "industry": "Fertilisers",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 22 events, 22 rows; older headlines only, selected material filings reviewed, primary review incomplete. standalone quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "ALIVUS": {
@@ -2198,36 +2216,38 @@
       "name": "Eicher Motors Ltd",
       "industry": "Auto Two and Three Wheelers",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2025-12-31",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 21 events, 21 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 2 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "MEESHO": {
       "name": "Meesho Ltd",
       "industry": "New age Platform E Retail",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "batches": [
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "coverage": {
         "status": "partial",
         "historyFrom": "2026-02-08",
-        "providerCheckedThrough": "2026-12-31",
+        "providerCheckedThrough": "2027-01-01",
         "filingsCheckedThrough": null,
         "quarterCount": 4,
         "latestPeriod": "2026-09",
-        "notes": "Provider query returned 15 events, 15 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2026-02-08 earliest provider coverage."
+        "notes": "Provider search 2026-12-29 to 2027-01-01: 0 rows, no pagination outstanding. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     },
     "SHRIPISTON": {
@@ -2246,6 +2266,96 @@
         "quarterCount": 4,
         "latestPeriod": "2026-09",
         "notes": "Provider query returned 15 events, 15 rows; older headlines only, selected material filings reviewed, primary review incomplete. consolidated quarters; 2025-12-31 earliest provider coverage."
+      }
+    },
+    "BEML": {
+      "name": "BEML Ltd",
+      "industry": "Aerospace and Defence Equipment",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2027-01-01"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 19 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
+      }
+    },
+    "ICIL": {
+      "name": "Indo Count Industries Ltd",
+      "industry": "Textiles Home Textile",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2027-01-01"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 12 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
+      }
+    },
+    "RKFORGE": {
+      "name": "Ramkrishna Forgings Ltd",
+      "industry": "Castings Forgings and Fasteners",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2027-01-01"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 32 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
+      }
+    },
+    "PPLPHARMA": {
+      "name": "Piramal Pharma Ltd",
+      "industry": "Pharma CRAMS",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2027-01-01"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 21 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
+      }
+    },
+    "SCPL": {
+      "name": "Sheetal Cool Products Ltd",
+      "industry": "Food and Dairy Products",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "batches": [
+        "2027-01-01"
+      ],
+      "coverage": {
+        "status": "partial",
+        "historyFrom": "2026-01-01",
+        "providerCheckedThrough": "2027-01-01",
+        "filingsCheckedThrough": null,
+        "quarterCount": 4,
+        "latestPeriod": "2026-09",
+        "notes": "Provider search 2026-01-01 to 2027-01-01: 17 rows, no pagination outstanding. Four latest provider quarters retrieved; primary reconciliation incomplete. Selected material developments summarized; older headline-only events and substantive primary verification incomplete. Prior evidence retained."
       }
     }
   }
