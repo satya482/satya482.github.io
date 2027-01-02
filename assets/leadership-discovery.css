@@ -114,3 +114,19 @@ body[data-view] .mobile-label { display:none; }
  body[data-view] .matrix-detail > td { display:block; padding:5px; border-top:1px solid var(--line); border-bottom:0; }
  body[data-view] .view-switch button,body[data-view] .viewtools > button { min-height:38px; }
 }
+
+/* Keep today and historical ticker links visible without expanding a matrix row. */
+body[data-view] .leadership-matrix thead th:first-child { width:39%; }
+body[data-view] .leadership-matrix thead th:nth-child(2) { width:13%; }
+body[data-view] .matrix-symbols { display:flex; flex-wrap:wrap; gap:3px 5px; padding:0 8px 5px 23px; font-weight:500; }
+body[data-view] .matrix-symbol { display:inline-flex; align-items:baseline; gap:2px; max-width:100%; color:var(--muted); border:1px solid var(--line); border-radius:4px; font-size:11px; line-height:1.3; padding:1px 4px; overflow-wrap:anywhere; }
+body[data-view] .matrix-symbol small { font-size:10px; color:inherit; font-weight:500; white-space:nowrap; }
+body[data-view] .matrix-symbol.is-today { color:var(--brand); background:var(--soft); border-color:var(--brand); font-weight:700; }
+body[data-view] .matrix-symbol:hover { color:var(--blue); text-decoration:underline; }
+body[data-view] .symbol-legend { display:inline-flex; align-items:center; gap:4px; flex-wrap:wrap; }
+body[data-view] .symbol-legend .matrix-symbol { pointer-events:none; }
+@media(max-width:790px){
+ body[data-view] .matrix-symbols { padding:0 7px 7px 23px; gap:4px; }
+ body[data-view] .matrix-symbol { padding:4px 5px; font-size:12px; min-height:24px; }
+ body[data-view] .symbol-legend .matrix-symbol { min-height:0; padding:1px 4px; font-size:11px; }
+}
