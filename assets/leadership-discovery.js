@@ -50,6 +50,15 @@ function updateRow(key){
  if(row)row.hidden=!open;
  if(button)button.setAttribute("aria-expanded",String(open));
 }
+
+function matrixSymbols(g){
+ const list=[...g.tickers].sort((a,b)=>Number(b[1].last===dataDate)-Number(a[1].last===dataDate)||b[1].count-a[1].count||a[0].localeCompare(b[0]));
+ return '<div class="matrix-symbols" aria-label="All participating stock symbols">'+list.map(([ticker,v])=>{
+  const today=v.last===dataDate,desc=ticker+' · '+(today?'Today’s closing high':'Earlier closing high')+' · '+v.count+' full high session'+(v.count===1?'':'s')+'; last '+v.last;
+  return '<a href="'+tv(ticker)+'" target="_blank" rel="noopener noreferrer" class="matrix-symbol'+(today?' is-today':'')+'" title="'+esc(desc)+'" aria-label="'+esc(desc)+'">'+esc(ticker)+(v.count>1?' <small>×'+v.count+'</small>':'')+'</a>';
+ }).join('')+'</div>';
+}
+
 function matrix(items,all,sectionId){
  const maxima=[5,10,20].map(n=>Math.max(1,...all.map(g=>sortValue(g,"window"+n))));
  const current=$("sort").value;
@@ -65,7 +74,7 @@ function matrix(items,all,sectionId){
   const key=groupKey(g),open=expanded.has(key),status=statusText(g);
   const tags='<span class="tag '+(g.sustained||g.emerging?"active":"")+'">'+status+'</span>'+(g.cooling?' <span class="tag cool">Cooling</span>':'');
   const heat=g.periods.map((p,i)=>cell(p.n+" sessions"+(p.used<p.n?" ("+p.used+" available)":""),p.hits,"matrix-number heat-cell","--heat:"+Math.round(37*p.hits/maxima[i])+"%")).join("");
-  return '<tbody role="rowgroup"><tr role="row" class="matrix-row"><th role="rowheader" scope="row" class="matrix-name"><button type="button" id="row-'+esc(key)+'" class="row-toggle" data-expand="'+esc(key)+'" aria-expanded="'+open+'" aria-controls="detail-'+esc(key)+'"><span class="chevron" aria-hidden="true">›</span><span>'+esc(g.name)+'</span></button></th>'+
+  return '<tbody role="rowgroup"><tr role="row" class="matrix-row"><th role="rowheader" scope="row" class="matrix-name"><button type="button" id="row-'+esc(key)+'" class="row-toggle" data-expand="'+esc(key)+'" aria-expanded="'+open+'" aria-controls="detail-'+esc(key)+'"><span class="chevron" aria-hidden="true">›</span><span>'+esc(g.name)+'</span></button>'+matrixSymbols(g)+'</th>'+
   cell("Status",tags,"matrix-status")+cell("Today",g.today,"matrix-number"+(g.today>0?" matrix-today":""))+cell("Distinct",g.unique,"matrix-number")+cell("Repeat",g.repeat,"matrix-number")+cell("Active days",g.sessions,"matrix-number")+heat+
   '</tr><tr role="row" class="matrix-detail" id="detail-'+esc(key)+'"'+(open?'':' hidden')+'><td role="cell" colspan="9">'+card(g)+'</td></tr></tbody>';
  }).join("")+'</table>';
