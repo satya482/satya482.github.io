@@ -82,7 +82,7 @@ function applyDashboardLayout(layout){
 if($("birdView")&&$("detailedView")){
  $("birdView").onclick=()=>applyDashboardLayout("bird");
  $("detailedView").onclick=()=>applyDashboardLayout("detailed");
- applyDashboardLayout("bird");
+ applyDashboardLayout("detailed");
 }
 
 function syncEvidence(bodyId,buttonId){
